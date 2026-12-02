@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redeem Voucher — Paperleaf</title>
+  <meta name="description" content="Tukarkan kode voucher Paperleaf Digital Scrapbook Anda langsung di aplikasi Paperleaf.">
+  <meta property="og:title" content="Redeem Voucher — Paperleaf Digital Scrapbook">
+  <meta property="og:description" content="Ketuk untuk menukarkan kode voucher Paperleaf Anda secara instan.">
+  <meta property="og:image" content="https://standalonestudio.site/assets/images/Paperleaf_thumbnail.webp">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="icon" href="/assets/icons/paperleaf_trans.png" type="image/png">
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top, #17171c 0%, #09090b 70%);
+      color: #FFFFFF;
+      padding: 24px;
+      font-family: 'Inter', sans-serif;
+    }
+    .voucher-card {
+      width: 100%;
+      max-width: 440px;
+      padding: 36px 28px;
+      border-radius: 26px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(18px);
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .brand-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      object-fit: cover;
+      margin-bottom: 16px;
+      background: rgba(255,255,255,0.06);
+      padding: 8px;
+    }
+    .code-box {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 20px 0 22px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px dashed rgba(255, 255, 255, 0.22);
+    }
+    .code-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #FFFFFF;
+      word-break: break-all;
+      text-align: left;
+    }
+    .copy-btn {
+      flex-shrink: 0;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+    }
+    .copy-btn:hover { background: rgba(255, 255, 255, 0.24); }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn-full {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-full:active { transform: scale(0.98); }
+    .btn-open {
+      background: #007AFF;
+      color: #FFFFFF;
+    }
+    .btn-play {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hint {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #9A9AA3;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <main class="voucher-card">
+    <img src="/assets/icons/paperleaf_trans.png" alt="Paperleaf" class="brand-icon">
+    <h1 id="title" style="font-size: 22px; font-weight: 800; margin: 0 0 8px;">Tukar Voucher Paperleaf</h1>
+    <p id="subtitle" style="font-size: 13.5px; color: #B4B4BC; margin: 0; line-height: 1.5;">
+      Buka aplikasi Paperleaf untuk menukarkan kode voucher Anda secara otomatis.
+    </p>
+
+    <div id="codeBox" class="code-box" style="display: none;">
+      <span id="codeValue" class="code-text"></span>
+      <button id="btnCopy" class="copy-btn" type="button">Salin</button>
+    </div>
+
+    <div class="actions" style="margin-top: 20px;">
+      <a id="btnOpenApp" href="#" class="btn-full btn-open">
+        <span class="material-symbols-rounded" style="font-size: 20px;">confirmation_number</span>
+        <span id="lblOpenApp">Buka di Aplikasi Paperleaf</span>
+      </a>
+      <a id="btnPlayStore" href="https://play.google.com/store/apps/details?id=com.paperleaf.scrapbook" class="btn-full btn-play">
+        <span class="material-symbols-rounded" style="font-size: 20px;">shop</span>
+        <span id="lblPlayStore">Unduh Paperleaf di Google Play</span>
+      </a>
+    </div>
+
+    <p id="hint" class="hint">
+      Belum menginstal Paperleaf? Unduh dari Google Play terlebih dahulu, lalu buka menu Pengaturan &rarr; Tukar Voucher.
+    </p>
+  </main>
+
+  <script>
+    (function () {
+      var isId = (navigator.language || '').toLowerCase().indexOf('id') === 0;
+      var params = new URLSearchParams(window.location.search);
+      var rawCode = (params.get('code') || '').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '');
+      var playUrl = 'https://play.google.com/store/apps/details?id=com.paperleaf.scrapbook';
+
+      if (!isId) {
+        document.getElementById('title').textContent = 'Redeem Paperleaf Voucher';
+        document.getElementById('subtitle').textContent = 'Open Paperleaf to automatically redeem your voucher code.';
+        document.getElementById('btnCopy').textContent = 'Copy';
+        document.getElementById('lblOpenApp').textContent = 'Open in Paperleaf App';
+        document.getElementById('lblPlayStore').textContent = 'Download on Google Play';
+        document.getElementById('hint').textContent = "Don't have Paperleaf yet? Download it on Google Play, then go to Settings \u2192 Redeem Voucher.";
+      }
+
+      if (rawCode) {
+        document.getElementById('codeBox').style.display = 'flex';
+        document.getElementById('codeValue').textContent = rawCode;
+      }
+
+      var isAndroid = /android/i.test(navigator.userAgent || '');
+      var encodedCode = encodeURIComponent(rawCode);
+      var intentUrl = isAndroid
+        ? 'intent://redeem' + (rawCode ? '?code=' + encodedCode : '') + '#Intent;scheme=paperleaf;package=com.paperleaf.scrapbook;S.browser_fallback_url=' + encodeURIComponent(playUrl) + ';end'
+        : ('paperleaf://redeem' + (rawCode ? '?code=' + encodedCode : ''));
+
+      document.getElementById('btnOpenApp').setAttribute('href', intentUrl);
+
+      document.getElementById('btnCopy').addEventListener('click', function () {
+        if (!rawCode) return;
+        var btn = this;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(rawCode).then(function () {
+            btn.textContent = isId ? 'Tersalin!' : 'Copied!';
+            setTimeout(function () { btn.textContent = isId ? 'Salin' : 'Copy'; }, 1600);
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
