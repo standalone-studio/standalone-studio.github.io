@@ -44,6 +44,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0">
   <link rel="stylesheet" href="/css/styles.css">
   <link rel="icon" href="/assets/icons/stalone_white.png" type="image/png">
+  <script src="/js/config.js"></script>
   <style>
     .dl-btn {
       display: inline-flex;
@@ -59,13 +60,35 @@
     }
     .dl-btn-primary { background: #007AFF; color: #FFFFFF; }
     .dl-btn-secondary { background: rgba(255,255,255,0.08); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.12); }
+    .dl-media {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.06);
+      margin: 0 auto 16px;
+      display: block;
+    }
+    .dl-media.avatar { border-radius: 50%; }
+    .dl-media.book { width: 120px; height: 156px; border-radius: 14px; }
+    .dl-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #7CC4FF;
+      background: rgba(0, 122, 255, 0.16);
+      margin-bottom: 10px;
+    }
   </style>
 </head>
 <body style="min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: #090909; color: #FFFFFF; padding: 24px;">
 
-  <!-- Kartu Smart Deep Link Fallback (untuk /u/, /user/, /profile/, /creator/, /book/, /market/asset/) -->
+  <!-- Kartu Smart Deep Link Fallback dengan Pratinjau Data Asli -->
   <div id="deepLinkCard" class="app-card" style="display: none; width: 100%; max-width: 440px; padding: 36px 28px; border: 1px solid rgba(255,255,255,0.1); border-radius: 26px; background: rgba(255,255,255,0.035);">
-    <img src="/assets/icons/paperleaf_trans.png" alt="Paperleaf" style="width: 64px; height: 64px; border-radius: 18px; padding: 8px; background: rgba(255,255,255,0.06); margin-bottom: 16px;">
+    <img id="dlMedia" src="/assets/icons/paperleaf_trans.png" alt="Paperleaf" class="dl-media" style="padding: 8px;">
+    <div id="dlBadge" class="dl-badge" style="display: none;"></div>
     <h1 id="dlTitle" class="heading-lg" style="font-size: 21px; margin-bottom: 8px;">Buka di Paperleaf</h1>
     <p id="dlDesc" class="body-md" style="margin-bottom: 24px; color: #B8B8B8; font-size: 13.5px; line-height: 1.55;">
       Tautan ini dirancang untuk dibuka langsung di aplikasi Paperleaf Digital Scrapbook.
@@ -82,7 +105,7 @@
     </div>
   </div>
 
-  <!-- Kartu 404 Default (jika memang bukan tautan deep link Paperleaf) -->
+  <!-- Kartu 404 Default -->
   <div id="notFoundCard" class="app-card" style="max-width: 500px; padding: 40px; border: 1px solid rgba(255,255,255,0.08); border-radius: 24px; background: rgba(255,255,255,0.02);">
     <span class="material-symbols-rounded" style="font-size: 64px; color: #B8B8B8; margin-bottom: 20px;">explore_off</span>
     <h1 class="heading-lg" style="margin-bottom: 12px;">Halaman Tidak Ditemukan</h1>
@@ -107,13 +130,18 @@
       var second = segments[1] ? decodeURIComponent(segments[1]) : '';
       var third = segments[2] ? decodeURIComponent(segments[2]) : '';
       var isId = (navigator.language || '').toLowerCase().indexOf('id') === 0;
-      var playUrl = 'https://play.google.com/store/apps/details?id=com.paperleaf.scrapbook';
+      var playUrl = (window.SS && SS.config && SS.config.paperleafDownloadUrl)
+        ? SS.config.paperleafDownloadUrl
+        : 'https://play.google.com/store/apps/details?id=com.paperleaf.scrapbook';
+      var workerBase = 'https://leafriends-media-worker.stalone-studio.workers.dev';
       var isAndroid = /android/i.test(navigator.userAgent || '');
 
       var dlInfo = null;
       if ((first === 'u' || first === 'user' || first === 'profile' || first === 'creator') && second) {
         var handle = second.charAt(0) === '@' ? second : '@' + second;
         dlInfo = {
+          kind: 'profile',
+          key: second.replace(/^@/, ''),
           title: isId ? ('Profil ' + handle) : ('Profile ' + handle),
           desc: isId
             ? ('Lihat karya, buku digital, dan profil ' + handle + ' langsung di aplikasi Paperleaf.')
@@ -122,6 +150,8 @@
         };
       } else if (first === 'book' && second) {
         dlInfo = {
+          kind: 'book',
+          key: second,
           title: isId ? 'Buku Digital Paperleaf' : 'Paperleaf Digital Book',
           desc: isId
             ? 'Buka dan baca buku 3D interaktif ini langsung di aplikasi Paperleaf.'
@@ -130,6 +160,8 @@
         };
       } else if (first === 'market' && (second || '').toLowerCase() === 'asset' && third) {
         dlInfo = {
+          kind: 'asset',
+          key: third,
           title: isId ? 'Aset Leaf Market' : 'Leaf Market Asset',
           desc: isId
             ? 'Lihat detail tema, stiker, atau template buku ini langsung di Leaf Market Paperleaf.'
@@ -138,20 +170,87 @@
         };
       }
 
-      if (dlInfo) {
-        document.title = dlInfo.title + ' — Paperleaf';
-        document.getElementById('notFoundCard').style.display = 'none';
-        document.getElementById('deepLinkCard').style.display = 'block';
-        document.getElementById('dlTitle').textContent = dlInfo.title;
-        document.getElementById('dlDesc').textContent = dlInfo.desc;
-        if (!isId) {
-          document.getElementById('lblOpenPaperleaf').textContent = 'Open in Paperleaf App';
-          document.getElementById('lblDownloadPaperleaf').textContent = 'Download on Google Play';
-        }
-        var intentUrl = isAndroid
-          ? 'intent://' + dlInfo.customPath + '#Intent;scheme=paperleaf;package=com.paperleaf.scrapbook;S.browser_fallback_url=' + encodeURIComponent(playUrl) + ';end'
-          : ('paperleaf://' + dlInfo.customPath);
-        document.getElementById('btnOpenPaperleaf').setAttribute('href', intentUrl);
+      if (!dlInfo) return;
+
+      document.title = dlInfo.title + ' — Paperleaf';
+      document.getElementById('notFoundCard').style.display = 'none';
+      document.getElementById('deepLinkCard').style.display = 'block';
+      document.getElementById('dlTitle').textContent = dlInfo.title;
+      document.getElementById('dlDesc').textContent = dlInfo.desc;
+      document.getElementById('btnDownloadPaperleaf').setAttribute('href', playUrl);
+      if (!isId) {
+        document.getElementById('lblOpenPaperleaf').textContent = 'Open in Paperleaf App';
+        document.getElementById('lblDownloadPaperleaf').textContent = 'Download on Google Play';
+      }
+
+      var intentUrl = isAndroid
+        ? 'intent://' + dlInfo.customPath + '#Intent;scheme=paperleaf;package=com.paperleaf.scrapbook;S.browser_fallback_url=' + encodeURIComponent(playUrl) + ';end'
+        : ('paperleaf://' + dlInfo.customPath);
+      document.getElementById('btnOpenPaperleaf').setAttribute('href', intentUrl);
+
+      var mediaEl = document.getElementById('dlMedia');
+      var badgeEl = document.getElementById('dlBadge');
+      var titleEl = document.getElementById('dlTitle');
+      var descEl = document.getElementById('dlDesc');
+
+      // Hydrate pratinjau data asli secara non-blocking
+      if (dlInfo.kind === 'profile') {
+        fetch(workerBase + '/public/preview/profile?handle=' + encodeURIComponent(dlInfo.key))
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data || !data.found || !data.profile) return;
+            var p = data.profile;
+            titleEl.textContent = p.displayName || ('@' + p.handle);
+            document.title = titleEl.textContent + ' — Paperleaf';
+            badgeEl.textContent = '@' + p.handle + (p.isVerified ? ' ✓' : '');
+            badgeEl.style.display = 'inline-block';
+            if (p.bio) descEl.textContent = p.bio;
+            if (p.avatarUrl && p.avatarUrl.indexOf('http') === 0) {
+              mediaEl.src = p.avatarUrl;
+              mediaEl.style.padding = '0';
+              mediaEl.classList.add('avatar');
+            }
+          }).catch(function () {});
+      } else if (dlInfo.kind === 'book') {
+        fetch(workerBase + '/public/preview/book?id=' + encodeURIComponent(dlInfo.key))
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (data) {
+            if (!data || !data.found || !data.book) return;
+            var b = data.book;
+            titleEl.textContent = b.title || dlInfo.title;
+            document.title = titleEl.textContent + ' — Paperleaf';
+            if (b.authorHandle) {
+              badgeEl.textContent = (isId ? 'Oleh @' : 'By @') + b.authorHandle.replace(/^@/, '');
+              badgeEl.style.display = 'inline-block';
+            }
+            if (b.caption) descEl.textContent = b.caption;
+            if (b.coverUrl && b.coverUrl.indexOf('http') === 0) {
+              mediaEl.src = b.coverUrl;
+              mediaEl.style.padding = '0';
+              mediaEl.classList.add('book');
+            }
+          }).catch(function () {});
+      } else if (dlInfo.kind === 'asset' && window.SS && SS.config && SS.config.supabase) {
+        var sb = SS.config.supabase;
+        var sbUrl = sb.url + '/rest/v1/' + sb.table + '?id=eq.' + encodeURIComponent(dlInfo.key) + '&select=id,title,name,description,category,thumbnail_url,author_name&limit=1';
+        fetch(sbUrl, { headers: { apikey: sb.anonKey, Authorization: 'Bearer ' + sb.anonKey } })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (rows) {
+            if (!Array.isArray(rows) || rows.length === 0) return;
+            var a = rows[0];
+            var assetTitle = a.title || a.name || dlInfo.title;
+            titleEl.textContent = assetTitle;
+            document.title = assetTitle + ' — Leaf Market';
+            if (a.category) {
+              badgeEl.textContent = 'Leaf Market • ' + String(a.category).toUpperCase();
+              badgeEl.style.display = 'inline-block';
+            }
+            if (a.description) descEl.textContent = String(a.description).slice(0, 220);
+            if (a.thumbnail_url && String(a.thumbnail_url).indexOf('http') === 0) {
+              mediaEl.src = a.thumbnail_url;
+              mediaEl.style.padding = '0';
+            }
+          }).catch(function () {});
       }
     })();
   </script>

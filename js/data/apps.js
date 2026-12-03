@@ -22,7 +22,7 @@
         'assets/screenshots/ss_paperleaf3.webp'
       ],
       symbol: 'menu_book',
-      page: 'Paperleaf/index.html',
+      page: 'paperleaf/index.html',
       tagline: {
         en: 'Your digital scrapbook & authentic journal.',
         id: 'Scrapbook & jurnal digital otentik Anda.'
