@@ -188,6 +188,13 @@
         : ('paperleaf://' + dlInfo.customPath);
       document.getElementById('btnOpenPaperleaf').setAttribute('href', intentUrl);
 
+      // Pada Android, coba buka aplikasi Paperleaf otomatis; jika belum terpasang, Chrome/browser langsung arahkan ke Google Play Store
+      if (isAndroid && !/[?&]noauto=1/.test(window.location.search || '')) {
+        setTimeout(function () {
+          window.location.href = intentUrl;
+        }, 450);
+      }
+
       var mediaEl = document.getElementById('dlMedia');
       var badgeEl = document.getElementById('dlBadge');
       var titleEl = document.getElementById('dlTitle');
