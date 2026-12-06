@@ -22,7 +22,7 @@
         'assets/screenshots/ss_paperleaf3.webp'
       ],
       symbol: 'menu_book',
-      page: 'paperleaf/index.html',
+      page: 'paperleaf/',
       tagline: {
         en: 'Your digital scrapbook & authentic journal.',
         id: 'Scrapbook & jurnal digital otentik Anda.'
@@ -46,7 +46,7 @@
       },
       icon: 'assets/icons/leafstudio_icon.webp',
       symbol: 'storefront',
-      page: 'leafstudio/index.html',
+      page: 'leafstudio/',
       actionUrl: 'https://tally.so/r/VpL6rj',
       actionLabel: 'Pre-register',
       tagline: {
@@ -73,7 +73,7 @@
       icon: 'assets/icons/leaf_paint.png',
       thumbnail: 'assets/images/Leafpaint_thumbnail.webp',
       symbol: 'brush',
-      page: 'leafpaint/index.html',
+      page: 'leafpaint/',
       tagline: {
         en: 'Precision digital painting studio.',
         id: 'Studio seni lukis digital presisi.'
