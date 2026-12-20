@@ -118,6 +118,8 @@
       leafile_test_banner_title: "Already Registered as a Tester?",
       leafile_test_banner_desc: "Once we confirm your email has been added, download the internal testing build directly from Google Play.",
       leafile_test_banner_btn: "Open Play Store Test Link",
+      leafstudio_contact_hint: "Used as an alternative notification channel once your Google Play email/account has been registered as a tester.",
+      leafstudio_test_banner_desc: "Once we notify you that your account has been registered, download the LeafStudio testing build directly from Google Play.",
 
       // Ecosystem Page Invites
       dev_invite_badge: "BEHIND THE CRAFT",
@@ -297,6 +299,8 @@
       leafile_test_banner_title: "Email Sudah Didaftarkan?",
       leafile_test_banner_desc: "Setelah kami menghubungi bahwa email Anda telah terdaftar, unduh versi pengujian Leafile melalui tautan resmi Google Play berikut.",
       leafile_test_banner_btn: "Buka Link Pengujian",
+      leafstudio_contact_hint: "Digunakan sebagai alternatif pemberitahuan ketika email/akun Google Play Anda sudah selesai didaftarkan sebagai penguji.",
+      leafstudio_test_banner_desc: "Setelah kami menghubungi bahwa email/akun Anda telah terdaftar, unduh versi pengujian LeafStudio melalui tautan resmi Google Play berikut.",
 
       // Ecosystem Page Invites
       dev_invite_badge: "DI BALIK KARYA",

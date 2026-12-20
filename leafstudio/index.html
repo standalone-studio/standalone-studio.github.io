@@ -175,6 +175,10 @@
               <span class="material-symbols-rounded">how_to_reg</span>
               <span data-i18n="btn_preregister">Pre-register</span>
             </a>
+            <a href="https://play.google.com/apps/internaltest/4700322184679548786" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span class="material-symbols-rounded">download</span>
+              <span data-i18n="leafile_btn_test_download">Unduh Versi Pengujian</span>
+            </a>
             <a href="../store.html" class="btn btn-secondary">
               <span class="material-symbols-rounded">storefront</span>
               <span data-i18n="btn_explore_market">Jelajahi LeafMarket</span>
@@ -447,6 +451,47 @@
             </div>
           </div>
 
+          <!-- Pilihan Kontak yang Bisa Dihubungi -->
+          <div class="prereg-form-group">
+            <label class="prereg-label" data-i18n="leafile_contact_label">Kontak yang Bisa Dihubungi</label>
+            <div class="contact-chips" id="contactPlatformChips">
+              <label class="contact-chip active">
+                <input type="radio" name="contactPlatform" value="Paperleaf Leafriend" checked>
+                <span class="material-symbols-rounded">group</span>
+                <span>Leafriend</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="Instagram">
+                <span class="material-symbols-rounded">photo_camera</span>
+                <span>Instagram</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="Email">
+                <span class="material-symbols-rounded">alternate_email</span>
+                <span>Email</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="WhatsApp">
+                <span class="material-symbols-rounded">chat</span>
+                <span>WhatsApp</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="Telegram">
+                <span class="material-symbols-rounded">send</span>
+                <span>Telegram</span>
+              </label>
+            </div>
+
+            <label for="contactValue" class="prereg-label" id="contactInputLabel" style="margin-top: 12px;">Username Paperleaf Leafriend</label>
+            <div class="prereg-input-wrapper">
+              <span class="material-symbols-rounded prereg-input-icon" id="contactInputIcon">group</span>
+              <input type="text" id="contactValue" class="prereg-input" placeholder="@username_leafriend" required>
+            </div>
+            <p class="prereg-helper-text" data-i18n="leafstudio_contact_hint">
+              Digunakan sebagai alternatif pemberitahuan ketika email/akun Google Play Anda sudah selesai didaftarkan sebagai penguji.
+            </p>
+          </div>
+
           <!-- Submit Button -->
           <button type="submit" class="btn btn-primary prereg-submit-btn" id="submitBetaBtn">
             <span class="material-symbols-rounded" id="btnIcon">how_to_reg</span>
@@ -456,6 +501,23 @@
           <!-- Feedback Status Box -->
           <div id="formFeedback" style="display: none;"></div>
         </form>
+
+        <!-- Internal Test Download Link Banner -->
+        <div class="prereg-test-banner">
+          <div class="prereg-test-banner-info">
+            <div class="prereg-test-banner-title">
+              <span class="material-symbols-rounded" style="font-size: 20px;">android</span>
+              <span data-i18n="leafile_test_banner_title">Email Sudah Didaftarkan?</span>
+            </div>
+            <div class="prereg-test-banner-desc" data-i18n="leafstudio_test_banner_desc">
+              Setelah kami menghubungi bahwa email/akun Anda telah terdaftar, unduh versi pengujian LeafStudio melalui tautan resmi Google Play berikut.
+            </div>
+          </div>
+          <a href="https://play.google.com/apps/internaltest/4700322184679548786" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span class="material-symbols-rounded">open_in_new</span>
+            <span data-i18n="leafile_test_banner_btn">Buka Link Pengujian</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -939,6 +1001,91 @@
       }
 
       // ==========================================
+      // Contact Platform Chips Logic
+      // ==========================================
+      const INTERNAL_TEST_URL = 'https://play.google.com/apps/internaltest/4700322184679548786';
+
+      const contactMetaMap = {
+        'Paperleaf Leafriend': {
+          icon: 'group',
+          labelId: 'Username Paperleaf Leafriend',
+          labelEn: 'Paperleaf Leafriend Username',
+          placeholderId: '@username_leafriend',
+          placeholderEn: '@leafriend_username',
+          type: 'text'
+        },
+        'Instagram': {
+          icon: 'photo_camera',
+          labelId: 'Username Instagram',
+          labelEn: 'Instagram Username',
+          placeholderId: '@username_instagram',
+          placeholderEn: '@instagram_username',
+          type: 'text'
+        },
+        'Email': {
+          icon: 'alternate_email',
+          labelId: 'Alamat Email Kontak',
+          labelEn: 'Contact Email Address',
+          placeholderId: 'kontak@email.com',
+          placeholderEn: 'contact@email.com',
+          type: 'email'
+        },
+        'WhatsApp': {
+          icon: 'chat',
+          labelId: 'Nomor WhatsApp',
+          labelEn: 'WhatsApp Number',
+          placeholderId: 'Contoh: 081234567890 atau +62812...',
+          placeholderEn: 'e.g. +6281234567890',
+          type: 'tel'
+        },
+        'Telegram': {
+          icon: 'send',
+          labelId: 'Username atau Nomor Telegram',
+          labelEn: 'Telegram Username or Number',
+          placeholderId: '@username atau +62812...',
+          placeholderEn: '@username or +62812...',
+          type: 'text'
+        }
+      };
+
+      const contactChips = document.querySelectorAll('.contact-chip');
+      const contactInputLabel = document.getElementById('contactInputLabel');
+      const contactInputIcon = document.getElementById('contactInputIcon');
+      const contactValueInput = document.getElementById('contactValue');
+
+      function updateContactInputMeta() {
+        const checked = document.querySelector('input[name="contactPlatform"]:checked');
+        const platform = checked ? checked.value : 'Paperleaf Leafriend';
+        const meta = contactMetaMap[platform] || contactMetaMap['Paperleaf Leafriend'];
+        const isEn = isEnglish();
+
+        if (contactInputLabel) {
+          contactInputLabel.textContent = isEn ? meta.labelEn : meta.labelId;
+        }
+        if (contactInputIcon) {
+          contactInputIcon.textContent = meta.icon;
+        }
+        if (contactValueInput) {
+          contactValueInput.placeholder = isEn ? meta.placeholderEn : meta.placeholderId;
+          contactValueInput.type = meta.type;
+        }
+      }
+
+      contactChips.forEach(chip => {
+        chip.addEventListener('click', function() {
+          contactChips.forEach(c => c.classList.remove('active'));
+          this.classList.add('active');
+          const radio = this.querySelector('input[type="radio"]');
+          if (radio) radio.checked = true;
+          updateContactInputMeta();
+          if (contactValueInput) contactValueInput.focus();
+        });
+      });
+
+      window.addEventListener('ss:languageChanged', updateContactInputMeta);
+      updateContactInputMeta();
+
+      // ==========================================
       // Pre-register Beta Form Submission
       // ==========================================
       const form = document.getElementById('betaRegisterForm');
@@ -964,8 +1111,18 @@
           return;
         }
 
+        const contactVal = contactValueInput ? contactValueInput.value.trim() : '';
+        if (!contactVal) {
+          alert(isEnglish() ? 'Please enter your alternative contact.' : 'Silakan isi kontak alternatif yang dapat dihubungi.');
+          if (contactValueInput) contactValueInput.focus();
+          return;
+        }
+
         const deviceRadio = document.querySelector('input[name="device"]:checked');
         const device = deviceRadio ? deviceRadio.value : 'Tablet';
+
+        const contactPlatformRadio = document.querySelector('input[name="contactPlatform"]:checked');
+        const contactPlatform = contactPlatformRadio ? contactPlatformRadio.value : 'Paperleaf Leafriend';
 
         // UI Loading state
         if (submitBtn) submitBtn.disabled = true;
@@ -983,15 +1140,21 @@
             headers: {
               'Content-Type': 'text/plain;charset=utf-8'
             },
-            body: JSON.stringify({ email: email, device: device })
+            body: JSON.stringify({
+              email: email,
+              device: device,
+              contactPlatform: contactPlatform,
+              contactValue: contactVal
+            })
           });
 
           // Show success message
           const isEn = isEnglish();
           const title = isEn ? 'Registration Successful!' : 'Pendaftaran Berhasil!';
           const desc = isEn 
-            ? 'Your Google Play email has been recorded for beta testing. A confirmation email has been sent to your inbox.' 
-            : 'Email Google Play Anda telah dicatat untuk akses penguji beta. Konfirmasi otomatis telah dikirimkan ke email Anda.';
+            ? `Your Google Play email (${email}) has been recorded. We will notify you via email or ${contactPlatform} (${contactVal}) once your tester access is ready.` 
+            : `Email Google Play Anda (${email}) telah dicatat. Kami akan menghubungi melalui email atau ${contactPlatform} (${contactVal}) setelah akun Anda didaftarkan sebagai penguji.`;
+          const linkLabel = isEn ? 'Open Internal Test Download Link' : 'Buka Link Unduh Pengujian';
 
           if (feedback) {
             feedback.className = 'prereg-alert prereg-alert-success';
@@ -1000,6 +1163,11 @@
               <div>
                 <div class="prereg-alert-title">${title}</div>
                 <div class="prereg-alert-desc">${desc}</div>
+                <div style="margin-top: 12px;">
+                  <a href="${INTERNAL_TEST_URL}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.8125rem;">
+                    <span class="material-symbols-rounded" style="font-size: 16px;">download</span> ${linkLabel}
+                  </a>
+                </div>
               </div>
             `;
             feedback.style.display = 'flex';
@@ -1007,7 +1175,7 @@
 
           if (form) form.reset();
 
-          // Reset chip selection to Tablet
+          // Reset chip selection to Tablet & Leafriend
           chips.forEach((c, idx) => {
             if (idx === 0) {
               c.classList.add('active');
@@ -1017,6 +1185,12 @@
               c.classList.remove('active');
             }
           });
+          contactChips.forEach((c, idx) => {
+            c.classList.toggle('active', idx === 0);
+            const r = c.querySelector('input');
+            if (r) r.checked = idx === 0;
+          });
+          updateContactInputMeta();
 
         } catch (err) {
           console.error('Error submitting beta registration:', err);
