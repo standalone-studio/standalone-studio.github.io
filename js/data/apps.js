@@ -96,8 +96,11 @@
         id: 'Pengujian Tertutup'
       },
       icon: 'assets/icons/leafile_icon.webp',
+      thumbnail: 'assets/images/screenshot_leafile/thumbnail_leafile.webp',
       symbol: 'description',
       page: 'leafile/',
+      actionUrl: 'leafile/#preregister',
+      actionLabel: 'Pre-register',
       tagline: {
         en: '3D page-turning document editor & reader.',
         id: 'Pengolah dokumen & pembaca buku 3D.'

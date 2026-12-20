@@ -4,69 +4,396 @@
   <meta charset="UTF-8">
   <meta name="google-site-verification" content="1hWeK7uRG7fk2pqx_jTE9qWvT1CCHcU8YiCxYLmanOg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Leafile - Pengolah dokumen & pembaca buku 3D dalam Ekosistem Paperleaf. Standalone Studio.">
-  <meta name="author" content="Standalone Studio">
+  <meta name="description" content="Leafile - Pengolah dokumen & pembaca buku 3D dalam Ekosistem Paperleaf oleh Standalone Studio. Dukung ukuran kertas fisik, ekspor PDF & DOCX WYSIWYG, cetak cerdas, dan pembaca PDF/EPUB.">
+  <meta name="keywords" content="Leafile, Standalone Studio, Paperleaf, Pengolah Dokumen Android, Pembaca PDF 3D, Editor PDF, Buku 3D, Said Attaufiq, Saeful Fitri">
+  <meta name="author" content="Said Attaufiq (Saeful Fitri) - Standalone Studio">
   <meta name="theme-color" content="#090909">
   <link rel="canonical" href="https://standalonestudio.site/leafile/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://standalonestudio.site/leafile/">
+  <meta property="og:title" content="Leafile - Pengolah Dokumen & Pembaca Buku 3D | Standalone Studio">
+  <meta property="og:description" content="Tulis dokumen ukuran kertas fisik, edit & baca PDF dengan efek lipat 3D nyata, serta ekspor ke DOCX, PDF, TXT, dan .lfile.">
+  <meta property="og:image" content="https://standalonestudio.site/assets/images/screenshot_leafile/thumbnail_leafile.webp">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://standalonestudio.site/leafile/">
+  <meta property="twitter:title" content="Leafile - Pengolah Dokumen & Pembaca Buku 3D | Standalone Studio">
+  <meta property="twitter:description" content="Tulis dokumen ukuran kertas fisik, edit & baca PDF dengan efek lipat 3D nyata, serta ekspor ke DOCX, PDF, TXT, dan .lfile.">
+  <meta property="twitter:image" content="https://standalonestudio.site/assets/images/screenshot_leafile/thumbnail_leafile.webp">
+
+  <!-- JSON-LD SoftwareApplication Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Leafile",
+    "operatingSystem": "Android",
+    "applicationCategory": "ProductivityApplication",
+    "description": "Pengolah dokumen ukuran kertas fisik dan pembaca buku 3D dalam Ekosistem Paperleaf oleh Standalone Studio.",
+    "image": "https://standalonestudio.site/assets/icons/leafile_icon.webp",
+    "author": {
+      "@type": "Person",
+      "name": "Said Attaufiq",
+      "alternateName": "Saeful Fitri",
+      "url": "https://standalonestudio.site/developer.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Standalone Studio",
+      "url": "https://standalonestudio.site/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "IDR"
+    },
+    "url": "https://standalonestudio.site/leafile/"
+  }
+  </script>
+
   <title>Leafile - Standalone Studio</title>
+
+  <!-- Google Fonts - Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Material Symbols Rounded -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0">
+
+  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="icon" href="../assets/icons/stalone_white.png" type="image/png">
 </head>
 <body>
-  <nav class="navbar scrolled" id="navbar">
+
+  <!-- NAVBAR -->
+  <nav class="navbar liquid-glass" id="navbar">
+    <div class="liquid-glass-highlight"></div>
     <div class="navbar-inner">
       <div class="navbar-left">
         <a href="../" class="navbar-brand" aria-label="Standalone Studio Home">
-          <div class="brand-icon"><img src="../assets/icons/stalone_white.png" alt="Standalone Studio Logo" width="28" height="28"></div>
+          <div class="brand-icon">
+            <img src="../assets/icons/stalone_white.png" alt="Standalone Studio Logo" width="28" height="28">
+          </div>
           <span>Standalone Studio</span>
         </a>
       </div>
+
       <div class="navbar-nav">
         <a href="../" class="nav-link" data-id="Beranda" data-en="Home">Beranda</a>
         <div class="nav-item">
-          <a href="../apps.html" class="nav-link active" data-id="Aplikasi" data-en="Apps">Aplikasi</a>
+          <a href="../apps.html" class="nav-link active" data-i18n="nav_apps">Aplikasi</a>
           <div class="dropdown-menu">
             <a href="../paperleaf/" class="dropdown-link">Paperleaf</a>
-            <a href="../leafile/" class="dropdown-link">Leafile</a>
-            <a href="../sketchleaf/" class="dropdown-link">Sketchleaf</a>
             <a href="../leafpaint/" class="dropdown-link">LeafPaint</a>
             <a href="../leafstudio/" class="dropdown-link">LeafStudio</a>
+            <a href="./" class="dropdown-link active">Leafile</a>
+            <a href="../sketchleaf/" class="dropdown-link">Sketchleaf</a>
             <a href="../leafmusic/" class="dropdown-link">LeafMusic</a>
           </div>
         </div>
-        <a href="../support.html" class="nav-link" data-id="Dukungan" data-en="Support">Dukungan</a>
-        <a href="../about.html" class="nav-link" data-id="Tentang Kami" data-en="About">Tentang Kami</a>
+        <div class="nav-item">
+          <a href="../store.html" class="nav-link" data-i18n="nav_market">Leaf Market</a>
+          <div class="dropdown-menu">
+            <a href="../store.html?category=COVER" class="dropdown-link">Sampul Buku</a>
+            <a href="../store.html?category=BOOK" class="dropdown-link">Buku</a>
+            <a href="../store.html?category=TEMPLATE" class="dropdown-link">Template</a>
+            <a href="../store.html?category=STICKER" class="dropdown-link">Sticker</a>
+            <a href="../store.html?category=THEME" class="dropdown-link">Tema</a>
+          </div>
+        </div>
+        <a href="../support.html" class="nav-link" data-i18n="nav_support">Dukungan</a>
+        <div class="nav-item">
+          <a href="../about.html" class="nav-link" data-i18n="nav_about">Tentang Kami</a>
+          <div class="dropdown-menu">
+            <a href="../about.html" class="dropdown-link" data-i18n="nav_about_eco">Ekosistem</a>
+            <a href="../developer.html" class="dropdown-link" data-i18n="nav_about_dev">Pengembang</a>
+          </div>
+        </div>
       </div>
+
       <div class="navbar-right">
-        <button class="lang-toggle-btn" id="pageLangToggle" type="button" aria-label="Ganti Bahasa">ID</button>
-        <a href="../" class="navbar-btn" aria-label="Beranda"><span class="material-symbols-rounded">home</span></a>
+        <button class="lang-toggle-btn" id="langToggleBtn" type="button" aria-label="Ganti Bahasa">
+          ID
+        </button>
+
+        <button class="navbar-btn" aria-label="Cari" id="searchToggle" type="button">
+          <span class="material-symbols-rounded">search</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuToggle" type="button" aria-label="Buka Menu" aria-expanded="false">
+          <span class="material-symbols-rounded">menu</span>
+        </button>
       </div>
     </div>
   </nav>
 
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-nav">
+      <a href="../" class="mobile-menu-link" data-id="Beranda" data-en="Home">Beranda</a>
+      <a href="../apps.html" class="mobile-menu-link active" data-i18n="nav_apps">Aplikasi</a>
+      <a href="../store.html" class="mobile-menu-link" data-i18n="nav_market">Leaf Market</a>
+      <a href="../support.html" class="mobile-menu-link" data-i18n="nav_support">Dukungan</a>
+      <a href="../about.html" class="mobile-menu-link" data-i18n="nav_about_eco">Ekosistem</a>
+      <a href="../developer.html" class="mobile-menu-link" data-i18n="nav_about_dev">Pengembang</a>
+      <a href="privacy.html" class="mobile-menu-link" data-i18n="footer_privacy">Kebijakan Privasi</a>
+    </div>
+  </div>
+
+  <!-- Search Panel -->
+  <div class="search-panel" id="searchPanel">
+    <div class="search-panel-inner">
+      <span class="material-symbols-rounded">search</span>
+      <input type="text" placeholder="Cari aplikasi, fitur, atau aset..." data-i18n-placeholder="search_placeholder" aria-label="Cari aplikasi">
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
   <main class="page-content container app-detail-page">
+
     <a href="../apps.html" class="back-link fade-in visible">
       <span class="material-symbols-rounded">arrow_back</span>
-      <span data-id="Kembali ke Aplikasi" data-en="Back to Apps">Kembali ke Aplikasi</span>
+      <span data-i18n="btn_back_apps">Kembali ke Aplikasi</span>
     </a>
 
-    <header class="section-header fade-in visible" style="margin-top: 24px;">
-      <img src="../assets/icons/leafile_icon.webp" alt="Leafile Icon" width="84" height="84" style="border-radius: 20px; margin: 0 auto 16px auto; display: block; box-shadow: 0 12px 32px rgba(0,0,0,0.45);">
-      <span class="label" data-id="Pengujian Tertutup" data-en="Closed Testing">Pengujian Tertutup</span>
-      <h1 class="heading-lg">Leafile</h1>
-      <p class="body-md" style="max-width: 680px; margin: 12px auto 0 auto;" data-id="Pengolah dokumen & pembaca buku 3D dalam Ekosistem Paperleaf." data-en="3D page-turning document editor & book reader in the Paperleaf Ecosystem.">Pengolah dokumen & pembaca buku 3D dalam Ekosistem Paperleaf.</p>
-    </header>
-
-    <section class="section fade-in visible" style="padding-top: 12px;">
-      <div class="app-card" style="padding: 32px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; margin-bottom: 24px;">
-        <p class="body-md" data-id="Leafile menggabungkan keleluasaan pengolah dokumen ukuran kertas fisik (A4, F4, Legal, Letter, B5, hingga A5) dengan pengalaman membalik halaman buku 3D yang nyata. Tulis laporan, makalah, atau catatan kertas satuan, ekspor ke PDF & DOCX WYSIWYG, cetak depan-belakang otomatis, berkolaborasi secara langsung, hingga membaca file PDF, DOCX, TXT, dan EPUB dengan nyaman." data-en="Leafile combines real-paper document editing (A4, F4, Legal, Letter, B5, to A5) with a tactile 3D page-turning bookshelf. Write reports, academic papers, or single-sheet notes, export WYSIWYG PDF & DOCX, print with automatic smart duplex book layout, collaborate live, and read PDF, DOCX, TXT, and EPUB effortlessly.">Leafile menggabungkan keleluasaan pengolah dokumen ukuran kertas fisik (A4, F4, Legal, Letter, B5, hingga A5) dengan pengalaman membalik halaman buku 3D yang nyata. Tulis laporan, makalah, atau catatan kertas satuan, ekspor ke PDF & DOCX WYSIWYG, cetak depan-belakang otomatis, berkolaborasi secara langsung, hingga membaca file PDF, DOCX, TXT, dan EPUB dengan nyaman.</p>
+    <!-- App Detail Hero -->
+    <section class="app-detail-hero-section">
+      <div class="app-detail-hero fade-in visible">
+        <div class="app-detail-icon">
+          <img src="../assets/icons/leafile_icon.webp" alt="Leafile Icon" width="96" height="96" loading="lazy">
+        </div>
+        <div class="app-detail-meta">
+          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px;">
+            <h1 class="app-detail-name" style="margin: 0;">Leafile</h1>
+            <span class="status-badge early-access">
+              <span class="status-dot"></span>
+              <span data-id="Pengujian Tertutup" data-en="Closed Testing">Pengujian Tertutup</span>
+            </span>
+          </div>
+          <p class="app-detail-slogan" data-i18n="leafile_slogan">Pengolah dokumen & pembaca buku 3D dalam Ekosistem Paperleaf.</p>
+          <div class="app-detail-actions">
+            <a href="#preregister" class="btn btn-primary" style="padding: 10px 22px;">
+              <span class="material-symbols-rounded">how_to_reg</span>
+              <span data-i18n="btn_preregister">Pre-register</span>
+            </a>
+            <a href="https://play.google.com/apps/internaltest/4701720415999535261" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <span class="material-symbols-rounded">download</span>
+              <span data-i18n="leafile_btn_test_download">Unduh Versi Pengujian</span>
+            </a>
+          </div>
+        </div>
       </div>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px;">
+      <!-- Screenshot Showcase Gallery (Tablet, Foldable, Phone) -->
+      <div class="fade-in visible" id="preview-gallery" style="margin-top: 32px; margin-bottom: 24px;">
+        <div class="gallery-showcase-header">
+          <h2 class="heading-md mb-8" data-i18n="leafile_preview_title">Pratinjau Antarmuka Leafile</h2>
+          <p class="body-md mb-20" style="color: #A1A1AA; max-width: 640px; margin-left: auto; margin-right: auto;" data-i18n="leafile_preview_desc">
+            Dirancang presisi dan adaptif untuk pengalaman terbaik di tablet, perangkat lipat (foldable), maupun ponsel.
+          </p>
+
+          <!-- Segmented Device Switcher -->
+          <div class="gallery-segmented-control" role="tablist" aria-label="Mode Pratinjau Perangkat">
+            <button type="button" class="gallery-tab-btn active" data-device="tablet" role="tab" aria-selected="true">
+              <span class="material-symbols-rounded">tablet_android</span>
+              <span data-i18n="preview_mode_tablet">Tampilan Tablet</span>
+            </button>
+            <button type="button" class="gallery-tab-btn" data-device="foldable" role="tab" aria-selected="false">
+              <span class="material-symbols-rounded">devices_fold</span>
+              <span data-i18n="preview_mode_foldable">Tampilan Foldable</span>
+            </button>
+            <button type="button" class="gallery-tab-btn" data-device="phone" role="tab" aria-selected="false">
+              <span class="material-symbols-rounded">smartphone</span>
+              <span data-i18n="preview_mode_phone">Tampilan Ponsel</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Gallery Track with Arrow Navigation -->
+        <div class="gallery-track-wrapper">
+          <button type="button" class="gallery-nav-btn prev" id="galleryPrevBtn" aria-label="Geser ke kiri">
+            <span class="material-symbols-rounded">chevron_left</span>
+          </button>
+
+          <!-- Tablet Gallery (Active by default) -->
+          <div class="gallery-scroll-container mode-leafile-tablet" id="galleryTablet">
+            <div class="gallery-card" data-index="0" data-device="tablet">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-reader-3d.webp" alt="Pembaca PDF dengan efek lipat 3D nyata" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pembaca PDF Efek Lipat 3D" data-en="3D Page-Turning PDF Reader">Pembaca PDF Efek Lipat 3D</div>
+            </div>
+
+            <div class="gallery-card" data-index="1" data-device="tablet">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-doc-editor.webp" alt="Editor dokumen dengan fitur pengeditan teks lengkap" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pengolah Dokumen Lengkap" data-en="Full Document Editor">Pengolah Dokumen Lengkap</div>
+            </div>
+
+            <div class="gallery-card" data-index="2" data-device="tablet">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-pdf-editor.webp" alt="Pengeditan dan anotasi file PDF" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pengeditan & Anotasi PDF" data-en="PDF Editing & Annotation">Pengeditan & Anotasi PDF</div>
+            </div>
+
+            <div class="gallery-card" data-index="3" data-device="tablet">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-single-3d.webp" alt="Pembaca PDF mode single dengan efek lipatan 3D" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Mode Single Lipatan 3D" data-en="Single-Page 3D Fold Mode">Mode Single Lipatan 3D</div>
+            </div>
+
+            <div class="gallery-card" data-index="4" data-device="tablet">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-scan-storage.webp" alt="Pindai file dokumen PDF dari penyimpanan" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pindai Dokumen Penyimpanan" data-en="Scan Documents from Storage">Pindai Dokumen Penyimpanan</div>
+            </div>
+
+            <div class="gallery-card" data-index="5" data-device="tablet">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-camera-scan.webp" alt="Pemindai file dokumen dengan kamera" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pemindai Dokumen Kamera" data-en="Camera Document Scanner">Pemindai Dokumen Kamera</div>
+            </div>
+
+            <div class="gallery-card" data-index="6" data-device="tablet">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-export-share.webp" alt="Simpan dan bagikan format .docx, .pdf, .txt, dan .lfile" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Ekspor DOCX, PDF, TXT & .lfile" data-en="Export DOCX, PDF, TXT & .lfile">Ekspor DOCX, PDF, TXT & .lfile</div>
+            </div>
+          </div>
+
+          <!-- Foldable Gallery (Initially Hidden) -->
+          <div class="gallery-scroll-container mode-leafile-foldable" id="galleryFoldable" style="display: none;">
+            <div class="gallery-card" data-index="0" data-device="foldable">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Foldable/fold-leafile-doc-editor.webp" alt="Buat file dokumen di perangkat foldable" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Buat File Dokumen" data-en="Create Document Files">Buat File Dokumen</div>
+            </div>
+
+            <div class="gallery-card" data-index="1" data-device="foldable">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Foldable/fold-leafile-reader-3d.webp" alt="Pembaca PDF dengan efek lipat 3D nyata di foldable" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pembaca PDF Efek Lipat 3D" data-en="3D Page-Turning PDF Reader">Pembaca PDF Efek Lipat 3D</div>
+            </div>
+
+            <div class="gallery-card" data-index="2" data-device="foldable">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Foldable/fold-leafile-scan-review.webp" alt="Pindai dokumen PDF, TXT, EPUB dan review mode single atau dual" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pindai & Mode Single/Dual" data-en="Scan & Single/Dual Review">Pindai & Mode Single/Dual</div>
+            </div>
+
+            <div class="gallery-card" data-index="3" data-device="foldable">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Foldable/fold-leafile-doc-manager.webp" alt="Fitur manajemen file dokumen" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Manajemen File Dokumen" data-en="Document File Management">Manajemen File Dokumen</div>
+            </div>
+
+            <div class="gallery-card" data-index="4" data-device="foldable">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Foldable/fold-leafile-camera-scan.webp" alt="Pindai dokumen fisik menjadi buku PDF" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pindai Fisik ke Buku PDF" data-en="Scan Physical Docs to PDF Book">Pindai Fisik ke Buku PDF</div>
+            </div>
+
+            <div class="gallery-card" data-index="5" data-device="foldable">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Foldable/fold-leafile-export-share.webp" alt="Bagikan file dalam format .docx, .pdf, .txt, .lfile" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Ekspor DOCX, PDF, TXT & .lfile" data-en="Export DOCX, PDF, TXT & .lfile">Ekspor DOCX, PDF, TXT & .lfile</div>
+            </div>
+
+            <div class="gallery-card" data-index="6" data-device="foldable">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Foldable/fold-leafile-pdf-editor.webp" alt="Fitur pengeditan file PDF di foldable" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pengeditan & Anotasi PDF" data-en="PDF Editing & Annotation">Pengeditan & Anotasi PDF</div>
+            </div>
+          </div>
+
+          <!-- Phone Gallery (Initially Hidden) -->
+          <div class="gallery-scroll-container mode-leafile-phone" id="galleryPhone" style="display: none;">
+            <div class="gallery-card" data-index="0" data-device="phone">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Phone/phone-leafile-doc-editor.webp" alt="Buat dan edit dokumen di ponsel" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Buat & Edit Dokumen" data-en="Create & Edit Documents">Buat & Edit Dokumen</div>
+            </div>
+
+            <div class="gallery-card" data-index="1" data-device="phone">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Phone/phone-leafile-bookshelf.webp" alt="Kreasikan file dalam bentuk buku" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Rak Buku & Kertas" data-en="Bookshelf & Single Sheets">Rak Buku & Kertas</div>
+            </div>
+
+            <div class="gallery-card" data-index="2" data-device="phone">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Phone/phone-leafile-scan-storage.webp" alt="Pindai file PDF dari penyimpanan di ponsel" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Pindai PDF Penyimpanan" data-en="Scan PDF from Storage">Pindai PDF Penyimpanan</div>
+            </div>
+
+            <div class="gallery-card" data-index="3" data-device="phone">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Phone/phone-leafile-doc-manager.webp" alt="Atur dan sesuaikan dokumen" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Atur & Kelola Halaman" data-en="Organize & Manage Pages">Atur & Kelola Halaman</div>
+            </div>
+
+            <div class="gallery-card" data-index="4" data-device="phone">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Phone/phone-leafile-reader-3d.webp" alt="Baca file PDF dengan efek lipat 3D di ponsel" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Baca PDF Efek Lipat 3D" data-en="3D Page-Flip PDF Reader">Baca PDF Efek Lipat 3D</div>
+            </div>
+
+            <div class="gallery-card" data-index="5" data-device="phone">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Phone/phone-leafile-export-share.webp" alt="Bagikan dokumen dalam format .docx, .pdf, .txt, .lfile" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Ekspor & Cetak Cerdas" data-en="Export & Smart Print">Ekspor & Cetak Cerdas</div>
+            </div>
+
+            <div class="gallery-card" data-index="6" data-device="phone">
+              <div class="gallery-img-box">
+                <img src="../assets/images/screenshot_leafile/Phone/phone-leafile-pdf-editor.webp" alt="PDF Editor di ponsel" loading="lazy">
+              </div>
+              <div class="gallery-card-label" data-id="Editor PDF Lengkap" data-en="Complete PDF Editor">Editor PDF Lengkap</div>
+            </div>
+          </div>
+
+          <button type="button" class="gallery-nav-btn next" id="galleryNextBtn" aria-label="Geser ke kanan">
+            <span class="material-symbols-rounded">chevron_right</span>
+          </button>
+        </div>
+
+        <div class="gallery-hint-row">
+          <span class="material-symbols-rounded" style="font-size: 16px;">touch_app</span>
+          <span data-i18n="preview_hint">Klik gambar untuk membuka pratinjau penuh yang dapat digeser</span>
+        </div>
+      </div>
+
+      <!-- Description Card -->
+      <div class="app-card fade-in visible" style="padding: 32px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; margin-bottom: 24px;">
+        <p class="body-md" data-id="Leafile menggabungkan keleluasaan pengolah dokumen ukuran kertas fisik (A4, F4, Legal, Letter, B5, hingga A5) dengan pengalaman membalik halaman buku 3D yang nyata. Tulis laporan, makalah, atau catatan kertas satuan, ekspor ke PDF & DOCX WYSIWYG, cetak depan-belakang otomatis, berkolaborasi secara langsung, hingga membaca dan mengedit file PDF, DOCX, TXT, serta EPUB dengan nyaman." data-en="Leafile combines real-paper document editing (A4, F4, Legal, Letter, B5, to A5) with a tactile 3D page-turning bookshelf. Write reports, academic papers, or single-sheet notes, export WYSIWYG PDF & DOCX, print with automatic smart duplex book layout, collaborate live, and read or annotate PDF, DOCX, TXT, and EPUB effortlessly.">Leafile menggabungkan keleluasaan pengolah dokumen ukuran kertas fisik (A4, F4, Legal, Letter, B5, hingga A5) dengan pengalaman membalik halaman buku 3D yang nyata. Tulis laporan, makalah, atau catatan kertas satuan, ekspor ke PDF & DOCX WYSIWYG, cetak depan-belakang otomatis, berkolaborasi secara langsung, hingga membaca dan mengedit file PDF, DOCX, TXT, serta EPUB dengan nyaman.</p>
+      </div>
+
+      <!-- Key Features Grid -->
+      <div class="fade-in visible" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px;">
         <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
           <span class="material-symbols-rounded" style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px; display: inline-block;">menu_book</span>
           <h3 class="heading-sm mb-8" data-id="Rak Buku 3D & Kertas Satuan" data-en="3D Bookshelf & Single-Sheet Notes">Rak Buku 3D & Kertas Satuan</h3>
@@ -79,63 +406,876 @@
         </div>
         <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
           <span class="material-symbols-rounded" style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px; display: inline-block;">auto_stories</span>
-          <h3 class="heading-sm mb-8" data-id="Pembaca PDF & EPUB Instan" data-en="Instant PDF & EPUB Reader">Pembaca PDF & EPUB Instan</h3>
-          <p class="body-sm" style="color: #B8B8B8;" data-id="Lazy rendering tanpa batas 120 halaman membuat dokumen ratusan halaman terbuka ringan dan cepat." data-en="On-demand lazy rendering with no 120-page cap lets large books open fast while saving storage.">Lazy rendering tanpa batas 120 halaman membuat dokumen ratusan halaman terbuka ringan dan cepat.</p>
+          <h3 class="heading-sm mb-8" data-id="Pembaca & Editor PDF Instan" data-en="Instant PDF Reader & Editor">Pembaca & Editor PDF Instan</h3>
+          <p class="body-sm" style="color: #B8B8B8;" data-id="Lazy rendering ringan tanpa batas halaman, lengkap dengan highlight, revisi, coret, dan catatan langsung di PDF." data-en="Lightweight lazy rendering with no page cap, complete with highlight, revision, strikethrough, and PDF notes.">Lazy rendering ringan tanpa batas halaman, lengkap dengan highlight, revisi, coret, dan catatan langsung di PDF.</p>
         </div>
         <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
           <span class="material-symbols-rounded" style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px; display: inline-block;">backup</span>
           <h3 class="heading-sm mb-8" data-id="Cadangan Mandiri .lfile & Kolaborasi" data-en="Self-Contained .lfile Backup & Live Collab">Cadangan Mandiri .lfile & Kolaborasi</h3>
-          <p class="body-sm" style="color: #B8B8B8;" data-id="Cadangkan dokumen buatan/editan Anda beserta gambar dalam 1 arsip .lfile dan kolaborasi real-time." data-en="Back up your authored and edited documents with images into portable .lfile archives and collaborate live.">Cadangkan dokumen buatan/editan Anda beserta gambar dalam 1 arsip .lfile dan kolaborasi real-time.</p>
-        </div>
-      </div>
-
-      <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
-        <h3 class="heading-sm mb-12" data-id="Dokumen Legal & Privasi Leafile" data-en="Leafile Legal & Privacy">Dokumen Legal & Privasi Leafile</h3>
-        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-          <a href="privacy.html" class="btn btn-secondary" data-id="Kebijakan Privasi" data-en="Privacy Policy">Kebijakan Privasi</a>
-          <a href="term_of_service.html" class="btn btn-secondary" data-id="Syarat & Ketentuan" data-en="Terms of Service">Syarat & Ketentuan</a>
-          <a href="delete-account.html" class="btn btn-secondary" data-id="Hapus Akun & Data" data-en="Delete Account & Data">Hapus Akun & Data</a>
+          <p class="body-sm" style="color: #B8B8B8;" data-id="Cadangkan dokumen beserta gambar dalam 1 arsip .lfile, pindai dokumen kamera, dan kolaborasi real-time." data-en="Back up documents with images into portable .lfile archives, scan physical docs via camera, and collaborate live.">Cadangkan dokumen beserta gambar dalam 1 arsip .lfile, pindai dokumen kamera, dan kolaborasi real-time.</p>
         </div>
       </div>
     </section>
+
+    <!-- Pre-register Closed Testing Form -->
+    <section class="section prereg-section fade-in visible" id="preregister" style="padding-top: 24px;">
+      <div class="prereg-card">
+        <div class="prereg-header">
+          <div class="prereg-badge">
+            <span class="material-symbols-rounded" style="font-size: 14px;">verified_user</span>
+            <span data-i18n="leafile_prereg_badge">PENGUJIAN TERTUTUP</span>
+          </div>
+          <h2 class="heading-md mb-12" data-i18n="leafile_prereg_title">Pre-register Penguji Leafile</h2>
+          <p class="body-md" style="color: #A1A1AA;" data-i18n="leafile_prereg_desc">
+            Daftarkan email Google Play Anda serta kontak yang bisa dihubungi agar kami dapat mengabari segera setelah akses penguji Anda aktif.
+          </p>
+        </div>
+
+        <form id="leafilePreregForm">
+          <!-- Input Email Google Play -->
+          <div class="prereg-form-group">
+            <label for="userEmail" class="prereg-label" data-i18n="prereg_email_label">Email Akun Google Play</label>
+            <div class="prereg-input-wrapper">
+              <span class="material-symbols-rounded prereg-input-icon">mail</span>
+              <input type="email" id="userEmail" class="prereg-input" placeholder="nama@gmail.com" data-i18n-placeholder="prereg_email_placeholder" required autocomplete="email">
+            </div>
+          </div>
+
+          <!-- Pilihan Perangkat -->
+          <div class="prereg-form-group">
+            <label class="prereg-label" data-i18n="prereg_device_label">Perangkat Pengujian Utama</label>
+            <div class="device-chips">
+              <label class="device-chip active">
+                <input type="radio" name="device" value="Tablet" checked>
+                <span class="material-symbols-rounded">tablet_android</span>
+                <span data-i18n="prereg_device_tablet">Tablet</span>
+              </label>
+              <label class="device-chip">
+                <input type="radio" name="device" value="Ponsel">
+                <span class="material-symbols-rounded">smartphone</span>
+                <span data-i18n="leafile_device_phone">Ponsel</span>
+              </label>
+              <label class="device-chip">
+                <input type="radio" name="device" value="Keduanya">
+                <span class="material-symbols-rounded">devices</span>
+                <span data-i18n="prereg_device_both">Keduanya</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Pilihan Kontak yang Bisa Dihubungi -->
+          <div class="prereg-form-group">
+            <label class="prereg-label" data-i18n="leafile_contact_label">Kontak yang Bisa Dihubungi</label>
+            <div class="contact-chips" id="contactPlatformChips">
+              <label class="contact-chip active">
+                <input type="radio" name="contactPlatform" value="Paperleaf Leafriend" checked>
+                <span class="material-symbols-rounded">group</span>
+                <span>Leafriend</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="Instagram">
+                <span class="material-symbols-rounded">photo_camera</span>
+                <span>Instagram</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="Email">
+                <span class="material-symbols-rounded">alternate_email</span>
+                <span>Email</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="WhatsApp">
+                <span class="material-symbols-rounded">chat</span>
+                <span>WhatsApp</span>
+              </label>
+              <label class="contact-chip">
+                <input type="radio" name="contactPlatform" value="Telegram">
+                <span class="material-symbols-rounded">send</span>
+                <span>Telegram</span>
+              </label>
+            </div>
+
+            <label for="contactValue" class="prereg-label" id="contactInputLabel" style="margin-top: 12px;" data-id="Username Paperleaf Leafriend" data-en="Paperleaf Leafriend Username">Username Paperleaf Leafriend</label>
+            <div class="prereg-input-wrapper">
+              <span class="material-symbols-rounded prereg-input-icon" id="contactInputIcon">group</span>
+              <input type="text" id="contactValue" class="prereg-input" placeholder="@username_leafriend" required>
+            </div>
+            <p class="prereg-helper-text" data-i18n="leafile_contact_hint">
+              Kontak ini akan digunakan untuk menghubungi Anda saat email Google Play Anda sudah selesai didaftarkan sebagai penguji.
+            </p>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn btn-primary prereg-submit-btn" id="submitBetaBtn">
+            <span class="material-symbols-rounded" id="btnIcon">how_to_reg</span>
+            <span id="btnText" data-i18n="prereg_submit">Daftar Penguji Beta</span>
+          </button>
+
+          <!-- Feedback Status Box -->
+          <div id="formFeedback" style="display: none;"></div>
+        </form>
+
+        <!-- Internal Test Download Link Banner -->
+        <div class="prereg-test-banner">
+          <div class="prereg-test-banner-info">
+            <div class="prereg-test-banner-title">
+              <span class="material-symbols-rounded" style="font-size: 20px;">android</span>
+              <span data-i18n="leafile_test_banner_title">Email Sudah Didaftarkan?</span>
+            </div>
+            <div class="prereg-test-banner-desc" data-i18n="leafile_test_banner_desc">
+              Setelah kami menghubungi bahwa email Anda telah terdaftar, unduh versi pengujian Leafile melalui tautan resmi Google Play berikut.
+            </div>
+          </div>
+          <a href="https://play.google.com/apps/internaltest/4701720415999535261" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span class="material-symbols-rounded">open_in_new</span>
+            <span data-i18n="leafile_test_banner_btn">Buka Link Pengujian</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal & Privacy Card -->
+    <section class="section fade-in visible" style="padding-top: 12px;">
+      <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
+        <h3 class="heading-sm mb-12" data-id="Dokumen Legal & Privasi Leafile" data-en="Leafile Legal & Privacy">Dokumen Legal & Privasi Leafile</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+          <a href="privacy.html" class="btn btn-secondary" data-i18n="footer_privacy">Kebijakan Privasi</a>
+          <a href="term_of_service.html" class="btn btn-secondary" data-i18n="footer_tos">Syarat & Ketentuan</a>
+          <a href="delete-account.html" class="btn btn-secondary" data-i18n="footer_delete_account">Hapus Akun & Data</a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
-        <div class="footer-links">
-          <a href="privacy.html" class="footer-link" data-id="Kebijakan Privasi" data-en="Privacy Policy">Kebijakan Privasi</a>
-          <a href="delete-account.html" class="footer-link" data-id="Hapus Akun & Data" data-en="Delete Account & Data">Hapus Akun & Data</a>
-          <a href="term_of_service.html" class="footer-link" data-id="Syarat & Ketentuan" data-en="Terms of Service">Syarat & Ketentuan</a>
-          <a href="../support.html" class="footer-link" data-id="Pusat Bantuan" data-en="Support">Pusat Bantuan</a>
-          <a href="../about.html" class="footer-link" data-id="Ekosistem" data-en="Ecosystem">Ekosistem</a>
-          <a href="../developer.html" class="footer-link" data-id="Pengembang" data-en="Developer">Pengembang</a>
+        <div class="footer-brand">
+          <div class="brand-icon">
+            <img src="../assets/icons/stalone_white.png" alt="Standalone Studio Logo" width="36" height="36" loading="lazy">
+          </div>
+          <span>Standalone Studio</span>
+
+          <!-- Official Social Media Links -->
+          <div class="social-links">
+            <!-- Instagram -->
+            <div class="social-item">
+              <a href="https://www.instagram.com/paperleaf.app/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                <svg class="social-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </a>
+              <div class="social-tooltip" role="menu">
+                <div class="tooltip-title">Instagram</div>
+                <a href="https://www.instagram.com/paperleaf.app/" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@paperleaf.app</span></a>
+                <a href="https://www.instagram.com/stalone.studio/" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@stalone.studio</span></a>
+                <a href="https://www.instagram.com/saidattaufiq/" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@saidattaufiq</span></a>
+              </div>
+            </div>
+
+            <!-- Threads -->
+            <div class="social-item">
+              <a href="https://www.threads.net/@paperleaf.app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Threads">
+                <svg class="social-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221Z"/>
+                </svg>
+              </a>
+              <div class="social-tooltip" role="menu">
+                <div class="tooltip-title">Threads</div>
+                <a href="https://www.threads.net/@paperleaf.app" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@paperleaf.app</span></a>
+                <a href="https://www.threads.net/@stalone.studio" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@stalone.studio</span></a>
+                <a href="https://www.threads.net/@saidattaufiq" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@saidattaufiq</span></a>
+              </div>
+            </div>
+
+            <!-- TikTok -->
+            <div class="social-item">
+              <a href="https://www.tiktok.com/@paperleaf.app" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="TikTok">
+                <svg class="social-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66a6.34 6.34 0 0 0 10.82 4.47 6.27 6.27 0 0 0 1.86-4.47V8.71a8.18 8.18 0 0 0 4.91 1.62v-3.64z"/>
+                </svg>
+              </a>
+              <div class="social-tooltip" role="menu">
+                <div class="tooltip-title">TikTok</div>
+                <a href="https://www.tiktok.com/@paperleaf.app" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@paperleaf.app</span></a>
+                <a href="https://www.tiktok.com/@stalone.studio" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@stalone.studio</span></a>
+                <a href="https://www.tiktok.com/@saidattaufiq" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>@saidattaufiq</span></a>
+              </div>
+            </div>
+
+            <!-- YouTube -->
+            <div class="social-item">
+              <a href="https://youtube.com/@standalonestudio-t1s" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube">
+                <svg class="social-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+              </a>
+              <div class="social-tooltip" role="menu">
+                <div class="tooltip-title">YouTube</div>
+                <a href="https://youtube.com/@standalonestudio-t1s" target="_blank" rel="noopener noreferrer" class="tooltip-item"><span>Standalone Studio</span></a>
+              </div>
+            </div>
+
+            <!-- Email -->
+            <div class="social-item">
+              <a href="mailto:stalone.studio@gmail.com" class="social-link" aria-label="Email">
+                <svg class="social-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                </svg>
+              </a>
+              <div class="social-tooltip" role="menu">
+                <div class="tooltip-title">Email Dukungan</div>
+                <a href="mailto:stalone.studio@gmail.com" class="tooltip-item"><span>stalone.studio@gmail.com</span></a>
+              </div>
+            </div>
+          </div>
         </div>
-        <p class="footer-copyright">&copy; 2026 Standalone Studio. <span data-id="Hak cipta dilindungi undang-undang." data-en="All rights reserved.">Hak cipta dilindungi undang-undang.</span></p>
+
+        <div class="footer-links">
+          <a href="privacy.html" class="footer-link" data-i18n="footer_privacy">Kebijakan Privasi</a>
+          <a href="delete-account.html" class="footer-link" data-i18n="footer_delete_account">Hapus Akun & Data</a>
+          <a href="term_of_service.html" class="footer-link" data-i18n="footer_tos">Syarat & Ketentuan</a>
+          <a href="../support.html" class="footer-link" data-i18n="footer_support">Pusat Bantuan</a>
+          <a href="../about.html" class="footer-link" data-i18n="footer_about">Ekosistem</a>
+          <a href="../developer.html" class="footer-link" data-i18n="footer_dev">Pengembang</a>
+        </div>
+
+        <p class="footer-copyright">&copy; 2026 Standalone Studio. <span data-i18n="footer_rights">Hak cipta dilindungi undang-undang.</span></p>
       </div>
     </div>
   </footer>
 
+  <!-- Interactive Lightbox Modal -->
+  <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+
+    <div class="lightbox-dialog">
+      <!-- Lightbox Header -->
+      <div class="lightbox-header">
+        <div class="lightbox-info">
+          <span class="material-symbols-rounded" id="lightboxDeviceIcon">tablet_android</span>
+          <span id="lightboxCounter">1 / 7</span>
+        </div>
+        <button type="button" class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Tutup Pratinjau">
+          <span class="material-symbols-rounded">close</span>
+        </button>
+      </div>
+
+      <!-- Lightbox Slide Stage (Swipeable) -->
+      <div class="lightbox-stage" id="lightboxStage">
+        <button type="button" class="lightbox-arrow lightbox-arrow-prev" id="lightboxPrevBtn" aria-label="Gambar Sebelumnya">
+          <span class="material-symbols-rounded">arrow_back_ios_new</span>
+        </button>
+
+        <div class="lightbox-slide" id="lightboxSlide">
+          <img src="../assets/images/screenshot_leafile/Tablet/tab-leafile-reader-3d.webp" alt="Pratinjau Layar Leafile" id="lightboxImg">
+        </div>
+
+        <button type="button" class="lightbox-arrow lightbox-arrow-next" id="lightboxNextBtn" aria-label="Gambar Berikutnya">
+          <span class="material-symbols-rounded">arrow_forward_ios</span>
+        </button>
+      </div>
+
+      <!-- Lightbox Footer -->
+      <div class="lightbox-footer">
+        <div class="lightbox-caption" id="lightboxCaption">Pembaca PDF Efek Lipat 3D</div>
+        <div class="lightbox-dots" id="lightboxDots"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/data/apps.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/app.js"></script>
   <script>
-    (function () {
-      var lang = localStorage.getItem('ss_lang') || 'id';
-      var btn = document.getElementById('pageLangToggle');
-      function applyLang(next) {
-        lang = next;
-        localStorage.setItem('ss_lang', lang);
-        document.documentElement.lang = lang;
-        if (btn) btn.textContent = lang.toUpperCase();
+    document.addEventListener('DOMContentLoaded', function () {
+      const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwS1qoFSu_L-eCmNCAbzc2UIb3LDCCauqR4cB5zUq2ip27j4Xu7P9bpFj5F455tAmTnZg/exec';
+      const INTERNAL_TEST_URL = 'https://play.google.com/apps/internaltest/4701720415999535261';
+
+      function isEnglish() {
+        if (window.SS && window.SS.i18n) {
+          if (typeof window.SS.i18n.getLang === 'function') {
+            return window.SS.i18n.getLang() === 'en';
+          }
+          if (window.SS.i18n.currentLang) {
+            return window.SS.i18n.currentLang === 'en';
+          }
+        }
+        return false;
+      }
+
+      // Apply data-id / data-en elements alongside SS.i18n
+      function syncInlineBilingual() {
+        const isEn = isEnglish();
         document.querySelectorAll('[data-id][data-en]').forEach(function (el) {
-          el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-id');
+          el.textContent = isEn ? el.getAttribute('data-en') : el.getAttribute('data-id');
         });
+        updateContactInputMeta();
       }
-      if (btn) {
+
+      window.addEventListener('ss:languageChanged', syncInlineBilingual);
+
+      // Device chips selection
+      const deviceChips = document.querySelectorAll('.device-chip');
+      deviceChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          deviceChips.forEach(function (c) { c.classList.remove('active'); });
+          this.classList.add('active');
+          const radio = this.querySelector('input[type="radio"]');
+          if (radio) radio.checked = true;
+        });
+      });
+
+      // Contact platform chips selection
+      const contactMetaMap = {
+        'Paperleaf Leafriend': {
+          icon: 'group',
+          labelId: 'Username Paperleaf Leafriend',
+          labelEn: 'Paperleaf Leafriend Username',
+          placeholderId: '@username_leafriend',
+          placeholderEn: '@leafriend_username',
+          type: 'text'
+        },
+        'Instagram': {
+          icon: 'photo_camera',
+          labelId: 'Username Instagram',
+          labelEn: 'Instagram Username',
+          placeholderId: '@username_instagram',
+          placeholderEn: '@instagram_username',
+          type: 'text'
+        },
+        'Email': {
+          icon: 'alternate_email',
+          labelId: 'Alamat Email Kontak',
+          labelEn: 'Contact Email Address',
+          placeholderId: 'kontak@email.com',
+          placeholderEn: 'contact@email.com',
+          type: 'email'
+        },
+        'WhatsApp': {
+          icon: 'chat',
+          labelId: 'Nomor WhatsApp',
+          labelEn: 'WhatsApp Number',
+          placeholderId: 'Contoh: 081234567890 atau +62812...',
+          placeholderEn: 'e.g. +6281234567890',
+          type: 'tel'
+        },
+        'Telegram': {
+          icon: 'send',
+          labelId: 'Username atau Nomor Telegram',
+          labelEn: 'Telegram Username or Number',
+          placeholderId: '@username atau +62812...',
+          placeholderEn: '@username or +62812...',
+          type: 'text'
+        }
+      };
+
+      const contactChips = document.querySelectorAll('.contact-chip');
+      const contactInputLabel = document.getElementById('contactInputLabel');
+      const contactInputIcon = document.getElementById('contactInputIcon');
+      const contactValueInput = document.getElementById('contactValue');
+
+      function updateContactInputMeta() {
+        const checked = document.querySelector('input[name="contactPlatform"]:checked');
+        const platform = checked ? checked.value : 'Paperleaf Leafriend';
+        const meta = contactMetaMap[platform] || contactMetaMap['Paperleaf Leafriend'];
+        const isEn = isEnglish();
+
+        if (contactInputLabel) {
+          contactInputLabel.textContent = isEn ? meta.labelEn : meta.labelId;
+        }
+        if (contactInputIcon) {
+          contactInputIcon.textContent = meta.icon;
+        }
+        if (contactValueInput) {
+          contactValueInput.placeholder = isEn ? meta.placeholderEn : meta.placeholderId;
+          contactValueInput.type = meta.type;
+        }
+      }
+
+      contactChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          contactChips.forEach(function (c) { c.classList.remove('active'); });
+          this.classList.add('active');
+          const radio = this.querySelector('input[type="radio"]');
+          if (radio) radio.checked = true;
+          updateContactInputMeta();
+          if (contactValueInput) contactValueInput.focus();
+        });
+      });
+
+      syncInlineBilingual();
+
+      // Smooth scroll to Pre-register form
+      document.querySelectorAll('a[href="#preregister"]').forEach(function (anchor) {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.getElementById('preregister');
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth' });
+            setTimeout(function () {
+              const input = document.getElementById('userEmail');
+              if (input) input.focus();
+            }, 450);
+          }
+        });
+      });
+
+      // ==========================================
+      // Screenshot Showcase & Interactive Lightbox
+      // ==========================================
+      const tabBtns = document.querySelectorAll('.gallery-tab-btn');
+      const galleries = {
+        tablet: document.getElementById('galleryTablet'),
+        foldable: document.getElementById('galleryFoldable'),
+        phone: document.getElementById('galleryPhone')
+      };
+      const galleryPrevBtn = document.getElementById('galleryPrevBtn');
+      const galleryNextBtn = document.getElementById('galleryNextBtn');
+
+      let currentDeviceMode = 'tablet';
+
+      const deviceIcons = {
+        tablet: 'tablet_android',
+        foldable: 'devices_fold',
+        phone: 'smartphone'
+      };
+
+      const galleryData = {
+        tablet: [
+          {
+            src: '../assets/images/screenshot_leafile/Tablet/tab-leafile-reader-3d.webp',
+            titleId: 'Pembaca PDF dengan efek lipat 3D nyata',
+            titleEn: 'PDF Reader with realistic 3D page-turning'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Tablet/tab-leafile-doc-editor.webp',
+            titleId: 'Buat dokumen dengan berbagai fitur pengeditan teks',
+            titleEn: 'Create documents with rich text editing tools'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Tablet/tab-leafile-pdf-editor.webp',
+            titleId: 'Tersedia pengeditan & anotasi file PDF',
+            titleEn: 'Built-in PDF editing & annotation tools'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Tablet/tab-leafile-single-3d.webp',
+            titleId: 'Pembaca PDF mode single dengan efek lipatan 3D',
+            titleEn: 'Single-page PDF reader with 3D page fold'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Tablet/tab-leafile-scan-storage.webp',
+            titleId: 'Pindai file dokumen PDF dari penyimpanan',
+            titleEn: 'Scan PDF documents from local storage'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Tablet/tab-leafile-camera-scan.webp',
+            titleId: 'Pemindai file dokumen dengan kamera',
+            titleEn: 'Physical document scanner with camera'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Tablet/tab-leafile-export-share.webp',
+            titleId: 'Simpan & bagikan dalam format .docx, .pdf, .txt, dan .lfile',
+            titleEn: 'Export & share in .docx, .pdf, .txt, and .lfile formats'
+          }
+        ],
+        foldable: [
+          {
+            src: '../assets/images/screenshot_leafile/Foldable/fold-leafile-doc-editor.webp',
+            titleId: 'Buat File Dokumen di layar Foldable',
+            titleEn: 'Create document files on Foldable screens'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Foldable/fold-leafile-reader-3d.webp',
+            titleId: 'Pembaca PDF dengan efek lipat 3D nyata',
+            titleEn: 'PDF Reader with realistic 3D page-turning'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Foldable/fold-leafile-scan-review.webp',
+            titleId: 'Pindai dokumen PDF, TXT, EPUB & review mode single/dual',
+            titleEn: 'Scan PDF, TXT, EPUB & review in single or dual mode'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Foldable/fold-leafile-doc-manager.webp',
+            titleId: 'Tersedia fitur manajemen file dokumen',
+            titleEn: 'Complete document page & file management'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Foldable/fold-leafile-camera-scan.webp',
+            titleId: 'Pindai dokumen fisik menjadi buku PDF',
+            titleEn: 'Scan physical documents into a PDF book'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Foldable/fold-leafile-export-share.webp',
+            titleId: 'Bagikan file dalam format .docx, .pdf, .txt, dan .lfile',
+            titleEn: 'Share files in .docx, .pdf, .txt, and .lfile formats'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Foldable/fold-leafile-pdf-editor.webp',
+            titleId: 'Tersedia fitur pengeditan file PDF',
+            titleEn: 'Built-in PDF editing & annotation'
+          }
+        ],
+        phone: [
+          {
+            src: '../assets/images/screenshot_leafile/Phone/phone-leafile-doc-editor.webp',
+            titleId: 'Buat dan edit dokumen dengan nyaman di ponsel',
+            titleEn: 'Create and edit documents comfortably on phone'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Phone/phone-leafile-bookshelf.webp',
+            titleId: 'Kreasikan file dalam bentuk buku & kertas',
+            titleEn: 'Organize files as books and single sheets'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Phone/phone-leafile-scan-storage.webp',
+            titleId: 'Pindai file PDF dari penyimpanan',
+            titleEn: 'Scan PDF files from storage'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Phone/phone-leafile-doc-manager.webp',
+            titleId: 'Atur dan sesuaikan halaman dokumen',
+            titleEn: 'Organize and customize document pages'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Phone/phone-leafile-reader-3d.webp',
+            titleId: 'Baca file PDF dengan efek lipat 3D',
+            titleEn: 'Read PDF files with 3D page-turning'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Phone/phone-leafile-export-share.webp',
+            titleId: 'Bagikan dokumen (.docx, .pdf, .txt, .lfile) & Cetak Cerdas',
+            titleEn: 'Share documents (.docx, .pdf, .txt, .lfile) & Smart Print'
+          },
+          {
+            src: '../assets/images/screenshot_leafile/Phone/phone-leafile-pdf-editor.webp',
+            titleId: 'Tersedia PDF editor lengkap',
+            titleEn: 'Complete PDF editor included'
+          }
+        ]
+      };
+
+      // Device Switcher Tab
+      tabBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          applyLang(lang === 'id' ? 'en' : 'id');
+          tabBtns.forEach(function (b) {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          this.classList.add('active');
+          this.setAttribute('aria-selected', 'true');
+          const device = this.getAttribute('data-device') || 'tablet';
+          currentDeviceMode = device;
+
+          Object.keys(galleries).forEach(function (key) {
+            if (galleries[key]) {
+              galleries[key].style.display = key === device ? 'flex' : 'none';
+              if (key === device) galleries[key].scrollLeft = 0;
+            }
+          });
+        });
+      });
+
+      // Gallery Scroll Navigation Buttons
+      if (galleryPrevBtn && galleryNextBtn) {
+        galleryPrevBtn.addEventListener('click', function () {
+          const activeContainer = galleries[currentDeviceMode];
+          if (activeContainer) {
+            const scrollAmount = currentDeviceMode === 'phone' ? 230 : 380;
+            activeContainer.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+          }
+        });
+
+        galleryNextBtn.addEventListener('click', function () {
+          const activeContainer = galleries[currentDeviceMode];
+          if (activeContainer) {
+            const scrollAmount = currentDeviceMode === 'phone' ? 230 : 380;
+            activeContainer.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+          }
         });
       }
-      applyLang(lang);
-    })();
+
+      // Lightbox Logic
+      const lightbox = document.getElementById('galleryLightbox');
+      const lightboxBackdrop = document.getElementById('lightboxBackdrop');
+      const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxDots = document.getElementById('lightboxDots');
+      const lightboxDeviceIcon = document.getElementById('lightboxDeviceIcon');
+      const lightboxPrevBtn = document.getElementById('lightboxPrevBtn');
+      const lightboxNextBtn = document.getElementById('lightboxNextBtn');
+      const lightboxSlide = document.getElementById('lightboxSlide');
+
+      let currentSlideIndex = 0;
+
+      function renderDots(total, activeIdx) {
+        if (!lightboxDots) return;
+        lightboxDots.innerHTML = '';
+        for (let i = 0; i < total; i++) {
+          const dot = document.createElement('div');
+          dot.className = 'lightbox-dot' + (i === activeIdx ? ' active' : '');
+          dot.addEventListener('click', function () {
+            currentSlideIndex = i;
+            updateLightboxView();
+          });
+          lightboxDots.appendChild(dot);
+        }
+      }
+
+      function updateLightboxView() {
+        const items = galleryData[currentDeviceMode];
+        if (!items || !items[currentSlideIndex]) return;
+
+        const currentItem = items[currentSlideIndex];
+        const title = isEnglish() ? currentItem.titleEn : currentItem.titleId;
+
+        if (lightboxImg) {
+          lightboxImg.src = currentItem.src;
+          lightboxImg.alt = title;
+        }
+        if (lightboxCaption) {
+          lightboxCaption.textContent = title;
+        }
+        if (lightboxCounter) {
+          lightboxCounter.textContent = (currentSlideIndex + 1) + ' / ' + items.length;
+        }
+        if (lightboxDeviceIcon) {
+          lightboxDeviceIcon.textContent = deviceIcons[currentDeviceMode] || 'tablet_android';
+        }
+        renderDots(items.length, currentSlideIndex);
+      }
+
+      function openLightbox(device, index) {
+        currentDeviceMode = device || 'tablet';
+        currentSlideIndex = parseInt(index, 10) || 0;
+        updateLightboxView();
+        if (lightbox) {
+          lightbox.classList.add('active');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeLightbox() {
+        if (lightbox) {
+          lightbox.classList.remove('active');
+          lightbox.setAttribute('aria-hidden', 'true');
+          document.body.style.overflow = '';
+        }
+      }
+
+      function nextSlide() {
+        const items = galleryData[currentDeviceMode];
+        if (!items || !items.length) return;
+        currentSlideIndex = (currentSlideIndex + 1) % items.length;
+        updateLightboxView();
+      }
+
+      function prevSlide() {
+        const items = galleryData[currentDeviceMode];
+        if (!items || !items.length) return;
+        currentSlideIndex = (currentSlideIndex - 1 + items.length) % items.length;
+        updateLightboxView();
+      }
+
+      const previewGallery = document.getElementById('preview-gallery');
+      if (previewGallery) {
+        previewGallery.addEventListener('click', function (e) {
+          const card = e.target.closest('.gallery-card');
+          if (card) {
+            e.preventDefault();
+            const device = card.getAttribute('data-device') || currentDeviceMode;
+            const index = card.getAttribute('data-index') || 0;
+            openLightbox(device, index);
+          }
+        });
+      }
+
+      if (lightboxCloseBtn) lightboxCloseBtn.addEventListener('click', closeLightbox);
+      if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+      if (lightboxNextBtn) lightboxNextBtn.addEventListener('click', nextSlide);
+      if (lightboxPrevBtn) lightboxPrevBtn.addEventListener('click', prevSlide);
+
+      document.addEventListener('keydown', function (e) {
+        if (!lightbox || !lightbox.classList.contains('active')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') nextSlide();
+        if (e.key === 'ArrowLeft') prevSlide();
+      });
+
+      // Swipe Gestures for Lightbox
+      let touchStartX = 0;
+      let touchEndX = 0;
+      let touchStartY = 0;
+      let isDragging = false;
+
+      if (lightboxSlide) {
+        lightboxSlide.addEventListener('touchstart', function (e) {
+          if (e.changedTouches && e.changedTouches[0]) {
+            touchStartX = e.changedTouches[0].screenX;
+            touchStartY = e.changedTouches[0].screenY;
+          }
+        }, { passive: true });
+
+        lightboxSlide.addEventListener('touchend', function (e) {
+          if (e.changedTouches && e.changedTouches[0]) {
+            touchEndX = e.changedTouches[0].screenX;
+            handleSwipeGesture(touchStartX, touchEndX, touchStartY, e.changedTouches[0].screenY);
+          }
+        }, { passive: true });
+
+        lightboxSlide.addEventListener('mousedown', function (e) {
+          touchStartX = e.clientX;
+          touchStartY = e.clientY;
+          isDragging = true;
+        });
+
+        window.addEventListener('mouseup', function (e) {
+          if (!isDragging) return;
+          isDragging = false;
+          touchEndX = e.clientX;
+          handleSwipeGesture(touchStartX, touchEndX, touchStartY, e.clientY);
+        });
+      }
+
+      function handleSwipeGesture(startX, endX, startY, endY) {
+        const deltaX = endX - startX;
+        const deltaY = endY - startY;
+        if (Math.abs(deltaX) > Math.abs(deltaY) && Math.abs(deltaX) > 35) {
+          if (deltaX < 0) nextSlide();
+          else prevSlide();
+        }
+      }
+
+      // ==========================================
+      // Pre-register Closed Testing Form Submission
+      // ==========================================
+      const form = document.getElementById('leafilePreregForm');
+      const submitBtn = document.getElementById('submitBetaBtn');
+      const btnIcon = document.getElementById('btnIcon');
+      const btnText = document.getElementById('btnText');
+      const feedback = document.getElementById('formFeedback');
+
+      async function processRegistration() {
+        const emailInput = document.getElementById('userEmail');
+        if (!emailInput) return;
+        const email = emailInput.value.trim();
+
+        if (!email || !email.includes('@') || !email.includes('.')) {
+          alert(isEnglish() ? 'Please enter a valid Google Play email address.' : 'Silakan masukkan alamat email Google Play yang valid.');
+          emailInput.focus();
+          return;
+        }
+
+        const contactVal = contactValueInput ? contactValueInput.value.trim() : '';
+        if (!contactVal) {
+          alert(isEnglish() ? 'Please enter your contact username, number, or email.' : 'Silakan isi kontak yang dapat dihubungi.');
+          if (contactValueInput) contactValueInput.focus();
+          return;
+        }
+
+        const deviceRadio = document.querySelector('input[name="device"]:checked');
+        const device = deviceRadio ? deviceRadio.value : 'Tablet';
+
+        const contactPlatformRadio = document.querySelector('input[name="contactPlatform"]:checked');
+        const contactPlatform = contactPlatformRadio ? contactPlatformRadio.value : 'Paperleaf Leafriend';
+
+        // UI Loading state
+        if (submitBtn) submitBtn.disabled = true;
+        if (btnIcon) btnIcon.style.display = 'none';
+        const originalText = btnText ? btnText.textContent : '';
+        const loadingText = isEnglish() ? 'Registering...' : 'Mendaftarkan...';
+        if (btnText) btnText.innerHTML = '<span class="prereg-spinner"></span> ' + loadingText;
+        if (feedback) feedback.style.display = 'none';
+
+        try {
+          await fetch(SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: {
+              'Content-Type': 'text/plain;charset=utf-8'
+            },
+            body: JSON.stringify({
+              app: 'Leafile',
+              email: email,
+              device: device,
+              contactPlatform: contactPlatform,
+              contactValue: contactVal
+            })
+          });
+
+          const isEn = isEnglish();
+          const title = isEn ? 'Registration Received!' : 'Pendaftaran Berhasil!';
+          const desc = isEn
+            ? 'Your Google Play email (' + email + ') has been recorded. We will contact you via ' + contactPlatform + ' (' + contactVal + ') once your tester access is ready.'
+            : 'Email Google Play Anda (' + email + ') telah dicatat. Kami akan menghubungi Anda melalui ' + contactPlatform + ' (' + contactVal + ') segera setelah email Anda didaftarkan sebagai penguji.';
+          const linkLabel = isEn ? 'Open Internal Test Download Link' : 'Buka Link Unduh Pengujian';
+
+          if (feedback) {
+            feedback.className = 'prereg-alert prereg-alert-success';
+            feedback.innerHTML =
+              '<span class="material-symbols-rounded" style="font-size: 28px;">check_circle</span>' +
+              '<div>' +
+                '<div class="prereg-alert-title">' + title + '</div>' +
+                '<div class="prereg-alert-desc">' + desc + '</div>' +
+                '<div style="margin-top: 12px;">' +
+                  '<a href="' + INTERNAL_TEST_URL + '" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.8125rem;">' +
+                    '<span class="material-symbols-rounded" style="font-size: 16px;">download</span> ' + linkLabel +
+                  '</a>' +
+                '</div>' +
+              '</div>';
+            feedback.style.display = 'flex';
+          }
+
+          if (form) form.reset();
+
+          deviceChips.forEach(function (c, idx) {
+            c.classList.toggle('active', idx === 0);
+            const r = c.querySelector('input');
+            if (r) r.checked = idx === 0;
+          });
+          contactChips.forEach(function (c, idx) {
+            c.classList.toggle('active', idx === 0);
+            const r = c.querySelector('input');
+            if (r) r.checked = idx === 0;
+          });
+          updateContactInputMeta();
+
+        } catch (err) {
+          console.error('Error submitting Leafile pre-registration:', err);
+          const isEn = isEnglish();
+          const errMsg = isEn
+            ? 'Unable to submit. Please check your connection and try again.'
+            : 'Terjadi kesalahan saat mengirim. Silakan periksa koneksi dan coba lagi.';
+
+          if (feedback) {
+            feedback.className = 'prereg-alert prereg-alert-error';
+            feedback.innerHTML =
+              '<span class="material-symbols-rounded" style="font-size: 28px;">error</span>' +
+              '<div>' +
+                '<div class="prereg-alert-title">Oops!</div>' +
+                '<div class="prereg-alert-desc">' + errMsg + '</div>' +
+              '</div>';
+            feedback.style.display = 'flex';
+          }
+        } finally {
+          if (submitBtn) submitBtn.disabled = false;
+          if (btnIcon) btnIcon.style.display = 'inline-block';
+          if (btnText) btnText.textContent = originalText;
+        }
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          processRegistration();
+        });
+      }
+    });
   </script>
 </body>
 </html>

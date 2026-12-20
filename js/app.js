@@ -160,9 +160,12 @@
             (SS.i18n ? SS.i18n.get('btn_detail') : 'Pelajari Fitur') +
             '</a>';
         } else if (app.id === 'leafstudio' || app.actionUrl) {
-          var targetUrl = app.actionUrl || 'https://tally.so/r/VpL6rj';
+          var rawTargetUrl = app.actionUrl || 'https://tally.so/r/VpL6rj';
+          var isExternalAction = /^https?:\/\//i.test(rawTargetUrl);
+          var targetUrl = isExternalAction ? rawTargetUrl : (SS.url ? SS.url(rawTargetUrl) : rawTargetUrl);
+          var targetAttr = isExternalAction ? ' target="_blank" rel="noopener noreferrer"' : '';
           var btnLabel = app.actionLabel || (SS.i18n ? SS.i18n.get('btn_preregister') : 'Pre-register');
-          downloadBtnHtml = '<a href="' + targetUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary">' +
+          downloadBtnHtml = '<a href="' + targetUrl + '"' + targetAttr + ' class="btn btn-primary">' +
             '<span class="material-symbols-rounded">how_to_reg</span> ' +
             btnLabel +
             '</a>' +
