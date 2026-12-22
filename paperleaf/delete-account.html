@@ -4,12 +4,12 @@
   <meta name="google-site-verification" content="1hWeK7uRG7fk2pqx_jTE9qWvT1CCHcU8YiCxYLmanOg" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Instruksi Penghapusan Akun & Data Paperleaf - Standalone Studio.">
+  <meta name="description" content="Instruksi Penghapusan Akun & Data Paperleaf / Paperleaf Account & Data Deletion Instructions - Standalone Studio.">
   <meta name="author" content="Standalone Studio">
   <meta name="theme-color" content="#090909">
   <link rel="canonical" href="https://standalonestudio.site/paperleaf/delete-account.html">
 
-  <title>Penghapusan Akun & Data - Paperleaf</title>
+  <title>Penghapusan Akun & Data / Account Deletion - Paperleaf</title>
 
   <!-- Google Fonts - Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,6 +22,66 @@
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="icon" href="../assets/icons/stalone_white.png" type="image/png">
+  <style>
+    .lang-switcher {
+      display: inline-flex;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #B8B8B8;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .lang-btn.active {
+      background: #FFFFFF;
+      color: #090909;
+    }
+    .card-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .mail-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 16px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      color: #090909;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .mail-cta:hover {
+      opacity: 0.9;
+    }
+    .notice-box {
+      margin-top: 24px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .lang-panel[hidden] {
+      display: none;
+    }
+  </style>
 </head>
 <body>
 
@@ -47,38 +107,96 @@
   <main class="page-content container">
     <a href="../" class="back-link">
       <span class="material-symbols-rounded">arrow_back</span>
-      Kembali ke Beranda
+      <span id="back-label">Kembali ke Beranda</span>
     </a>
 
     <header class="section-header fade-in visible">
-      <span class="label">Bantuan Pengguna</span>
-      <h1 class="heading-lg">Penghapusan Akun & Data</h1>
-      <p class="body-md">Instruksi Penghapusan Data Akun Paperleaf</p>
+      <span class="label" id="header-label">Bantuan Pengguna</span>
+      <h1 class="heading-lg" id="header-title">Penghapusan Akun & Data</h1>
+      <p class="body-md" id="header-subtitle">Instruksi Penghapusan Data Akun Paperleaf</p>
     </header>
 
     <section class="section fade-in visible" style="padding-top: 10px;">
       <div class="app-card" style="padding: 40px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
-        <h2 class="heading-md mb-16">Cara Menghapus Akun dan Data Anda</h2>
-        <p class="body-md mb-24">Kami memberikan kendali penuh kepada Anda atas seluruh data pribadi dan konten jurnal Anda. Ada dua cara praktis untuk menghapus akun dan data:</p>
-
-        <h3 class="heading-sm mb-12">1. Langsung Melalui Aplikasi Paperleaf (Instan)</h3>
-        <ol class="body-md mb-32" style="list-style: decimal; padding-left: 20px;">
-          <li class="mb-8">Buka aplikasi <strong>Paperleaf</strong> pada perangkat Android Anda.</li>
-          <li class="mb-8">Buka menu <strong>Pengaturan</strong> (ikon profil pengguna).</li>
-          <li class="mb-8">Pilih opsi <strong>Hapus Akun</strong> pada bagian bawah halaman.</li>
-          <li class="mb-8">Konfirmasi tindakan Anda. Seluruh catatan cloud dan data profil akan dihapus seketika dari server.</li>
-        </ol>
-
-        <h3 class="heading-sm mb-12">2. Melalui Permintaan Email Resmi</h3>
-        <p class="body-md">Jika Anda telah mencopot aplikasi atau mengalami kendala mengakses perangkat, Anda dapat mengajukan permohonan penghapusan data secara manual melalui email:</p>
-
-        <div class="mt-24 p-24 mb-24" style="background: rgba(255,255,255,0.05); border-radius: 16px; border-left: 4px solid #FFFFFF;">
-          <strong style="color: #FFFFFF;">Kirim ke:</strong> stalone.studio@gmail.com<br>
-          <strong style="color: #FFFFFF;">Subjek:</strong> Permintaan Penghapusan Akun Paperleaf<br>
-          <strong style="color: #FFFFFF;">Isi Pesan:</strong> Cantumkan alamat email akun Google/Firebase yang Anda gunakan di dalam aplikasi.
+        <div class="card-top-bar">
+          <h2 class="heading-md" id="card-title" style="margin: 0;">Cara Menghapus Akun dan Data Anda</h2>
+          <div class="lang-switcher" role="group" aria-label="Language Switcher">
+            <button type="button" class="lang-btn active" id="btn-lang-id" onclick="setLang('id')">Indonesia</button>
+            <button type="button" class="lang-btn" id="btn-lang-en" onclick="setLang('en')">English</button>
+          </div>
         </div>
 
-        <p class="body-sm" style="color: #B8B8B8;">Tim kami akan memverifikasi dan memproses permohonan Anda dalam kurun waktu maksimal 3 hari kerja.</p>
+        <!-- BAHASA INDONESIA -->
+        <div id="panel-id" class="lang-panel">
+          <p class="body-md mb-24">Kami memberikan kendali penuh kepada Anda atas seluruh data pribadi dan akun Anda. Ada dua cara untuk menghapus akun Paperleaf beserta data terkait di server kami:</p>
+
+          <h3 class="heading-sm mb-12">1. Langsung Melalui Aplikasi Paperleaf (Instan)</h3>
+          <ol class="body-md mb-32" style="list-style: decimal; padding-left: 20px;">
+            <li class="mb-8">Buka aplikasi <strong>Paperleaf</strong> pada perangkat Android Anda.</li>
+            <li class="mb-8">Buka menu <strong>Profil / Pengaturan</strong> (ikon profil pengguna).</li>
+            <li class="mb-8">Pilih opsi <strong>Hapus Akun</strong> pada bagian bawah halaman.</li>
+            <li class="mb-8">Konfirmasi tindakan Anda. Akun, profil, postingan Leafriends, dan data terkait di server akan dihapus secara permanen.</li>
+          </ol>
+
+          <h3 class="heading-sm mb-12">2. Melalui Permintaan Email Resmi</h3>
+          <p class="body-md">Jika Anda telah mencopot aplikasi atau mengalami kendala mengakses perangkat, Anda dapat mengajukan permohonan penghapusan akun secara manual melalui email:</p>
+
+          <div class="mt-24 p-24 mb-24" style="background: rgba(255,255,255,0.05); border-radius: 16px; border-left: 4px solid #FFFFFF;">
+            <strong style="color: #FFFFFF;">Kirim ke:</strong> stalone.studio@gmail.com<br>
+            <strong style="color: #FFFFFF;">Subjek:</strong> Permintaan Penghapusan Akun Paperleaf<br>
+            <strong style="color: #FFFFFF;">Isi Pesan:</strong> Cantumkan alamat email akun Google/Paperleaf yang Anda gunakan di dalam aplikasi.<br>
+            <a class="mail-cta" href="mailto:stalone.studio@gmail.com?subject=Permintaan%20Penghapusan%20Akun%20Paperleaf&body=Halo%20Tim%20Paperleaf%2C%0A%0ASaya%20ingin%20mengajukan%20penghapusan%20permanen%20akun%20Paperleaf%20saya%20dengan%20alamat%20email%3A%20%0A%0ATerima%20kasih.">
+              <span class="material-symbols-rounded" style="font-size:18px;">mail</span>
+              Kirim Email Permintaan
+            </a>
+          </div>
+
+          <p class="body-sm" style="color: #B8B8B8;">Tim kami akan memverifikasi dan menghapus akun beserta seluruh data terkait secara permanen dalam waktu maksimal <strong>7 hari kerja</strong>.</p>
+
+          <div class="notice-box">
+            <strong style="color: #FFFFFF;">Catatan Penting:</strong>
+            <ul class="body-sm" style="color: #B8B8B8; margin-top: 8px; padding-left: 18px; list-style: disc;">
+              <li class="mb-8">Data buku lokal di perangkat serta cadangan di Google Drive pribadi Anda berada di bawah kendali Anda sendiri dan dapat dihapus langsung dari perangkat atau Google Drive Anda.</li>
+              <li>Jika Anda memiliki langganan aktif melalui Google Play, harap batalkan secara langsung di <strong>Google Play Store</strong>, karena penghapusan akun tidak membatalkan tagihan langganan secara otomatis.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- ENGLISH -->
+        <div id="panel-en" class="lang-panel" hidden>
+          <p class="body-md mb-24">You have full control over your personal data and account. There are two ways to permanently delete your Paperleaf account and associated server data:</p>
+
+          <h3 class="heading-sm mb-12">1. Directly Inside the Paperleaf App (Instant)</h3>
+          <ol class="body-md mb-32" style="list-style: decimal; padding-left: 20px;">
+            <li class="mb-8">Open the <strong>Paperleaf</strong> app on your Android device.</li>
+            <li class="mb-8">Go to the <strong>Profile / Settings</strong> screen (user profile icon).</li>
+            <li class="mb-8">Tap <strong>Delete Account</strong> at the bottom of the page.</li>
+            <li class="mb-8">Confirm your action. Your account, profile, Leafriends posts, and associated cloud data will be permanently deleted.</li>
+          </ol>
+
+          <h3 class="heading-sm mb-12">2. Via Official Email Request</h3>
+          <p class="body-md">If you have already uninstalled the app or cannot access your device, you may request manual account deletion by sending an email from your registered address:</p>
+
+          <div class="mt-24 p-24 mb-24" style="background: rgba(255,255,255,0.05); border-radius: 16px; border-left: 4px solid #FFFFFF;">
+            <strong style="color: #FFFFFF;">Send to:</strong> stalone.studio@gmail.com<br>
+            <strong style="color: #FFFFFF;">Subject:</strong> Paperleaf Account Deletion Request<br>
+            <strong style="color: #FFFFFF;">Message Body:</strong> Include the Google/Paperleaf email address associated with your account.<br>
+            <a class="mail-cta" href="mailto:stalone.studio@gmail.com?subject=Paperleaf%20Account%20Deletion%20Request&body=Hello%20Paperleaf%20Team%2C%0A%0AI%20would%20like%20to%20request%20permanent%20deletion%20of%20my%20Paperleaf%20account%20associated%20with%20this%20email%3A%20%0A%0AThank%20you.">
+              <span class="material-symbols-rounded" style="font-size:18px;">mail</span>
+              Send Deletion Request Email
+            </a>
+          </div>
+
+          <p class="body-sm" style="color: #B8B8B8;">Our team will verify and permanently delete your account and all related server data within a maximum of <strong>7 business days</strong>.</p>
+
+          <div class="notice-box">
+            <strong style="color: #FFFFFF;">Important Notes:</strong>
+            <ul class="body-sm" style="color: #B8B8B8; margin-top: 8px; padding-left: 18px; list-style: disc;">
+              <li class="mb-8">Local books saved on your device and personal backups in your own Google Drive remain under your control and can be removed directly from your device or Google Drive.</li>
+              <li>If you have an active subscription through Google Play, please remember to cancel it directly in the <strong>Google Play Store</strong>, as deleting your account does not automatically cancel recurring billing.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -98,6 +216,32 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    function setLang(lang) {
+      const isEn = lang === 'en';
+      document.documentElement.lang = isEn ? 'en' : 'id';
+      document.getElementById('panel-id').hidden = isEn;
+      document.getElementById('panel-en').hidden = !isEn;
+      document.getElementById('btn-lang-id').classList.toggle('active', !isEn);
+      document.getElementById('btn-lang-en').classList.toggle('active', isEn);
+      document.getElementById('back-label').textContent = isEn ? 'Back to Home' : 'Kembali ke Beranda';
+      document.getElementById('header-label').textContent = isEn ? 'User Support' : 'Bantuan Pengguna';
+      document.getElementById('header-title').textContent = isEn ? 'Account & Data Deletion' : 'Penghapusan Akun & Data';
+      document.getElementById('header-subtitle').textContent = isEn ? 'Paperleaf Account & Data Deletion Instructions' : 'Instruksi Penghapusan Data Akun Paperleaf';
+      document.getElementById('card-title').textContent = isEn ? 'How to Delete Your Account & Data' : 'Cara Menghapus Akun dan Data Anda';
+    }
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get('lang') || '').toLowerCase();
+      if (q === 'en' || q === 'id') {
+        setLang(q);
+      } else {
+        const browserLang = (navigator.language || 'id').toLowerCase();
+        setLang(browserLang.startsWith('id') ? 'id' : 'en');
+      }
+    })();
+  </script>
 
 </body>
 </html>
