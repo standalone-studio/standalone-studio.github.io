@@ -139,6 +139,54 @@
       }
     },
     {
+      id: 'leafinite',
+      name: 'Leafinite Canvas',
+      status: 'early-access',
+      statusBadge: {
+        en: 'Version 1.0',
+        id: 'Versi 1.0'
+      },
+      icon: 'assets/icons/leafinite_icon.webp',
+      symbol: 'all_inclusive',
+      page: 'leafinite/',
+      tagline: {
+        en: 'Unlimited zoom-in & zoom-out infinite vector canvas.',
+        id: 'Kanvas vektor tak terbatas dengan zoom tanpa batas.'
+      },
+      description: {
+        en: 'Sketch, diagram, and illustrate across limitless zoom depths. Features Smart Shape hold-to-snap, Color Studio & Color Drop, Layers & Layer Groups, Waypoint MP4 Zoom Tours, portable .lfc files, and Paperleaf SSO / Google login.',
+        id: 'Menggambar, membuat diagram, dan ilustrasi di kedalaman zoom tanpa batas. Dilengkapi Smart Shape tahan ujung, Color Studio & Color Drop, Layer & Layer Group, Video Zoom MP4, file portabel .lfc, serta login Akun Paperleaf & Google.'
+      },
+      highlights: {
+        en: ['Infinite Zoom', 'Smart Shape & Color Drop', 'MP4 Tour & .lfc'],
+        id: ['Infinite Zoom', 'Smart Shape & Color Drop', 'Video MP4 & .lfc']
+      }
+    },
+    {
+      id: 'leaf3d',
+      name: 'Leaf 3D',
+      status: 'early-access',
+      statusBadge: {
+        en: 'Version 1.0',
+        id: 'Versi 1.0'
+      },
+      icon: 'assets/icons/leaf3d_icon.webp',
+      symbol: 'view_in_ar',
+      page: 'leaf3d/',
+      tagline: {
+        en: 'Native 3D sketching & spatial illustration studio.',
+        id: 'Studio sketsa & ilustrasi 3D langsung di ruang tiga dimensi.'
+      },
+      description: {
+        en: 'Sketch directly in 3D space on Android with interactive 3D Guides (Draw, Bend, Loft, Primitives), Color & Brush Studio, Stylus Palm Rejection, Quick Radial Palette, GLB/OBJ/PNG/MP4 export, AR preview, and Paperleaf SSO / Google login.',
+        id: 'Gambar langsung di ruang 3D Android dengan 3D Guide interaktif (Draw, Bend, Loft, Primitives), Studio Kuas & Warna, Stylus Palm Rejection, Quick Radial Palette, ekspor GLB/OBJ/PNG/MP4, pratinjau AR, serta login Akun Paperleaf & Google.'
+      },
+      highlights: {
+        en: ['3D Guides & Loft', 'GLB/OBJ & AR', 'Paperleaf SSO & Google'],
+        id: ['3D Guide & Loft', 'Ekspor GLB/OBJ & AR', 'Login Paperleaf & Google']
+      }
+    },
+    {
       id: 'leafmusic',
       name: 'LeafMusic',
       status: 'development',
