@@ -143,12 +143,15 @@
       name: 'Leafinite Canvas',
       status: 'early-access',
       statusBadge: {
-        en: 'Version 1.0',
-        id: 'Versi 1.0'
+        en: 'Closed Testing',
+        id: 'Pengujian Tertutup'
       },
       icon: 'assets/icons/leafinite_icon.webp',
+      thumbnail: 'assets/images/leafinite_thumbnail.webp',
       symbol: 'all_inclusive',
       page: 'leafinite/',
+      actionUrl: 'leafinite/#preregister',
+      actionLabel: 'Pre-register',
       tagline: {
         en: 'Unlimited zoom-in & zoom-out infinite vector canvas.',
         id: 'Kanvas vektor tak terbatas dengan zoom tanpa batas.'
