@@ -178,63 +178,115 @@
         </div>
       </div>
 
-      <!-- Interactive Device Screenshots Gallery -->
-      <div class="gallery-section fade-in visible" style="margin-top: 32px; margin-bottom: 48px;">
-        <div class="gallery-header">
+      <!-- Screenshot Showcase Gallery (Tablet, Foldable, Phone) -->
+      <div class="fade-in visible" id="preview-gallery" style="margin-top: 32px; margin-bottom: 32px;">
+        <div class="gallery-showcase-header">
           <h2 class="heading-md mb-8" data-id="Pratinjau Antarmuka Paperleaf" data-en="Paperleaf Interface Preview">Pratinjau Antarmuka Paperleaf</h2>
-          <p class="body-md mb-20" style="color: #A1A1AA; max-width: 620px; margin-left: auto; margin-right: auto;" data-id="Dirancang presisi dan adaptif untuk pengalaman menulis & menggambar terbaik di tablet, perangkat lipat, maupun smartphone." data-en="Crafted with precision and adaptive layouts for tablets, foldables, and smartphones.">
-            Dirancang presisi dan adaptif untuk pengalaman menulis & menggambar terbaik di tablet, perangkat lipat, maupun smartphone.
+          <p class="body-md mb-20" style="color: #A1A1AA; max-width: 640px; margin-left: auto; margin-right: auto;" data-id="Dirancang presisi dan adaptif untuk pengalaman menulis & menggambar terbaik di tablet, perangkat lipat (foldable), maupun ponsel." data-en="Precision-crafted and adaptive for the best writing & drawing experience on tablets, foldables, and phones.">
+            Dirancang presisi dan adaptif untuk pengalaman menulis & menggambar terbaik di tablet, perangkat lipat (foldable), maupun ponsel.
           </p>
 
           <!-- Segmented Device Switcher -->
           <div class="gallery-segmented-control" role="tablist" aria-label="Mode Pratinjau Perangkat">
             <button type="button" class="gallery-tab-btn active" data-device="tablet" role="tab" aria-selected="true">
               <span class="material-symbols-rounded">tablet_android</span>
-              <span data-id="Tablet" data-en="Tablet">Tablet</span>
+              <span data-id="Tampilan Tablet" data-en="Tablet View">Tampilan Tablet</span>
             </button>
             <button type="button" class="gallery-tab-btn" data-device="fold" role="tab" aria-selected="false">
               <span class="material-symbols-rounded">devices_fold</span>
-              <span data-id="Foldable" data-en="Foldable">Foldable</span>
+              <span data-id="Tampilan Foldable" data-en="Foldable View">Tampilan Foldable</span>
             </button>
             <button type="button" class="gallery-tab-btn" data-device="phone" role="tab" aria-selected="false">
               <span class="material-symbols-rounded">smartphone</span>
-              <span data-id="Smartphone" data-en="Smartphone">Smartphone</span>
+              <span data-id="Tampilan Ponsel" data-en="Phone View">Tampilan Ponsel</span>
             </button>
           </div>
         </div>
 
+        <!-- Gallery Track with Arrow Navigation -->
         <div class="gallery-track-wrapper">
           <button type="button" class="gallery-nav-btn prev" id="pplPrevBtn" aria-label="Geser ke kiri">
             <span class="material-symbols-rounded">chevron_left</span>
           </button>
 
-          <!-- Tablet Gallery (5) -->
-          <div class="gallery-scroll-container mode-tablet" id="pplGalleryTablet">
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/1.webp" alt="Paperleaf Tablet 1" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/2.webp" alt="Paperleaf Tablet 2" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/3.webp" alt="Paperleaf Tablet 3" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/4.webp" alt="Paperleaf Tablet 4" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/5.webp" alt="Paperleaf Tablet 5" loading="lazy"></div></div>
+          <!-- Tablet Gallery (Active by default) -->
+          <div class="gallery-scroll-container mode-leafile-tablet" id="pplGalleryTablet">
+            <div class="gallery-card" data-index="0" data-device="tablet">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/1.webp" alt="Paperleaf Tablet 1" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Tablet 1" data-en="Tablet View 1">Tampilan Tablet 1</div>
+            </div>
+            <div class="gallery-card" data-index="1" data-device="tablet">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/2.webp" alt="Paperleaf Tablet 2" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Tablet 2" data-en="Tablet View 2">Tampilan Tablet 2</div>
+            </div>
+            <div class="gallery-card" data-index="2" data-device="tablet">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/3.webp" alt="Paperleaf Tablet 3" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Tablet 3" data-en="Tablet View 3">Tampilan Tablet 3</div>
+            </div>
+            <div class="gallery-card" data-index="3" data-device="tablet">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/4.webp" alt="Paperleaf Tablet 4" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Tablet 4" data-en="Tablet View 4">Tampilan Tablet 4</div>
+            </div>
+            <div class="gallery-card" data-index="4" data-device="tablet">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/tablet/5.webp" alt="Paperleaf Tablet 5" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Tablet 5" data-en="Tablet View 5">Tampilan Tablet 5</div>
+            </div>
           </div>
 
-          <!-- Foldable Gallery (5) -->
-          <div class="gallery-scroll-container mode-tablet" id="pplGalleryFold" style="display: none;">
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%201.webp" alt="Paperleaf Foldable 1" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%202.webp" alt="Paperleaf Foldable 2" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%203.webp" alt="Paperleaf Foldable 3" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%204.webp" alt="Paperleaf Foldable 4" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/Rectangle.webp" alt="Paperleaf Foldable 5" loading="lazy"></div></div>
+          <!-- Foldable Gallery (Initially Hidden) -->
+          <div class="gallery-scroll-container mode-leafile-foldable" id="pplGalleryFold" style="display: none;">
+            <div class="gallery-card" data-index="0" data-device="fold">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%201.webp" alt="Paperleaf Foldable 1" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Foldable 1" data-en="Foldable View 1">Tampilan Foldable 1</div>
+            </div>
+            <div class="gallery-card" data-index="1" data-device="fold">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%202.webp" alt="Paperleaf Foldable 2" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Foldable 2" data-en="Foldable View 2">Tampilan Foldable 2</div>
+            </div>
+            <div class="gallery-card" data-index="2" data-device="fold">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%203.webp" alt="Paperleaf Foldable 3" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Foldable 3" data-en="Foldable View 3">Tampilan Foldable 3</div>
+            </div>
+            <div class="gallery-card" data-index="3" data-device="fold">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/ppl%20fold%204.webp" alt="Paperleaf Foldable 4" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Foldable 4" data-en="Foldable View 4">Tampilan Foldable 4</div>
+            </div>
+            <div class="gallery-card" data-index="4" data-device="fold">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/fold/Rectangle.webp" alt="Paperleaf Foldable 5" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Foldable 5" data-en="Foldable View 5">Tampilan Foldable 5</div>
+            </div>
           </div>
 
-          <!-- Smartphone Gallery (7) -->
-          <div class="gallery-scroll-container mode-smartphone" id="pplGalleryPhone" style="display: none;">
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/1.webp" alt="Paperleaf Smartphone 1" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/2.webp" alt="Paperleaf Smartphone 2" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/3.webp" alt="Paperleaf Smartphone 3" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/4.webp" alt="Paperleaf Smartphone 4" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/5.webp" alt="Paperleaf Smartphone 5" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/6.webp" alt="Paperleaf Smartphone 6" loading="lazy"></div></div>
-            <div class="gallery-card screenshot-item"><div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/7.webp" alt="Paperleaf Smartphone 7" loading="lazy"></div></div>
+          <!-- Phone Gallery (Initially Hidden) -->
+          <div class="gallery-scroll-container mode-leafile-phone" id="pplGalleryPhone" style="display: none;">
+            <div class="gallery-card" data-index="0" data-device="phone">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/1.webp" alt="Paperleaf Ponsel 1" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Ponsel 1" data-en="Phone View 1">Tampilan Ponsel 1</div>
+            </div>
+            <div class="gallery-card" data-index="1" data-device="phone">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/2.webp" alt="Paperleaf Ponsel 2" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Ponsel 2" data-en="Phone View 2">Tampilan Ponsel 2</div>
+            </div>
+            <div class="gallery-card" data-index="2" data-device="phone">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/3.webp" alt="Paperleaf Ponsel 3" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Ponsel 3" data-en="Phone View 3">Tampilan Ponsel 3</div>
+            </div>
+            <div class="gallery-card" data-index="3" data-device="phone">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/4.webp" alt="Paperleaf Ponsel 4" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Ponsel 4" data-en="Phone View 4">Tampilan Ponsel 4</div>
+            </div>
+            <div class="gallery-card" data-index="4" data-device="phone">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/5.webp" alt="Paperleaf Ponsel 5" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Ponsel 5" data-en="Phone View 5">Tampilan Ponsel 5</div>
+            </div>
+            <div class="gallery-card" data-index="5" data-device="phone">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/6.webp" alt="Paperleaf Ponsel 6" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Ponsel 6" data-en="Phone View 6">Tampilan Ponsel 6</div>
+            </div>
+            <div class="gallery-card" data-index="6" data-device="phone">
+              <div class="gallery-img-box"><img src="../assets/images/screenshot_paperleaf/phone/7.webp" alt="Paperleaf Ponsel 7" loading="lazy"></div>
+              <div class="gallery-card-label" data-id="Tampilan Ponsel 7" data-en="Phone View 7">Tampilan Ponsel 7</div>
+            </div>
           </div>
 
           <button type="button" class="gallery-nav-btn next" id="pplNextBtn" aria-label="Geser ke kanan">
@@ -244,7 +296,7 @@
 
         <div class="gallery-hint-row">
           <span class="material-symbols-rounded" style="font-size: 16px;">touch_app</span>
-          <span data-id="Klik gambar untuk membuka pratinjau layar penuh" data-en="Click any image to open full-screen preview">Klik gambar untuk membuka pratinjau layar penuh</span>
+          <span data-id="Klik gambar untuk membuka pratinjau penuh yang dapat digeser" data-en="Click any image to open swipeable full-screen preview">Klik gambar untuk membuka pratinjau penuh yang dapat digeser</span>
         </div>
       </div>
 
