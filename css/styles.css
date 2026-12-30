@@ -595,7 +595,7 @@ input {
   height: 85vh;
   min-height: 620px;
   max-height: 820px;
-  background-image: url('../assets/images/header.webp?v=20261230');
+  background-image: url('../assets/images/header.webp?v=20261230b');
   background-size: cover;
   background-position: center bottom;
   background-repeat: no-repeat;
@@ -3543,3 +3543,139 @@ img.social-icon {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* ============================================================
+   CLOSED TESTING GUIDE (GOOGLE GROUP 3-STEP CARD)
+   ============================================================ */
+.tester-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.tester-step-card {
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tester-step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.tester-step-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+.tester-step-desc {
+  font-size: 0.8125rem;
+  color: #A1A1AA;
+  line-height: 1.55;
+}
+
+.tester-guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .tester-guide-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ============================================================
+   GLOBAL SCREENSHOT LIGHTBOX
+   ============================================================ */
+.screenshot-item img {
+  cursor: zoom-in;
+  transition: transform 0.25s ease;
+}
+
+.screenshot-item img:hover {
+  transform: scale(1.015);
+}
+
+.ss-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(5, 5, 7, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.ss-lightbox.open {
+  display: flex;
+}
+
+.ss-lightbox-img {
+  max-width: 92vw;
+  max-height: 82vh;
+  border-radius: 16px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.7);
+  object-fit: contain;
+}
+
+.ss-lightbox-caption {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #E4E4E7;
+  font-size: 0.875rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  max-width: 85vw;
+  text-align: center;
+}
+
+.ss-lightbox-btn {
+  position: fixed;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ss-lightbox-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ss-lightbox-close { top: 20px; right: 20px; }
+.ss-lightbox-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+.ss-lightbox-next { right: 20px; top: 50%; transform: translateY(-50%); }

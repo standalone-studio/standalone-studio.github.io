@@ -201,9 +201,6 @@
             '<span class="material-symbols-rounded" style="font-size:36px;color:#FFFFFF;">' + (app.symbol || 'storefront') + '</span>' +
             '</div>' +
             '<div style="font-size:1.25rem;font-weight:700;color:#FFFFFF;letter-spacing:-0.01em;">' + app.name + '</div>' +
-            '<span class="status-badge ' + statusClass + '" style="margin-top:6px;">' +
-            '<span class="status-dot"></span> ' + statusLabel +
-            '</span>' +
             '</div>';
         }
 
@@ -216,9 +213,6 @@
           '<div>' +
           '<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px;">' +
           '<h3 class="app-card-name" style="margin:0;">' + app.name + '</h3>' +
-          '<span class="status-badge ' + statusClass + '">' +
-          '<span class="status-dot"></span> ' + statusLabel +
-          '</span>' +
           '</div>' +
           '<p class="app-card-slogan">' + tagline + '</p>' +
           '</div>' +

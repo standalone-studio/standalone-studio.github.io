@@ -462,117 +462,46 @@
       </div>
     </section>
 
-    <!-- Pre-register Closed Testing Form (Leafinite Canvas) -->
+    <!-- Closed Testing Guide (Google Group - Leafinite Canvas) -->
     <section class="section prereg-section fade-in visible" id="preregister" style="padding-top: 12px;">
       <div class="prereg-card">
         <div class="prereg-header">
           <div class="prereg-badge">
-            <span class="material-symbols-rounded" style="font-size: 14px;">verified_user</span>
-            <span data-id="DAFTAR PENGUJI LEAFINITE CANVAS" data-en="LEAFINITE CANVAS TESTER REGISTRATION">DAFTAR PENGUJI LEAFINITE CANVAS</span>
+            <span class="material-symbols-rounded" style="font-size: 14px;">groups</span>
+            <span data-id="PENGUJIAN TERTUTUP · GOOGLE GROUP" data-en="CLOSED TESTING · GOOGLE GROUP">PENGUJIAN TERTUTUP · GOOGLE GROUP</span>
           </div>
-          <h2 class="heading-md mb-12" data-id="Daftar Penguji Leafinite Canvas" data-en="Register as Leafinite Canvas Tester">Daftar Penguji Leafinite Canvas</h2>
-          <p class="body-md" style="color: #A1A1AA;" data-id="Daftarkan email Google Play Anda serta kontak yang bisa dihubungi agar kami dapat mengaktifkan akses penguji Leafinite Canvas Anda dan mengabari segera setelah siap." data-en="Submit your Google Play email and preferred contact so we can activate your Leafinite Canvas tester access and notify you as soon as it is ready.">
-            Daftarkan email Google Play Anda serta kontak yang bisa dihubungi agar kami dapat mengaktifkan akses penguji Leafinite Canvas Anda dan mengabari segera setelah siap.
+          <h2 class="heading-md mb-12" data-id="Cara Unduh & Gabung Penguji Leafinite Canvas" data-en="How to Join & Download Leafinite Canvas">Cara Unduh & Gabung Penguji Leafinite Canvas</h2>
+          <p class="body-md" style="color: #A1A1AA;" data-id="Pengujian Leafinite Canvas menggunakan Google Group (paperleaf-world@googlegroups.com) untuk akses langsung tanpa menunggu pendaftaran email manual." data-en="Leafinite Canvas testing uses our Google Group (paperleaf-world@googlegroups.com) for instant access without waiting for manual email registration.">
+            Pengujian Leafinite Canvas menggunakan Google Group (paperleaf-world@googlegroups.com) untuk akses langsung tanpa menunggu pendaftaran email manual.
           </p>
         </div>
 
-        <form id="leafinitePreregForm">
-          <!-- Input Email Google Play -->
-          <div class="prereg-form-group">
-            <label for="userEmail" class="prereg-label" data-i18n="prereg_email_label">Email Akun Google Play</label>
-            <div class="prereg-input-wrapper">
-              <span class="material-symbols-rounded prereg-input-icon">mail</span>
-              <input type="email" id="userEmail" class="prereg-input" placeholder="nama@gmail.com" data-i18n-placeholder="prereg_email_placeholder" required autocomplete="email">
-            </div>
+        <div class="tester-guide-grid">
+          <div class="tester-step-card">
+            <span class="tester-step-num">1</span>
+            <div class="tester-step-title" data-id="Gabung Google Group" data-en="Join the Google Group">Gabung Google Group</div>
+            <p class="tester-step-desc" data-id="Klik tombol Gabung Google Group dan masuk menggunakan akun Google Play yang sama di perangkat Android Anda." data-en="Tap Join Google Group and join using the same Google Play account active on your Android device.">Klik tombol Gabung Google Group dan masuk menggunakan akun Google Play yang sama di perangkat Android Anda.</p>
           </div>
-
-          <!-- Pilihan Perangkat -->
-          <div class="prereg-form-group">
-            <label class="prereg-label" data-i18n="prereg_device_label">Perangkat Pengujian Utama</label>
-            <div class="device-chips">
-              <label class="device-chip active">
-                <input type="radio" name="device" value="Tablet" checked>
-                <span class="material-symbols-rounded">tablet_android</span>
-                <span data-i18n="prereg_device_tablet">Tablet</span>
-              </label>
-              <label class="device-chip">
-                <input type="radio" name="device" value="Ponsel">
-                <span class="material-symbols-rounded">smartphone</span>
-                <span data-id="Ponsel" data-en="Phone">Ponsel</span>
-              </label>
-              <label class="device-chip">
-                <input type="radio" name="device" value="Keduanya">
-                <span class="material-symbols-rounded">devices</span>
-                <span data-i18n="prereg_device_both">Keduanya</span>
-              </label>
-            </div>
+          <div class="tester-step-card">
+            <span class="tester-step-num">2</span>
+            <div class="tester-step-title" data-id="Buka Google Play" data-en="Open Google Play">Buka Google Play</div>
+            <p class="tester-step-desc" data-id="Setelah resmi menjadi anggota grup, klik tombol Gabung & Unduh Aplikasi di bawah untuk membuka halaman Leafinite Canvas." data-en="Once you are a group member, tap Join & Download App below to open the Leafinite Canvas store page.">Setelah resmi menjadi anggota grup, klik tombol Gabung & Unduh Aplikasi di bawah untuk membuka halaman Leafinite Canvas.</p>
           </div>
-
-          <!-- Pilihan Kontak yang Bisa Dihubungi -->
-          <div class="prereg-form-group">
-            <label class="prereg-label" data-id="Kontak yang Bisa Dihubungi" data-en="Preferred Contact Method">Kontak yang Bisa Dihubungi</label>
-            <div class="contact-chips" id="contactPlatformChips">
-              <label class="contact-chip active">
-                <input type="radio" name="contactPlatform" value="Paperleaf Leafriend" checked>
-                <span class="material-symbols-rounded">group</span>
-                <span>Leafriend</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="Instagram">
-                <span class="material-symbols-rounded">photo_camera</span>
-                <span>Instagram</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="Email">
-                <span class="material-symbols-rounded">alternate_email</span>
-                <span>Email</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="WhatsApp">
-                <span class="material-symbols-rounded">chat</span>
-                <span>WhatsApp</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="Telegram">
-                <span class="material-symbols-rounded">send</span>
-                <span>Telegram</span>
-              </label>
-            </div>
-
-            <label for="contactValue" class="prereg-label" id="contactInputLabel" style="margin-top: 12px;" data-id="Username Paperleaf Leafriend" data-en="Paperleaf Leafriend Username">Username Paperleaf Leafriend</label>
-            <div class="prereg-input-wrapper">
-              <span class="material-symbols-rounded prereg-input-icon" id="contactInputIcon">group</span>
-              <input type="text" id="contactValue" class="prereg-input" placeholder="@username_leafriend" required>
-            </div>
-            <p class="prereg-helper-text" data-id="Kontak ini akan digunakan untuk menghubungi Anda saat email Google Play Anda sudah selesai didaftarkan sebagai penguji Leafinite Canvas." data-en="We will use this contact to notify you once your Google Play email has been added to the Leafinite Canvas tester list.">
-              Kontak ini akan digunakan untuk menghubungi Anda saat email Google Play Anda sudah selesai didaftarkan sebagai penguji Leafinite Canvas.
-            </p>
+          <div class="tester-step-card">
+            <span class="tester-step-num">3</span>
+            <div class="tester-step-title" data-id="Pasang Gratis untuk Penguji" data-en="Install Free as a Tester">Pasang Gratis untuk Penguji</div>
+            <p class="tester-step-desc" data-id="Unduh Leafinite Canvas dan gunakan metode kartu uji Google Play (tanpa biaya) sesuai panduan video di bawah." data-en="Install Leafinite Canvas using the Google Play test card option (no charge) shown in the video guide below.">Unduh Leafinite Canvas dan gunakan metode kartu uji Google Play (tanpa biaya) sesuai panduan video di bawah.</p>
           </div>
+        </div>
 
-          <!-- Submit Button -->
-          <button type="submit" class="btn btn-primary prereg-submit-btn" id="submitBetaBtn">
-            <span class="material-symbols-rounded" id="btnIcon">how_to_reg</span>
-            <span id="btnText" data-id="Daftar Penguji Leafinite Canvas" data-en="Register as Leafinite Canvas Tester">Daftar Penguji Leafinite Canvas</span>
-          </button>
-
-          <!-- Feedback Status Box -->
-          <div id="formFeedback" style="display: none;"></div>
-        </form>
-
-        <!-- Join & Download Tester Link Banner -->
-        <div class="prereg-test-banner">
-          <div class="prereg-test-banner-info">
-            <div class="prereg-test-banner-title">
-              <span class="material-symbols-rounded" style="font-size: 20px;">android</span>
-              <span data-id="Email Sudah Didaftarkan?" data-en="Already Registered as a Tester?">Email Sudah Didaftarkan?</span>
-            </div>
-            <div class="prereg-test-banner-desc" data-id="Setelah kami menghubungi bahwa email Anda telah terdaftar, gabung menjadi penguji dan unduh Leafinite Canvas melalui tautan resmi Google Play berikut." data-en="Once we confirm your email has been added, join the test and download Leafinite Canvas using the official Google Play link.">
-              Setelah kami menghubungi bahwa email Anda telah terdaftar, gabung menjadi penguji dan unduh Leafinite Canvas melalui tautan resmi Google Play berikut.
-            </div>
-          </div>
+        <div class="tester-guide-actions">
+          <a href="https://groups.google.com/g/paperleaf-world" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <span class="material-symbols-rounded">download</span>
+            <span data-id="1. Gabung Google Group" data-en="1. Join Google Group">1. Gabung Google Group</span>
+          </a>
           <a href="https://play.google.com/store/apps/details?id=com.paperleaf.leafinitecanvas" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
             <span class="material-symbols-rounded">open_in_new</span>
-            <span data-id="Gabung & Unduh Aplikasi" data-en="Join & Download App">Gabung & Unduh Aplikasi</span>
+            <span data-id="2. Gabung & Unduh Aplikasi" data-en="2. Join & Download App">2. Gabung & Unduh Aplikasi</span>
           </a>
         </div>
 

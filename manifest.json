@@ -1,0 +1,25 @@
+{
+  "name": "Standalone Studio — Ekosistem Paperleaf",
+  "short_name": "Standalone Studio",
+  "description": "Ekosistem aplikasi kreatif dan produktivitas Android: Paperleaf, LeafPaint, LeafStudio, Leafile, Leafinite Canvas, Leaf 3D, Sketchleaf, dan LeafMusic.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/assets/icons/stalone_white.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/stalone_white.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

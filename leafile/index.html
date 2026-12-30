@@ -417,119 +417,59 @@
           <p class="body-sm" style="color: #B8B8B8;" data-id="Cadangkan dokumen beserta gambar dalam 1 arsip .lfile, pindai dokumen kamera, dan kolaborasi real-time." data-en="Back up documents with images into portable .lfile archives, scan physical docs via camera, and collaborate live.">Cadangkan dokumen beserta gambar dalam 1 arsip .lfile, pindai dokumen kamera, dan kolaborasi real-time.</p>
         </div>
       </div>
+
+      <!-- Apa yang Baru / What's New -->
+      <div class="app-card fade-in visible" style="padding: 28px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; margin-bottom: 24px;">
+        <span class="label" data-id="Catatan Rilis · Beta" data-en="Release Notes · Beta">Catatan Rilis · Beta</span>
+        <h3 class="heading-sm mt-8 mb-12" data-id="Apa yang Baru di Leafile" data-en="What's New in Leafile">Apa yang Baru di Leafile</h3>
+        <ul class="body-md" style="list-style: disc; padding-left: 20px; color: #D4D4D4;">
+          <li class="mb-8" data-id="Pengujian tertutup kini dibuka melalui Google Group paperleaf-world untuk akses instalasi yang lebih praktis." data-en="Closed testing is now open via the paperleaf-world Google Group for simpler and faster onboarding.">Pengujian tertutup kini dibuka melalui Google Group paperleaf-world untuk akses instalasi yang lebih praktis.</li>
+          <li class="mb-8" data-id="Dukungan tata letak adaptif penuh untuk Smartphone, Foldable, dan Tablet pada editor dokumen kertas fisik & rak buku 3D." data-en="Full adaptive layouts for Smartphones, Foldables, and Tablets across the physical-paper document editor & 3D bookshelf.">Dukungan tata letak adaptif penuh untuk Smartphone, Foldable, dan Tablet pada editor dokumen kertas fisik & rak buku 3D.</li>
+          <li class="mb-8" data-id="Ekspor PDF & DOCX WYSIWYG presisi, cetak buku depan-belakang otomatis, pembaca PDF ringan tanpa batas halaman, serta arsip mandiri .lfile." data-en="Precision WYSIWYG PDF & DOCX export, automatic duplex book printing, lightweight unlimited-page PDF reader, and portable .lfile archives.">Ekspor PDF & DOCX WYSIWYG presisi, cetak buku depan-belakang otomatis, pembaca PDF ringan tanpa batas halaman, serta arsip mandiri .lfile.</li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Pre-register Closed Testing Form -->
+    <!-- Closed Testing Guide (Google Group) -->
     <section class="section prereg-section fade-in visible" id="preregister" style="padding-top: 24px;">
       <div class="prereg-card">
         <div class="prereg-header">
           <div class="prereg-badge">
-            <span class="material-symbols-rounded" style="font-size: 14px;">verified_user</span>
-            <span data-i18n="leafile_prereg_badge">PENGUJIAN TERTUTUP</span>
+            <span class="material-symbols-rounded" style="font-size: 14px;">groups</span>
+            <span data-id="PENGUJIAN TERTUTUP · GOOGLE GROUP" data-en="CLOSED TESTING · GOOGLE GROUP">PENGUJIAN TERTUTUP · GOOGLE GROUP</span>
           </div>
-          <h2 class="heading-md mb-12" data-i18n="leafile_prereg_title">Pre-register Penguji Leafile</h2>
-          <p class="body-md" style="color: #A1A1AA;" data-i18n="leafile_prereg_desc">
-            Daftarkan email Google Play Anda serta kontak yang bisa dihubungi agar kami dapat mengabari segera setelah akses penguji Anda aktif.
+          <h2 class="heading-md mb-12" data-id="Cara Unduh & Gabung Penguji Leafile" data-en="How to Join & Download Leafile">Cara Unduh & Gabung Penguji Leafile</h2>
+          <p class="body-md" style="color: #A1A1AA;" data-id="Pengujian Leafile kini menggunakan Google Group (paperleaf-world@googlegroups.com) tanpa perlu menunggu persetujuan email manual." data-en="Leafile testing now uses our Google Group (paperleaf-world@googlegroups.com) for instant access without waiting for manual email approval.">
+            Pengujian Leafile kini menggunakan Google Group (paperleaf-world@googlegroups.com) tanpa perlu menunggu persetujuan email manual.
           </p>
         </div>
 
-        <form id="leafilePreregForm">
-          <!-- Input Email Google Play -->
-          <div class="prereg-form-group">
-            <label for="userEmail" class="prereg-label" data-i18n="prereg_email_label">Email Akun Google Play</label>
-            <div class="prereg-input-wrapper">
-              <span class="material-symbols-rounded prereg-input-icon">mail</span>
-              <input type="email" id="userEmail" class="prereg-input" placeholder="nama@gmail.com" data-i18n-placeholder="prereg_email_placeholder" required autocomplete="email">
-            </div>
+        <div class="tester-guide-grid">
+          <div class="tester-step-card">
+            <span class="tester-step-num">1</span>
+            <div class="tester-step-title" data-id="Gabung Google Group" data-en="Join the Google Group">Gabung Google Group</div>
+            <p class="tester-step-desc" data-id="Klik tombol Gabung Google Group dan masuk menggunakan akun Google Play yang sama di perangkat Android Anda." data-en="Tap Join Google Group and join using the same Google Play account active on your Android device.">Klik tombol Gabung Google Group dan masuk menggunakan akun Google Play yang sama di perangkat Android Anda.</p>
           </div>
-
-          <!-- Pilihan Perangkat -->
-          <div class="prereg-form-group">
-            <label class="prereg-label" data-i18n="prereg_device_label">Perangkat Pengujian Utama</label>
-            <div class="device-chips">
-              <label class="device-chip active">
-                <input type="radio" name="device" value="Tablet" checked>
-                <span class="material-symbols-rounded">tablet_android</span>
-                <span data-i18n="prereg_device_tablet">Tablet</span>
-              </label>
-              <label class="device-chip">
-                <input type="radio" name="device" value="Ponsel">
-                <span class="material-symbols-rounded">smartphone</span>
-                <span data-i18n="leafile_device_phone">Ponsel</span>
-              </label>
-              <label class="device-chip">
-                <input type="radio" name="device" value="Keduanya">
-                <span class="material-symbols-rounded">devices</span>
-                <span data-i18n="prereg_device_both">Keduanya</span>
-              </label>
-            </div>
+          <div class="tester-step-card">
+            <span class="tester-step-num">2</span>
+            <div class="tester-step-title" data-id="Buka Tautan Penguji" data-en="Open the Tester Link">Buka Tautan Penguji</div>
+            <p class="tester-step-desc" data-id="Setelah resmi menjadi anggota grup, klik tombol Buka Link Pengujian di bawah lalu terima undangan menjadi penguji." data-en="Once you are a group member, tap Open Tester Link below and accept the tester invitation.">Setelah resmi menjadi anggota grup, klik tombol Buka Link Pengujian di bawah lalu terima undangan menjadi penguji.</p>
           </div>
-
-          <!-- Pilihan Kontak yang Bisa Dihubungi -->
-          <div class="prereg-form-group">
-            <label class="prereg-label" data-i18n="leafile_contact_label">Kontak yang Bisa Dihubungi</label>
-            <div class="contact-chips" id="contactPlatformChips">
-              <label class="contact-chip active">
-                <input type="radio" name="contactPlatform" value="Paperleaf Leafriend" checked>
-                <span class="material-symbols-rounded">group</span>
-                <span>Leafriend</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="Instagram">
-                <span class="material-symbols-rounded">photo_camera</span>
-                <span>Instagram</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="Email">
-                <span class="material-symbols-rounded">alternate_email</span>
-                <span>Email</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="WhatsApp">
-                <span class="material-symbols-rounded">chat</span>
-                <span>WhatsApp</span>
-              </label>
-              <label class="contact-chip">
-                <input type="radio" name="contactPlatform" value="Telegram">
-                <span class="material-symbols-rounded">send</span>
-                <span>Telegram</span>
-              </label>
-            </div>
-
-            <label for="contactValue" class="prereg-label" id="contactInputLabel" style="margin-top: 12px;" data-id="Username Paperleaf Leafriend" data-en="Paperleaf Leafriend Username">Username Paperleaf Leafriend</label>
-            <div class="prereg-input-wrapper">
-              <span class="material-symbols-rounded prereg-input-icon" id="contactInputIcon">group</span>
-              <input type="text" id="contactValue" class="prereg-input" placeholder="@username_leafriend" required>
-            </div>
-            <p class="prereg-helper-text" data-i18n="leafile_contact_hint">
-              Kontak ini akan digunakan untuk menghubungi Anda saat email Google Play Anda sudah selesai didaftarkan sebagai penguji.
-            </p>
+          <div class="tester-step-card">
+            <span class="tester-step-num">3</span>
+            <div class="tester-step-title" data-id="Unduh di Google Play" data-en="Install via Google Play">Unduh di Google Play</div>
+            <p class="tester-step-desc" data-id="Unduh Leafile langsung dari Google Play Store dan dapatkan pembaruan otomatis setiap kali versi baru tersedia." data-en="Download Leafile directly from Google Play Store and receive automatic updates whenever new versions arrive.">Unduh Leafile langsung dari Google Play Store dan dapatkan pembaruan otomatis setiap kali versi baru tersedia.</p>
           </div>
+        </div>
 
-          <!-- Submit Button -->
-          <button type="submit" class="btn btn-primary prereg-submit-btn" id="submitBetaBtn">
-            <span class="material-symbols-rounded" id="btnIcon">how_to_reg</span>
-            <span id="btnText" data-i18n="prereg_submit">Daftar Penguji Beta</span>
-          </button>
-
-          <!-- Feedback Status Box -->
-          <div id="formFeedback" style="display: none;"></div>
-        </form>
-
-        <!-- Internal Test Download Link Banner -->
-        <div class="prereg-test-banner">
-          <div class="prereg-test-banner-info">
-            <div class="prereg-test-banner-title">
-              <span class="material-symbols-rounded" style="font-size: 20px;">android</span>
-              <span data-i18n="leafile_test_banner_title">Email Sudah Didaftarkan?</span>
-            </div>
-            <div class="prereg-test-banner-desc" data-i18n="leafile_test_banner_desc">
-              Setelah kami menghubungi bahwa email Anda telah terdaftar, unduh versi pengujian Leafile melalui tautan resmi Google Play berikut.
-            </div>
-          </div>
+        <div class="tester-guide-actions">
+          <a href="https://groups.google.com/g/paperleaf-world" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <span class="material-symbols-rounded">download</span>
+            <span data-id="1. Gabung Google Group" data-en="1. Join Google Group">1. Gabung Google Group</span>
+          </a>
           <a href="https://play.google.com/apps/internaltest/4701720415999535261" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
             <span class="material-symbols-rounded">open_in_new</span>
-            <span data-i18n="leafile_test_banner_btn">Buka Link Pengujian</span>
+            <span data-id="2. Buka Link Pengujian" data-en="2. Open Tester Link">2. Buka Link Pengujian</span>
           </a>
         </div>
       </div>
