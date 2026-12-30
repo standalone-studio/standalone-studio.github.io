@@ -4,10 +4,56 @@
   <meta charset="UTF-8">
   <meta name="google-site-verification" content="1hWeK7uRG7fk2pqx_jTE9qWvT1CCHcU8YiCxYLmanOg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="LeafMusic - Pemutar musik lokal yang bersih, ringan, dan bebas iklan. Standalone Studio.">
-  <meta name="author" content="Standalone Studio">
+  <meta name="description" content="LeafMusic - Pemutar musik, video, lirik sinkron, equalizer, podcast & 4 widget layar utama tanpa iklan oleh Standalone Studio.">
+  <meta name="keywords" content="LeafMusic, Standalone Studio, Paperleaf, Pemutar Musik Android, Pemutar Video Android, Lirik Sinkron LRC, Equalizer, Podcast RSS, Tanpa Iklan">
+  <meta name="author" content="Said Attaufiq (Saeful Fitri) - Standalone Studio">
   <meta name="theme-color" content="#090909">
   <link rel="canonical" href="https://standalonestudio.site/leafmusic/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://standalonestudio.site/leafmusic/">
+  <meta property="og:title" content="LeafMusic - Pemutar Musik, Video, Lirik & Podcast Tanpa Iklan | Standalone Studio">
+  <meta property="og:description" content="Pemutar musik, video, lirik sinkron, equalizer & podcast tanpa iklan untuk smartphone, foldable, dan tablet.">
+  <meta property="og:image" content="https://standalonestudio.site/assets/images/screenshoot_leafmusic/thumbnail_leafmusic.webp">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://standalonestudio.site/leafmusic/">
+  <meta property="twitter:title" content="LeafMusic - Standalone Studio">
+  <meta property="twitter:description" content="Ad-free music & video player with synced lyrics, equalizer, podcasts & widgets.">
+  <meta property="twitter:image" content="https://standalonestudio.site/assets/images/screenshoot_leafmusic/thumbnail_leafmusic.webp">
+
+  <!-- JSON-LD SoftwareApplication Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "LeafMusic",
+    "operatingSystem": "Android",
+    "applicationCategory": "MultimediaApplication",
+    "description": "Pemutar musik, video, lirik sinkron, equalizer, dan podcast bebas iklan dalam Ekosistem Paperleaf oleh Standalone Studio.",
+    "image": "https://standalonestudio.site/assets/images/screenshoot_leafmusic/leafmusic_logo.webp",
+    "author": {
+      "@type": "Person",
+      "name": "Said Attaufiq",
+      "alternateName": "Saeful Fitri",
+      "url": "https://standalonestudio.site/developer.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Standalone Studio",
+      "url": "https://standalonestudio.site/"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "IDR"
+    },
+    "url": "https://standalonestudio.site/leafmusic/"
+  }
+  </script>
+
   <title>LeafMusic - Standalone Studio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +61,98 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0">
   <link rel="stylesheet" href="../css/styles.css">
   <link rel="icon" href="../assets/icons/stalone_white.png" type="image/png">
+  <style>
+    .lm-header-banner {
+      width: 100%;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      margin-top: 20px;
+      margin-bottom: 28px;
+      background: #0d121d;
+    }
+    .lm-header-banner img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+    .lm-feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    .lm-feature-card {
+      padding: 26px;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 20px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .lm-feature-card:hover {
+      border-color: rgba(255, 255, 255, 0.16);
+      transform: translateY(-2px);
+    }
+    .lm-feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .lm-feature-list li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: #B8B8C2;
+    }
+    .lm-feature-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: #38BDF8;
+      font-weight: 700;
+    }
+    .lm-tier-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .lm-tier-card {
+      padding: 24px;
+      border-radius: 20px;
+      text-align: left;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .lm-tier-card.pro {
+      background: linear-gradient(145deg, rgba(14, 165, 233, 0.10), rgba(59, 130, 246, 0.04));
+      border-color: rgba(56, 189, 248, 0.32);
+    }
+    .lm-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      background: rgba(56, 189, 248, 0.14);
+      color: #7DD3FC;
+      margin-bottom: 10px;
+    }
+  </style>
 </head>
 <body>
-  <nav class="navbar scrolled" id="navbar">
+  <!-- NAVBAR -->
+  <nav class="navbar liquid-glass" id="navbar">
+    <div class="liquid-glass-highlight"></div>
     <div class="navbar-inner">
       <div class="navbar-left">
         <a href="../" class="navbar-brand" aria-label="Standalone Studio Home">
@@ -28,7 +163,7 @@
       <div class="navbar-nav">
         <a href="../" class="nav-link" data-id="Beranda" data-en="Home">Beranda</a>
         <div class="nav-item">
-          <a href="../apps.html" class="nav-link active" data-id="Aplikasi" data-en="Apps">Aplikasi</a>
+          <a href="../apps.html" class="nav-link active" data-i18n="nav_apps">Aplikasi</a>
           <div class="dropdown-menu">
             <a href="../paperleaf/" class="dropdown-link">Paperleaf</a>
             <a href="../leafile/" class="dropdown-link">Leafile</a>
@@ -37,61 +172,283 @@
             <a href="../leaf3d/" class="dropdown-link">Leaf 3D</a>
             <a href="../leafpaint/" class="dropdown-link">LeafPaint</a>
             <a href="../leafstudio/" class="dropdown-link">LeafStudio</a>
-            <a href="../leafmusic/" class="dropdown-link">LeafMusic</a>
+            <a href="./" class="dropdown-link active">LeafMusic</a>
           </div>
         </div>
-        <a href="../support.html" class="nav-link" data-id="Dukungan" data-en="Support">Dukungan</a>
-        <a href="../about.html" class="nav-link" data-id="Tentang Kami" data-en="About">Tentang Kami</a>
+        <a href="../support.html" class="nav-link" data-i18n="nav_support">Dukungan</a>
+        <div class="nav-item">
+          <a href="../about.html" class="nav-link" data-i18n="nav_about">Tentang Kami</a>
+          <div class="dropdown-menu">
+            <a href="../about.html" class="dropdown-link" data-i18n="nav_about_eco">Ekosistem</a>
+            <a href="../developer.html" class="dropdown-link" data-i18n="nav_about_dev">Pengembang</a>
+          </div>
+        </div>
       </div>
       <div class="navbar-right">
-        <button class="lang-toggle-btn" id="pageLangToggle" type="button" aria-label="Ganti Bahasa">ID</button>
-        <a href="../" class="navbar-btn" aria-label="Beranda"><span class="material-symbols-rounded">home</span></a>
+        <button class="lang-toggle-btn" id="langToggleBtn" type="button" aria-label="Ganti Bahasa">ID</button>
+        <button class="mobile-menu-btn" id="mobileMenuToggle" type="button" aria-label="Buka Menu" aria-expanded="false">
+          <span class="material-symbols-rounded">menu</span>
+        </button>
       </div>
     </div>
   </nav>
 
+  <!-- Mobile Menu Drawer -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-nav">
+      <a href="../" class="mobile-menu-link" data-id="Beranda" data-en="Home">Beranda</a>
+      <a href="../apps.html" class="mobile-menu-link active" data-i18n="nav_apps">Aplikasi</a>
+      <a href="../support.html" class="mobile-menu-link" data-i18n="nav_support">Dukungan</a>
+      <a href="../about.html" class="mobile-menu-link" data-i18n="nav_about_eco">Ekosistem</a>
+      <a href="../developer.html" class="mobile-menu-link" data-i18n="nav_about_dev">Pengembang</a>
+      <a href="privacy.html" class="mobile-menu-link" data-i18n="footer_privacy">Kebijakan Privasi</a>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
   <main class="page-content container app-detail-page">
     <a href="../apps.html" class="back-link fade-in visible">
       <span class="material-symbols-rounded">arrow_back</span>
       <span data-id="Kembali ke Aplikasi" data-en="Back to Apps">Kembali ke Aplikasi</span>
     </a>
 
-    <header class="section-header fade-in visible" style="margin-top: 24px;">
-      <img src="../assets/icons/leafmusic_icon.webp" alt="LeafMusic Icon" width="84" height="84" style="border-radius: 20px; margin: 0 auto 16px auto; display: block; box-shadow: 0 12px 32px rgba(0,0,0,0.45);">
-      <span class="label" data-id="Dalam Pengembangan" data-en="In Development">Dalam Pengembangan</span>
-      <h1 class="heading-lg">LeafMusic</h1>
-      <p class="body-md" style="max-width: 680px; margin: 12px auto 0 auto;" data-id="Pemutar musik lokal yang bersih, ringan, dan bebas iklan." data-en="Clean, lightweight, and ad-free offline music player.">Pemutar musik lokal yang bersih, ringan, dan bebas iklan.</p>
-    </header>
+    <!-- LeafMusic Header Banner -->
+    <div class="lm-header-banner fade-in visible">
+      <img src="../assets/images/screenshoot_leafmusic/leafmusic_header.webp" alt="LeafMusic Header Banner" loading="eager">
+    </div>
 
-    <section class="section fade-in visible" style="padding-top: 12px;">
-      <div class="app-card" style="padding: 32px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; margin-bottom: 24px;">
-        <p class="body-md" data-id="LeafMusic dirancang sebagai teman audio yang tenang di Ekosistem Paperleaf. Putar seluruh koleksi musik lokal di perangkat Anda secara offline dengan antarmuka minimalis, pemutaran latar belakang yang stabil, dan widget layar utama." data-en="LeafMusic is crafted as the calm audio companion of the Paperleaf Ecosystem. Play your entire local music library offline with a minimalist interface, reliable background playback, and home-screen widget controls.">LeafMusic dirancang sebagai teman audio yang tenang di Ekosistem Paperleaf. Putar seluruh koleksi musik lokal di perangkat Anda secara offline dengan antarmuka minimalis, pemutaran latar belakang yang stabil, dan widget layar utama.</p>
+    <!-- App Detail Hero -->
+    <section class="app-detail-hero-section">
+      <div class="app-detail-hero fade-in visible">
+        <div class="app-detail-icon">
+          <img src="../assets/images/screenshoot_leafmusic/leafmusic_logo.webp" alt="LeafMusic Logo" width="96" height="96" style="border-radius: 22px;" loading="eager">
+        </div>
+        <div class="app-detail-meta">
+          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px;">
+            <h1 class="app-detail-name" style="margin: 0;">LeafMusic</h1>
+            <span class="status-badge early-access">
+              <span class="status-dot"></span>
+              <span data-id="Pengujian Tertutup • v1.0" data-en="Closed Testing • v1.0">Pengujian Tertutup • v1.0</span>
+            </span>
+          </div>
+          <p class="app-detail-slogan" data-id="Pemutar musik, video, lirik sinkron, equalizer & podcast tanpa iklan." data-en="Ad-free music & video player with synced lyrics, equalizer, podcasts & widgets.">Pemutar musik, video, lirik sinkron, equalizer & podcast tanpa iklan.</p>
+          <div class="app-detail-actions">
+            <a href="#preview-gallery" class="btn btn-primary" style="padding: 10px 22px;">
+              <span class="material-symbols-rounded">photo_library</span>
+              <span data-id="Lihat Tampilan Aplikasi" data-en="Explore Screenshots">Lihat Tampilan Aplikasi</span>
+            </a>
+            <a href="#features" class="btn btn-secondary">
+              <span class="material-symbols-rounded">auto_awesome</span>
+              <span data-id="Fitur Lengkap" data-en="All Features">Fitur Lengkap</span>
+            </a>
+          </div>
+        </div>
       </div>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 28px;">
-        <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
-          <span class="material-symbols-rounded" style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px; display: inline-block;">music_note</span>
-          <h3 class="heading-sm mb-8" data-id="100% Musik Lokal Offline" data-en="100% Offline Local Audio">100% Musik Lokal Offline</h3>
-          <p class="body-sm" style="color: #B8B8B8;" data-id="Memindai dan memutar berkas audio lokal Anda dengan cepat tanpa koneksi internet." data-en="Scans and plays your local audio files effortlessly with no internet required.">Memindai dan memutar berkas audio lokal Anda dengan cepat tanpa koneksi internet.</p>
+      <!-- Screenshot Showcase Gallery (Phone, Foldable, Tablet) -->
+      <div class="fade-in visible" id="preview-gallery" style="margin-top: 32px; margin-bottom: 32px;">
+        <div class="gallery-showcase-header">
+          <h2 class="heading-md mb-8" data-id="Pratinjau Antarmuka LeafMusic" data-en="LeafMusic Interface Preview">Pratinjau Antarmuka LeafMusic</h2>
+          <p class="body-md mb-20" style="color: #A1A1AA; max-width: 660px; margin-left: auto; margin-right: auto;" data-id="Tampilan adaptif dan presisi untuk smartphone, perangkat lipat (foldable), dan tablet — lengkap dengan tema Blue Light dan Blue Night." data-en="Adaptive, refined layouts engineered for smartphones, foldables, and tablets — complete with Blue Light and Blue Night themes.">
+            Tampilan adaptif dan presisi untuk smartphone, perangkat lipat (foldable), dan tablet — lengkap dengan tema Blue Light dan Blue Night.
+          </p>
+
+          <!-- Segmented Device Switcher -->
+          <div class="gallery-segmented-control" role="tablist" aria-label="Mode Pratinjau Perangkat">
+            <button type="button" class="gallery-tab-btn active" data-device="phone" role="tab" aria-selected="true">
+              <span class="material-symbols-rounded">smartphone</span>
+              <span data-id="Tampilan Ponsel (8)" data-en="Phone View (8)">Tampilan Ponsel (8)</span>
+            </button>
+            <button type="button" class="gallery-tab-btn" data-device="foldable" role="tab" aria-selected="false">
+              <span class="material-symbols-rounded">devices_fold</span>
+              <span data-id="Tampilan Foldable (7)" data-en="Foldable View (7)">Tampilan Foldable (7)</span>
+            </button>
+            <button type="button" class="gallery-tab-btn" data-device="tablet" role="tab" aria-selected="false">
+              <span class="material-symbols-rounded">tablet_android</span>
+              <span data-id="Tampilan Tablet (6)" data-en="Tablet View (6)">Tampilan Tablet (6)</span>
+            </button>
+          </div>
         </div>
-        <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
-          <span class="material-symbols-rounded" style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px; display: inline-block;">widgets</span>
-          <h3 class="heading-sm mb-8" data-id="Widget & Kontrol Latar Belakang" data-en="Widget & Background Controls">Widget & Kontrol Latar Belakang</h3>
-          <p class="body-sm" style="color: #B8B8B8;" data-id="Kendalikan lagu langsung dari widget layar utama maupun panel notifikasi sistem." data-en="Control playback directly from the home-screen widget and system notification bar.">Kendalikan lagu langsung dari widget layar utama maupun panel notifikasi sistem.</p>
+
+        <!-- Gallery Track with Arrow Navigation -->
+        <div class="gallery-track-wrapper">
+          <button type="button" class="gallery-nav-btn prev" id="galleryPrevBtn" aria-label="Geser ke kiri">
+            <span class="material-symbols-rounded">chevron_left</span>
+          </button>
+
+          <!-- Phone Gallery (Active by default) -->
+          <div class="gallery-scroll-container mode-leafile-phone" id="galleryPhone">
+            <div class="gallery-card" data-index="0" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm1.webp" alt="LeafMusic Phone 1" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 1" data-en="Phone View 1">Tampilan Ponsel 1</div></div>
+            <div class="gallery-card" data-index="1" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm2.webp" alt="LeafMusic Phone 2" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 2" data-en="Phone View 2">Tampilan Ponsel 2</div></div>
+            <div class="gallery-card" data-index="2" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm3.webp" alt="LeafMusic Phone 3" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 3" data-en="Phone View 3">Tampilan Ponsel 3</div></div>
+            <div class="gallery-card" data-index="3" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm4.webp" alt="LeafMusic Phone 4" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 4" data-en="Phone View 4">Tampilan Ponsel 4</div></div>
+            <div class="gallery-card" data-index="4" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm5.webp" alt="LeafMusic Phone 5" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 5" data-en="Phone View 5">Tampilan Ponsel 5</div></div>
+            <div class="gallery-card" data-index="5" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm6.webp" alt="LeafMusic Phone 6" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 6" data-en="Phone View 6">Tampilan Ponsel 6</div></div>
+            <div class="gallery-card" data-index="6" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm7.webp" alt="LeafMusic Phone 7" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 7" data-en="Phone View 7">Tampilan Ponsel 7</div></div>
+            <div class="gallery-card" data-index="7" data-device="phone"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/phone/lm8.webp" alt="LeafMusic Phone 8" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Ponsel 8" data-en="Phone View 8">Tampilan Ponsel 8</div></div>
+          </div>
+
+          <!-- Foldable Gallery -->
+          <div class="gallery-scroll-container mode-leafile-foldable" id="galleryFoldable" style="display: none;">
+            <div class="gallery-card" data-index="0" data-device="foldable"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/fold/flm1.webp" alt="LeafMusic Foldable 1" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Foldable 1" data-en="Foldable View 1">Tampilan Foldable 1</div></div>
+            <div class="gallery-card" data-index="1" data-device="foldable"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/fold/flm2.webp" alt="LeafMusic Foldable 2" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Foldable 2" data-en="Foldable View 2">Tampilan Foldable 2</div></div>
+            <div class="gallery-card" data-index="2" data-device="foldable"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/fold/flm3.webp" alt="LeafMusic Foldable 3" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Foldable 3" data-en="Foldable View 3">Tampilan Foldable 3</div></div>
+            <div class="gallery-card" data-index="3" data-device="foldable"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/fold/flm4.webp" alt="LeafMusic Foldable 4" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Foldable 4" data-en="Foldable View 4">Tampilan Foldable 4</div></div>
+            <div class="gallery-card" data-index="4" data-device="foldable"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/fold/flm5.webp" alt="LeafMusic Foldable 5" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Foldable 5" data-en="Foldable View 5">Tampilan Foldable 5</div></div>
+            <div class="gallery-card" data-index="5" data-device="foldable"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/fold/flm6.webp" alt="LeafMusic Foldable 6" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Foldable 6" data-en="Foldable View 6">Tampilan Foldable 6</div></div>
+            <div class="gallery-card" data-index="6" data-device="foldable"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/fold/flm7.webp" alt="LeafMusic Foldable 7" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Foldable 7" data-en="Foldable View 7">Tampilan Foldable 7</div></div>
+          </div>
+
+          <!-- Tablet Gallery -->
+          <div class="gallery-scroll-container mode-leafile-tablet" id="galleryTablet" style="display: none;">
+            <div class="gallery-card" data-index="0" data-device="tablet"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/tablet/tb1.webp" alt="LeafMusic Tablet 1" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Tablet 1" data-en="Tablet View 1">Tampilan Tablet 1</div></div>
+            <div class="gallery-card" data-index="1" data-device="tablet"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/tablet/tb2.webp" alt="LeafMusic Tablet 2" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Tablet 2" data-en="Tablet View 2">Tampilan Tablet 2</div></div>
+            <div class="gallery-card" data-index="2" data-device="tablet"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/tablet/tb3.webp" alt="LeafMusic Tablet 3" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Tablet 3" data-en="Tablet View 3">Tampilan Tablet 3</div></div>
+            <div class="gallery-card" data-index="3" data-device="tablet"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/tablet/tb4.webp" alt="LeafMusic Tablet 4" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Tablet 4" data-en="Tablet View 4">Tampilan Tablet 4</div></div>
+            <div class="gallery-card" data-index="4" data-device="tablet"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/tablet/tb5.webp" alt="LeafMusic Tablet 5" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Tablet 5" data-en="Tablet View 5">Tampilan Tablet 5</div></div>
+            <div class="gallery-card" data-index="5" data-device="tablet"><div class="gallery-img-box"><img src="../assets/images/screenshoot_leafmusic/tablet/tb6.webp" alt="LeafMusic Tablet 6" loading="lazy"></div><div class="gallery-card-label" data-id="Tampilan Tablet 6" data-en="Tablet View 6">Tampilan Tablet 6</div></div>
+          </div>
+
+          <button type="button" class="gallery-nav-btn next" id="galleryNextBtn" aria-label="Geser ke kanan">
+            <span class="material-symbols-rounded">chevron_right</span>
+          </button>
         </div>
-        <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
-          <span class="material-symbols-rounded" style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px; display: inline-block;">queue_music</span>
-          <h3 class="heading-sm mb-8" data-id="Playlist & Antrean Rapi" data-en="Clean Playlists & Queue">Playlist & Antrean Rapi</h3>
-          <p class="body-sm" style="color: #B8B8B8;" data-id="Susun daftar putar favorit dan atur antrean lagu dengan antarmuka yang bersih dan responsif." data-en="Organize favorite playlists and manage playback queues with a clean, responsive UI.">Susun daftar putar favorit dan atur antrean lagu dengan antarmuka yang bersih dan responsif.</p>
-        </div>
-        <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
-          <span class="material-symbols-rounded" style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px; display: inline-block;">verified_user</span>
-          <h3 class="heading-sm mb-8" data-id="Privat & Bebas Iklan" data-en="Private & Ad-Free">Privat & Bebas Iklan</h3>
-          <p class="body-sm" style="color: #B8B8B8;" data-id="Tanpa iklan mengganggu dan berkas audio Anda tidak pernah meninggalkan perangkat." data-en="Zero intrusive ads and your audio files never leave your device.">Tanpa iklan mengganggu dan berkas audio Anda tidak pernah meninggalkan perangkat.</p>
+
+        <div class="gallery-hint-row">
+          <span class="material-symbols-rounded" style="font-size: 16px;">touch_app</span>
+          <span data-id="Klik gambar untuk membuka pratinjau penuh yang dapat digeser" data-en="Click any image to open a full-screen swipeable preview">Klik gambar untuk membuka pratinjau penuh yang dapat digeser</span>
         </div>
       </div>
 
-      <div class="app-card" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
+      <!-- Overview Description Card -->
+      <div class="app-card fade-in visible" style="padding: 32px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; margin-bottom: 28px;">
+        <p class="body-md" data-id="LeafMusic adalah pemutar musik, video, dan podcast modern yang dirancang dengan tampilan bersih, halus, dan 100% bebas iklan. Nikmati seluruh koleksi audio dan video lokal Anda, jelajahi musik online & podcast RSS, hingga kelola lirik sinkron, efek suara profesional, dan video lirik dalam satu aplikasi ringan yang adaptif untuk smartphone, perangkat lipat, maupun tablet." data-en="LeafMusic is a modern, 100% ad-free music, video, and podcast player designed for speed, elegance, and complete media control. Enjoy your local audio and video library, discover online tracks and RSS podcasts, fine-tune your sound with pro audio tools, and customize your listening experience across smartphones, foldables, and tablets.">LeafMusic adalah pemutar musik, video, dan podcast modern yang dirancang dengan tampilan bersih, halus, dan 100% bebas iklan. Nikmati seluruh koleksi audio dan video lokal Anda, jelajahi musik online & podcast RSS, hingga kelola lirik sinkron, efek suara profesional, dan video lirik dalam satu aplikasi ringan yang adaptif untuk smartphone, perangkat lipat, maupun tablet.</p>
+      </div>
+
+      <!-- Complete Detailed Features (Matching Google Play Console Listing) -->
+      <div id="features" class="fade-in visible" style="margin-bottom: 12px;">
+        <h2 class="heading-md mb-16" style="text-align: left;" data-id="Fitur Utama Lengkap LeafMusic" data-en="Complete LeafMusic Features">Fitur Utama Lengkap LeafMusic</h2>
+
+        <div class="lm-feature-grid">
+          <!-- 1. Offline & Online Music -->
+          <div class="lm-feature-card">
+            <span class="material-symbols-rounded" style="font-size: 30px; color: #38BDF8; margin-bottom: 10px; display: inline-block;">library_music</span>
+            <h3 class="heading-sm" data-id="1. Pemutar Musik Offline & Online" data-en="1. Offline & Online Music Player">1. Pemutar Musik Offline & Online</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Mendukung format audio populer: MP3, FLAC, WAV, M4A, OGG, AAC, dan lainnya." data-en="Plays popular audio formats including MP3, FLAC, WAV, M4A, OGG, AAC, and more.">Mendukung format audio populer: MP3, FLAC, WAV, M4A, OGG, AAC, dan lainnya.</li>
+              <li data-id="Pemutaran latar belakang stabil dengan kontrol notifikasi media lengkap (Putar/Jeda, Sebelumnya, Berikutnya, Acak, Ulangi)." data-en="Smooth background playback with full media notification controls (Play/Pause, Previous, Next, Shuffle, Repeat).">Pemutaran latar belakang stabil dengan kontrol notifikasi media lengkap (Putar/Jeda, Sebelumnya, Berikutnya, Acak, Ulangi).</li>
+              <li data-id="Manajemen antrean pintar (Putar Berikutnya), Favorit, Daftar Putar kustom, dan sortir fleksibel (Judul, Artis, Tanggal, Durasi)." data-en="Smart queue management (Play Next), Favorites, custom Playlists, and flexible sorting (Title, Artist, Date Added, Duration).">Manajemen antrean pintar (Putar Berikutnya), Favorit, Daftar Putar kustom, dan sortir fleksibel (Judul, Artis, Tanggal, Durasi).</li>
+              <li data-id="Katalog Jelajah Musik Online bebas dengar serta lagu eksklusif bawaan LeafMusic (Broken Shades & Broken Shades Instrument)." data-en="Built-in Online Music catalog plus exclusive bundled LeafMusic tracks (Broken Shades & Broken Shades Instrument).">Katalog Jelajah Musik Online bebas dengar serta lagu eksklusif bawaan LeafMusic (Broken Shades & Broken Shades Instrument).</li>
+              <li data-id="Buka berkas audio dan video langsung dari pengelola file atau aplikasi lain." data-en="Open audio and video files directly from your file manager or other apps.">Buka berkas audio dan video langsung dari pengelola file atau aplikasi lain.</li>
+            </ul>
+          </div>
+
+          <!-- 2. Pro Audio, EQ & Visualizer -->
+          <div class="lm-feature-card">
+            <span class="material-symbols-rounded" style="font-size: 30px; color: #38BDF8; margin-bottom: 10px; display: inline-block;">equalizer</span>
+            <h3 class="heading-sm" data-id="2. Audio Pro, Equalizer & Visualizer" data-en="2. Pro Audio, Equalizer & Visualizer">2. Audio Pro, Equalizer & Visualizer</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Equalizer multi-band dengan preset bawaan serta penyimpanan preset kustom sendiri." data-en="Multi-band Equalizer with built-in presets plus custom preset creation and storage.">Equalizer multi-band dengan preset bawaan serta penyimpanan preset kustom sendiri.</li>
+              <li data-id="Penguat Bass (Bass Boost) dan efek ruang (Virtualizer)." data-en="Bass Boost and Virtualizer spatial sound enhancement.">Penguat Bass (Bass Boost) dan efek ruang (Virtualizer).</li>
+              <li data-id="Pengatur Kecepatan Pemutaran (0.5x – 2.0x) dan Nada (Pitch)." data-en="Playback Speed (0.5x – 2.0x) and Pitch tuning controls.">Pengatur Kecepatan Pemutaran (0.5x – 2.0x) dan Nada (Pitch).</li>
+              <li data-id="Transisi Crossfade mulus antar lagu (0 – 12 detik)." data-en="Smooth Crossfade transitions between tracks (0 – 12 seconds).">Transisi Crossfade mulus antar lagu (0 – 12 detik).</li>
+              <li data-id="Real-Time Audio Spectrum Visualizer berbasis FFT langsung dari sinyal audio tanpa izin mikrofon, dengan 5 mode: Album, Vinyl, Bar, Pulse, dan Wave." data-en="Real-Time FFT Audio Spectrum Visualizer driven directly from playback audio (no microphone permission required) with 5 modes: Album, Vinyl, Bar, Pulse, and Wave.">Real-Time Audio Spectrum Visualizer berbasis FFT langsung dari sinyal audio tanpa izin mikrofon, dengan 5 mode: Album, Vinyl, Bar, Pulse, dan Wave.</li>
+            </ul>
+          </div>
+
+          <!-- 3. Synced Lyrics, Share Cards & MP4 Recorder -->
+          <div class="lm-feature-card">
+            <span class="material-symbols-rounded" style="font-size: 30px; color: #38BDF8; margin-bottom: 10px; display: inline-block;">lyrics</span>
+            <h3 class="heading-sm" data-id="3. Lirik Sinkron, Kartu & Video MP4" data-en="3. Synced Lyrics, Cards & MP4 Video">3. Lirik Sinkron, Kartu & Video MP4</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Membaca file lirik lokal (.lrc) dan pencarian lirik otomatis untuk koleksi lagu Anda." data-en="Supports local .lrc files and automatic lyrics lookup for your tracks.">Membaca file lirik lokal (.lrc) dan pencarian lirik otomatis untuk koleksi lagu Anda.</li>
+              <li data-id="Penyesuaian waktu lirik (offset ±0.5 detik) dan ketuk baris untuk sinkronisasi instan." data-en="Manual timing offset (±0.5s) and tap-to-sync line calibration.">Penyesuaian waktu lirik (offset ±0.5 detik) dan ketuk baris untuk sinkronisasi instan.</li>
+              <li data-id="Mode Lirik Layar Penuh imersif, skala ukuran huruf, serta opsi layar tetap menyala." data-en="Immersive full-screen lyrics mode with adjustable font scale and keep-screen-on option.">Mode Lirik Layar Penuh imersif, skala ukuran huruf, serta opsi layar tetap menyala.</li>
+              <li data-id="Generator Kartu Lirik estetik (format 1:1 Post & 9:16 Story dengan tema adaptif & blur sampul album)." data-en="Aesthetic Lyric Share Card generator (1:1 Post & 9:16 Story with theme & album blur styles).">Generator Kartu Lirik estetik (format 1:1 Post & 9:16 Story dengan tema adaptif & blur sampul album).</li>
+              <li data-id="Perekam Video Lirik MP4 (720p, 1080p 30fps, dan 1080p 60fps) dengan latar blur album & audio asli lagu." data-en="MP4 Lyric Video Recorder (720p, 1080p 30fps, and 1080p 60fps) rendered with blurred album art and original song audio.">Perekam Video Lirik MP4 (720p, 1080p 30fps, dan 1080p 60fps) dengan latar blur album & audio asli lagu.</li>
+            </ul>
+          </div>
+
+          <!-- 4. Video Player & Audio Extractor -->
+          <div class="lm-feature-card">
+            <span class="material-symbols-rounded" style="font-size: 30px; color: #38BDF8; margin-bottom: 10px; display: inline-block;">smart_display</span>
+            <h3 class="heading-sm" data-id="4. Pemutar Video & Ekstrak Audio" data-en="4. Video Player & Audio Extractor">4. Pemutar Video & Ekstrak Audio</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Putar video lokal dan tautan streaming langsung (MP4, MKV, WEBM, HLS/M3U8, DASH/MPD)." data-en="Plays local videos and direct stream links (MP4, MKV, WEBM, HLS/M3U8, DASH/MPD).">Putar video lokal dan tautan streaming langsung (MP4, MKV, WEBM, HLS/M3U8, DASH/MPD).</li>
+              <li data-id="Dukungan Picture-in-Picture (PiP) dan mode Putar Audio Video di Latar Belakang." data-en="Picture-in-Picture (PiP) mode and Background Audio Playback.">Dukungan Picture-in-Picture (PiP) dan mode Putar Audio Video di Latar Belakang.</li>
+              <li data-id="Gestur intuitif: geser kiri/kanan untuk seek, kiri untuk kecerahan, kanan untuk volume, ketuk ganda ±10 detik." data-en="Intuitive gestures: swipe to seek, adjust brightness/volume, and double-tap ±10s skip.">Gestur intuitif: geser kiri/kanan untuk seek, kiri untuk kecerahan, kanan untuk volume, ketuk ganda ±10 detik.</li>
+              <li data-id="Subtitle eksternal (.srt / .vtt) + pengatur delay, A-B Repeat, kecepatan putar, rasio layar (Fit/Fill/Zoom), & auto-resume." data-en="External subtitles (.srt / .vtt) with delay sync, A-B Repeat, playback speed, aspect ratios (Fit/Fill/Zoom), & auto-resume.">Subtitle eksternal (.srt / .vtt) + pengatur delay, A-B Repeat, kecepatan putar, rasio layar (Fit/Fill/Zoom), & auto-resume.</li>
+              <li data-id="Ekstrak Audio dari Video langsung ke perpustakaan musik serta Mini Browser mengambang dengan deteksi tautan stream." data-en="Video-to-Audio Extractor directly to your music library plus an integrated floating Mini Browser with stream detection.">Ekstrak Audio dari Video langsung ke perpustakaan musik serta Mini Browser mengambang dengan deteksi tautan stream.</li>
+            </ul>
+          </div>
+
+          <!-- 5. RSS Podcasts -->
+          <div class="lm-feature-card">
+            <span class="material-symbols-rounded" style="font-size: 30px; color: #38BDF8; margin-bottom: 10px; display: inline-block;">podcasts</span>
+            <h3 class="heading-sm" data-id="5. Podcast RSS & Unduhan Offline" data-en="5. RSS Podcasts & Offline Downloads">5. Podcast RSS & Unduhan Offline</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Cari dan temukan ribuan acara podcast global maupun lokal dari direktori publik." data-en="Search and discover global and local podcast shows from public directories.">Cari dan temukan ribuan acara podcast global maupun lokal dari direktori publik.</li>
+              <li data-id="Tambahkan acara podcast apa saja secara langsung melalui tautan RSS Feed." data-en="Add any podcast show directly using its RSS Feed URL.">Tambahkan acara podcast apa saja secara langsung melalui tautan RSS Feed.</li>
+              <li data-id="Berlangganan acara favorit dan auto-resume posisi terakhir pada setiap episode." data-en="Subscribe to favorite shows with automatic playback position resume per episode.">Berlangganan acara favorit dan auto-resume posisi terakhir pada setiap episode.</li>
+              <li data-id="Unduh episode podcast ke perangkat untuk didengarkan kapan saja secara offline." data-en="Download podcast episodes to your device for offline listening anytime.">Unduh episode podcast ke perangkat untuk didengarkan kapan saja secara offline.</li>
+            </ul>
+          </div>
+
+          <!-- 6. Tools, Privacy & 4 Widgets -->
+          <div class="lm-feature-card">
+            <span class="material-symbols-rounded" style="font-size: 30px; color: #38BDF8; margin-bottom: 10px; display: inline-block;">widgets</span>
+            <h3 class="heading-sm" data-id="6. Alat Koleksi, Privasi & 4 Widget" data-en="6. Library Tools, Privacy & 4 Widgets">6. Alat Koleksi, Privasi & 4 Widget</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Pemotong Audio (Audio Trimmer) untuk klip & nada dering, serta Editor Metadata & Sampul Lagu." data-en="Audio Trimmer for clips & ringtones, plus Song Metadata & Cover Art Editor.">Pemotong Audio (Audio Trimmer) untuk klip & nada dering, serta Editor Metadata & Sampul Lagu.</li>
+              <li data-id="Brankas Media Pribadi (Private Vault) dengan kunci PIN & Biometrik untuk menyembunyikan audio dan video pribadi." data-en="Private Media Vault protected by PIN and Biometric authentication to hide personal songs and videos.">Brankas Media Pribadi (Private Vault) dengan kunci PIN & Biometrik untuk menyembunyikan audio dan video pribadi.</li>
+              <li data-id="Filter & Blacklist Folder, filter durasi minimum, Pencarian Mengambang instan, Sleep Timer, Statistik Dengar, & Backup JSON." data-en="Folder Filter/Blacklist, minimum duration filter, Floating Search, Sleep Timer, Listening Recap, & JSON Backup/Restore.">Filter & Blacklist Folder, filter durasi minimum, Pencarian Mengambang instan, Sleep Timer, Statistik Dengar, & Backup JSON.</li>
+              <li data-id="4 Varian Widget Layar Utama (Kapsul 4×1, Kartu 4×2, Kotak 2×2, dan Lirik Live 4×3) berdesain frosted glass adaptif tema." data-en="4 Home Screen Widget variants (4×1 Capsule, 4×2 Card, 2×2 Square, and 4×3 Live Lyrics) with theme-adaptive frosted glass.">4 Varian Widget Layar Utama (Kapsul 4×1, Kartu 4×2, Kotak 2×2, dan Lirik Live 4×3) berdesain frosted glass adaptif tema.</li>
+              <li data-id="100% Tanpa Iklan dan Tanpa Pelacakan ID Iklan." data-en="100% Ad-Free with zero Advertising ID tracking.">100% Tanpa Iklan dan Tanpa Pelacakan ID Iklan.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Free vs Pro Lifetime Summary -->
+      <div class="fade-in visible" style="margin-bottom: 28px;">
+        <h2 class="heading-md mb-16" style="text-align: left;" data-id="Gratis & LeafMusic Pro (Seumur Hidup)" data-en="Free & LeafMusic Pro (Lifetime)">Gratis & LeafMusic Pro (Seumur Hidup)</h2>
+        <div class="lm-tier-grid">
+          <div class="lm-tier-card">
+            <span class="lm-pill" style="background: rgba(255,255,255,0.08); color: #E4E4E7;" data-id="Gratis Selamanya" data-en="Free Forever">Gratis Selamanya</span>
+            <h3 class="heading-sm" data-id="Pemutar Lokal Bebas Iklan" data-en="Ad-Free Local Player">Pemutar Lokal Bebas Iklan</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Putar seluruh koleksi musik & video lokal di perangkat tanpa iklan." data-en="Play all local music and videos on your device with zero ads.">Putar seluruh koleksi musik & video lokal di perangkat tanpa iklan.</li>
+              <li data-id="Kontrol dasar lengkap: Putar/Jeda, Seekbar, Next & Previous, Favorit, Playlist, dan Pencarian lokal." data-en="Essential controls: Play/Pause, Seekbar, Next & Previous, Favorites, Playlists, and local search.">Kontrol dasar lengkap: Putar/Jeda, Seekbar, Next & Previous, Favorit, Playlist, dan Pencarian lokal.</li>
+              <li data-id="Demo lirik sinkron gratis khusus lagu eksklusif Broken Shades." data-en="Free synced lyrics demo on exclusive bundled track Broken Shades.">Demo lirik sinkron gratis khusus lagu eksklusif Broken Shades.</li>
+            </ul>
+          </div>
+          <div class="lm-tier-card pro">
+            <span class="lm-pill" data-id="Sekali Bayar • Tanpa Langganan" data-en="One-Time Purchase • No Subscription">Sekali Bayar • Tanpa Langganan</span>
+            <h3 class="heading-sm" data-id="LeafMusic Pro (Lifetime)" data-en="LeafMusic Pro (Lifetime)">LeafMusic Pro (Lifetime)</h3>
+            <ul class="lm-feature-list">
+              <li data-id="Buka Repeat & Shuffle, Equalizer multi-band, Bass Boost, Virtualizer, Speed/Pitch, & Crossfade." data-en="Unlock Repeat & Shuffle, multi-band Equalizer, Bass Boost, Virtualizer, Speed/Pitch, & Crossfade.">Buka Repeat & Shuffle, Equalizer multi-band, Bass Boost, Virtualizer, Speed/Pitch, & Crossfade.</li>
+              <li data-id="Lirik sinkron semua lagu, Kartu Lirik, Rekam Video Lirik MP4, Sleep Timer, Jelajah Musik Online, Podcast RSS & Pencarian Web." data-en="Synced lyrics for all songs, Lyric Cards, MP4 Lyric Video Recorder, Sleep Timer, Online Music, RSS Podcasts & Web Search.">Lirik sinkron semua lagu, Kartu Lirik, Rekam Video Lirik MP4, Sleep Timer, Jelajah Musik Online, Podcast RSS & Pencarian Web.</li>
+              <li data-id="Subtitle Video (.srt/.vtt), PiP, Putar Latar Belakang, Ekstrak Audio, Audio Trimmer, Brankas Pribadi & Backup JSON." data-en="Video Subtitles (.srt/.vtt), PiP, Background Play, Audio Extractor, Audio Trimmer, Private Vault & JSON Backup.">Subtitle Video (.srt/.vtt), PiP, Putar Latar Belakang, Ekstrak Audio, Audio Trimmer, Brankas Pribadi & Backup JSON.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- What's New v1.0 -->
+      <div class="app-card fade-in visible" style="padding: 26px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px; margin-bottom: 24px;">
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+          <span class="material-symbols-rounded" style="color: #38BDF8;">new_releases</span>
+          <h3 class="heading-sm" style="margin: 0;" data-id="Apa yang Baru — Versi 1.0" data-en="What's New — Version 1.0">Apa yang Baru — Versi 1.0</h3>
+        </div>
+        <ul class="lm-feature-list">
+          <li data-id="Rilis perdana LeafMusic v1.0 dengan pemutar musik, video, lirik sinkron LRC, equalizer, real-time FFT visualizer, podcast RSS, dan 4 varian widget layar utama." data-en="Initial LeafMusic v1.0 release featuring music & video playback, synced LRC lyrics, multi-band equalizer, real-time FFT visualizer, RSS podcasts, and 4 home-screen widget variants.">Rilis perdana LeafMusic v1.0 dengan pemutar musik, video, lirik sinkron LRC, equalizer, real-time FFT visualizer, podcast RSS, dan 4 varian widget layar utama.</li>
+          <li data-id="Dukungan penuh tata letak adaptif untuk ponsel, foldable, dan tablet dalam tema Blue Light & Blue Night." data-en="Full adaptive layouts for phones, foldables, and tablets in Blue Light & Blue Night themes.">Dukungan penuh tata letak adaptif untuk ponsel, foldable, dan tablet dalam tema Blue Light & Blue Night.</li>
+          <li data-id="Penambahan LeafMusic Pro sekali bayar seumur hidup tanpa iklan dan tanpa langganan." data-en="Introduced LeafMusic Pro one-time lifetime unlock with zero ads and no recurring subscriptions.">Penambahan LeafMusic Pro sekali bayar seumur hidup tanpa iklan dan tanpa langganan.</li>
+        </ul>
+      </div>
+
+      <!-- Legal & Privacy -->
+      <div class="app-card fade-in visible" style="padding: 24px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
         <h3 class="heading-sm mb-12" data-id="Dokumen Legal & Privasi LeafMusic" data-en="LeafMusic Legal & Privacy">Dokumen Legal & Privasi LeafMusic</h3>
         <div style="display: flex; flex-wrap: wrap; gap: 12px;">
           <a href="privacy.html" class="btn btn-secondary" data-id="Kebijakan Privasi" data-en="Privacy Policy">Kebijakan Privasi</a>
@@ -102,6 +459,7 @@
     </section>
   </main>
 
+  <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
@@ -118,26 +476,255 @@
     </div>
   </footer>
 
+  <!-- Interactive Lightbox Modal -->
+  <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-info">
+          <span class="material-symbols-rounded" id="lightboxDeviceIcon">smartphone</span>
+          <span id="lightboxCounter">1 / 8</span>
+        </div>
+        <button type="button" class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Tutup Pratinjau">
+          <span class="material-symbols-rounded">close</span>
+        </button>
+      </div>
+      <div class="lightbox-stage" id="lightboxStage">
+        <button type="button" class="lightbox-arrow lightbox-arrow-prev" id="lightboxPrevBtn" aria-label="Gambar Sebelumnya">
+          <span class="material-symbols-rounded">arrow_back_ios_new</span>
+        </button>
+        <div class="lightbox-slide" id="lightboxSlide">
+          <img src="../assets/images/screenshoot_leafmusic/phone/lm1.webp" alt="Pratinjau Layar LeafMusic" id="lightboxImg">
+        </div>
+        <button type="button" class="lightbox-arrow lightbox-arrow-next" id="lightboxNextBtn" aria-label="Gambar Berikutnya">
+          <span class="material-symbols-rounded">arrow_forward_ios</span>
+        </button>
+      </div>
+      <div class="lightbox-footer">
+        <div class="lightbox-caption" id="lightboxCaption">Tampilan Ponsel 1</div>
+        <div class="lightbox-dots" id="lightboxDots"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/data/apps.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/app.js"></script>
   <script>
-    (function () {
-      var lang = localStorage.getItem('ss_lang') || 'id';
-      var btn = document.getElementById('pageLangToggle');
-      function applyLang(next) {
-        lang = next;
-        localStorage.setItem('ss_lang', lang);
-        document.documentElement.lang = lang;
-        if (btn) btn.textContent = lang.toUpperCase();
+    document.addEventListener('DOMContentLoaded', function () {
+      function isEnglish() {
+        if (window.SS && window.SS.i18n) {
+          if (typeof window.SS.i18n.getLang === 'function') return window.SS.i18n.getLang() === 'en';
+          if (window.SS.i18n.currentLang) return window.SS.i18n.currentLang === 'en';
+        }
+        return (localStorage.getItem('ss_lang') || 'id') === 'en';
+      }
+
+      function syncInlineBilingual() {
+        const isEn = isEnglish();
         document.querySelectorAll('[data-id][data-en]').forEach(function (el) {
-          el.textContent = lang === 'en' ? el.getAttribute('data-en') : el.getAttribute('data-id');
+          el.textContent = isEn ? el.getAttribute('data-en') : el.getAttribute('data-id');
         });
       }
-      if (btn) {
+
+      window.addEventListener('ss:languageChanged', syncInlineBilingual);
+      syncInlineBilingual();
+
+      const tabBtns = document.querySelectorAll('.gallery-tab-btn');
+      const galleries = {
+        phone: document.getElementById('galleryPhone'),
+        foldable: document.getElementById('galleryFoldable'),
+        tablet: document.getElementById('galleryTablet')
+      };
+      const galleryPrevBtn = document.getElementById('galleryPrevBtn');
+      const galleryNextBtn = document.getElementById('galleryNextBtn');
+
+      let currentDeviceMode = 'phone';
+      const deviceIcons = {
+        phone: 'smartphone',
+        foldable: 'devices_fold',
+        tablet: 'tablet_android'
+      };
+
+      const galleryData = {
+        phone: [1, 2, 3, 4, 5, 6, 7, 8].map(function (n) {
+          return {
+            src: '../assets/images/screenshoot_leafmusic/phone/lm' + n + '.webp',
+            titleId: 'LeafMusic — Tampilan Ponsel ' + n,
+            titleEn: 'LeafMusic — Phone View ' + n
+          };
+        }),
+        foldable: [1, 2, 3, 4, 5, 6, 7].map(function (n) {
+          return {
+            src: '../assets/images/screenshoot_leafmusic/fold/flm' + n + '.webp',
+            titleId: 'LeafMusic — Tampilan Foldable ' + n,
+            titleEn: 'LeafMusic — Foldable View ' + n
+          };
+        }),
+        tablet: [1, 2, 3, 4, 5, 6].map(function (n) {
+          return {
+            src: '../assets/images/screenshoot_leafmusic/tablet/tb' + n + '.webp',
+            titleId: 'LeafMusic — Tampilan Tablet ' + n,
+            titleEn: 'LeafMusic — Tablet View ' + n
+          };
+        })
+      };
+
+      function switchDevice(mode) {
+        currentDeviceMode = mode;
+        tabBtns.forEach(function (btn) {
+          const active = btn.getAttribute('data-device') === mode;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        Object.keys(galleries).forEach(function (key) {
+          if (galleries[key]) {
+            galleries[key].style.display = key === mode ? 'flex' : 'none';
+            if (key === mode) galleries[key].scrollLeft = 0;
+          }
+        });
+      }
+
+      tabBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
-          applyLang(lang === 'id' ? 'en' : 'id');
+          switchDevice(btn.getAttribute('data-device') || 'phone');
+        });
+      });
+
+      if (galleryPrevBtn) {
+        galleryPrevBtn.addEventListener('click', function () {
+          const activeTrack = galleries[currentDeviceMode];
+          if (activeTrack) activeTrack.scrollBy({ left: -340, behavior: 'smooth' });
         });
       }
-      applyLang(lang);
-    })();
+      if (galleryNextBtn) {
+        galleryNextBtn.addEventListener('click', function () {
+          const activeTrack = galleries[currentDeviceMode];
+          if (activeTrack) activeTrack.scrollBy({ left: 340, behavior: 'smooth' });
+        });
+      }
+
+      // Lightbox
+      const lightbox = document.getElementById('galleryLightbox');
+      const lightboxBackdrop = document.getElementById('lightboxBackdrop');
+      const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
+      const lightboxPrevBtn = document.getElementById('lightboxPrevBtn');
+      const lightboxNextBtn = document.getElementById('lightboxNextBtn');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+      const lightboxDeviceIcon = document.getElementById('lightboxDeviceIcon');
+      const lightboxDots = document.getElementById('lightboxDots');
+      const lightboxSlide = document.getElementById('lightboxSlide');
+
+      let currentSlideIndex = 0;
+
+      function renderDots(total, activeIdx) {
+        if (!lightboxDots) return;
+        lightboxDots.innerHTML = '';
+        for (let i = 0; i < total; i++) {
+          const dot = document.createElement('div');
+          dot.className = 'lightbox-dot' + (i === activeIdx ? ' active' : '');
+          dot.addEventListener('click', function () {
+            currentSlideIndex = i;
+            updateLightboxView();
+          });
+          lightboxDots.appendChild(dot);
+        }
+      }
+
+      function updateLightboxView() {
+        const items = galleryData[currentDeviceMode];
+        if (!items || !items[currentSlideIndex]) return;
+        const item = items[currentSlideIndex];
+        const title = isEnglish() ? item.titleEn : item.titleId;
+        if (lightboxImg) {
+          lightboxImg.src = item.src;
+          lightboxImg.alt = title;
+        }
+        if (lightboxCaption) lightboxCaption.textContent = title;
+        if (lightboxCounter) lightboxCounter.textContent = (currentSlideIndex + 1) + ' / ' + items.length;
+        if (lightboxDeviceIcon) lightboxDeviceIcon.textContent = deviceIcons[currentDeviceMode] || 'smartphone';
+        renderDots(items.length, currentSlideIndex);
+      }
+
+      function openLightbox(device, index) {
+        currentDeviceMode = device || 'phone';
+        currentSlideIndex = parseInt(index, 10) || 0;
+        updateLightboxView();
+        if (lightbox) {
+          lightbox.classList.add('active');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeLightbox() {
+        if (lightbox) {
+          lightbox.classList.remove('active');
+          lightbox.setAttribute('aria-hidden', 'true');
+          document.body.style.overflow = '';
+        }
+      }
+
+      function nextSlide() {
+        const items = galleryData[currentDeviceMode];
+        if (!items || !items.length) return;
+        currentSlideIndex = (currentSlideIndex + 1) % items.length;
+        updateLightboxView();
+      }
+
+      function prevSlide() {
+        const items = galleryData[currentDeviceMode];
+        if (!items || !items.length) return;
+        currentSlideIndex = (currentSlideIndex - 1 + items.length) % items.length;
+        updateLightboxView();
+      }
+
+      const previewGallery = document.getElementById('preview-gallery');
+      if (previewGallery) {
+        previewGallery.addEventListener('click', function (e) {
+          const card = e.target.closest('.gallery-card');
+          if (card) {
+            e.preventDefault();
+            openLightbox(card.getAttribute('data-device') || currentDeviceMode, card.getAttribute('data-index') || 0);
+          }
+        });
+      }
+
+      if (lightboxCloseBtn) lightboxCloseBtn.addEventListener('click', closeLightbox);
+      if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+      if (lightboxNextBtn) lightboxNextBtn.addEventListener('click', nextSlide);
+      if (lightboxPrevBtn) lightboxPrevBtn.addEventListener('click', prevSlide);
+
+      document.addEventListener('keydown', function (e) {
+        if (!lightbox || !lightbox.classList.contains('active')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') nextSlide();
+        if (e.key === 'ArrowLeft') prevSlide();
+      });
+
+      let touchStartX = 0;
+      let touchStartY = 0;
+      if (lightboxSlide) {
+        lightboxSlide.addEventListener('touchstart', function (e) {
+          if (e.changedTouches && e.changedTouches[0]) {
+            touchStartX = e.changedTouches[0].screenX;
+            touchStartY = e.changedTouches[0].screenY;
+          }
+        }, { passive: true });
+        lightboxSlide.addEventListener('touchend', function (e) {
+          if (e.changedTouches && e.changedTouches[0]) {
+            const dx = e.changedTouches[0].screenX - touchStartX;
+            const dy = e.changedTouches[0].screenY - touchStartY;
+            if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 35) {
+              if (dx < 0) nextSlide(); else prevSlide();
+            }
+          }
+        }, { passive: true });
+      }
+    });
   </script>
 </body>
 </html>

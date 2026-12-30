@@ -192,25 +192,26 @@
     {
       id: 'leafmusic',
       name: 'LeafMusic',
-      status: 'development',
+      status: 'early-access',
       statusBadge: {
-        en: 'In Development',
-        id: 'Dalam Pengembangan'
+        en: 'Closed Testing',
+        id: 'Pengujian Tertutup'
       },
-      icon: 'assets/icons/leafmusic_icon.webp',
+      icon: 'assets/images/screenshoot_leafmusic/leafmusic_logo.webp',
+      thumbnail: 'assets/images/screenshoot_leafmusic/thumbnail_leafmusic.webp',
       symbol: 'music_note',
       page: 'leafmusic/',
       tagline: {
-        en: 'Clean, distraction-free offline music player.',
-        id: 'Pemutar musik lokal yang bersih & elegan.'
+        en: 'Ad-free music & video player with synced lyrics, equalizer, podcasts & widgets.',
+        id: 'Pemutar musik, video, lirik sinkron, equalizer & podcast tanpa iklan.'
       },
       description: {
-        en: 'Enjoy your local audio library with an ultra-clean interface, smooth background playback, home-screen widget controls, and zero ads — designed as the calm audio companion of the Paperleaf ecosystem.',
-        id: 'Nikmati koleksi musik lokal Anda dengan antarmuka super bersih, pemutaran latar belakang yang mulus, kontrol widget layar utama, dan bebas iklan — teman audio tenang di ekosistem Paperleaf.'
+        en: 'Play offline & online music, full-featured local & streaming videos with subtitles and PiP, real-time FFT spectrum visualizers, multi-band Equalizer, synced LRC lyrics & MP4 lyric video recorder, RSS podcasts, Private Vault, and 4 adaptive home-screen widgets — 100% ad-free.',
+        id: 'Putar musik offline & online, video lokal & streaming lengkap dengan subtitle dan PiP, visualizer spektrum FFT real-time, Equalizer multi-band, lirik sinkron LRC & rekam video lirik MP4, podcast RSS, Brankas Pribadi, serta 4 widget layar utama — 100% tanpa iklan.'
       },
       highlights: {
-        en: ['Offline audio', 'Home widget', 'Zero ads'],
-        id: ['Musik lokal offline', 'Widget layar utama', 'Bebas iklan']
+        en: ['Music & Video Player', 'Synced Lyrics & EQ', 'Podcasts & 4 Widgets'],
+        id: ['Musik & Video Lengkap', 'Lirik Sinkron & EQ', 'Podcast & 4 Widget']
       }
     }
   ];
