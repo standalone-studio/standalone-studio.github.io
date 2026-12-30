@@ -47,8 +47,9 @@
       icon: 'assets/icons/leafstudio_icon.webp',
       symbol: 'storefront',
       page: 'leafstudio/',
-      actionUrl: 'https://tally.so/r/VpL6rj',
-      actionLabel: 'Pre-register',
+      actionUrl: 'https://groups.google.com/g/paperleaf-world',
+      actionLabel: 'Download',
+      actionIcon: 'download',
       tagline: {
         en: 'Creator workspace & asset design.',
         id: 'Ruang kerja kreator & desain aset.'
@@ -99,8 +100,9 @@
       thumbnail: 'assets/images/screenshot_leafile/thumbnail_leafile.webp',
       symbol: 'description',
       page: 'leafile/',
-      actionUrl: 'leafile/#preregister',
-      actionLabel: 'Pre-register',
+      actionUrl: 'https://groups.google.com/g/paperleaf-world',
+      actionLabel: 'Download',
+      actionIcon: 'download',
       tagline: {
         en: '3D page-turning document editor & reader.',
         id: 'Pengolah dokumen & pembaca buku 3D.'
@@ -150,8 +152,9 @@
       thumbnail: 'assets/images/leafinite_thumbnail.webp',
       symbol: 'all_inclusive',
       page: 'leafinite/',
-      actionUrl: 'leafinite/#preregister',
-      actionLabel: 'Pre-register',
+      actionUrl: 'https://groups.google.com/g/paperleaf-world',
+      actionLabel: 'Download',
+      actionIcon: 'download',
       tagline: {
         en: 'Unlimited zoom-in & zoom-out infinite vector canvas.',
         id: 'Kanvas vektor tak terbatas dengan zoom tanpa batas.'
@@ -201,6 +204,9 @@
       thumbnail: 'assets/images/screenshoot_leafmusic/thumbnail_leafmusic.webp',
       symbol: 'music_note',
       page: 'leafmusic/',
+      actionUrl: 'https://groups.google.com/g/paperleaf-world',
+      actionLabel: 'Download',
+      actionIcon: 'download',
       tagline: {
         en: 'Ad-free music & video player with synced lyrics, equalizer, podcasts & widgets.',
         id: 'Pemutar musik, video, lirik sinkron, equalizer & podcast tanpa iklan.'

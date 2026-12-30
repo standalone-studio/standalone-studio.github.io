@@ -26,32 +26,42 @@
         </a>
       </div>
       <div class="navbar-right">
+        <a href="./" class="navbar-btn" aria-label="LeafMusic"><span class="material-symbols-rounded">music_note</span></a>
         <a href="../" class="navbar-btn" aria-label="Beranda"><span class="material-symbols-rounded">home</span></a>
       </div>
     </div>
   </nav>
   <main class="page-content container">
-    <a href="../" class="back-link"><span class="material-symbols-rounded">arrow_back</span>Kembali ke Beranda</a>
+    <a href="./" class="back-link"><span class="material-symbols-rounded">arrow_back</span>Kembali ke LeafMusic</a>
     <header class="section-header fade-in visible">
-      <span class="label">Legal & Privasi · LeafMusic</span>
+      <span class="label">Legal &amp; Privasi · LeafMusic</span>
       <h1 class="heading-lg">Kebijakan Privasi LeafMusic</h1>
       <p class="body-md">Package ID: com.paperleaf.leafmusic · Terakhir diperbarui: Desember 2026</p>
     </header>
     <section class="section fade-in visible" style="padding-top: 10px;">
       <div class="app-card" style="padding: 40px; text-align: left; background: rgba(255, 255, 255, 0.02); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 20px;">
-        <p class="body-md">Selamat datang di <strong>LeafMusic</strong>, aplikasi pemutar musik lokal ringan dan elegan dalam Ekosistem Paperleaf yang dikembangkan oleh <strong>Standalone Studio</strong>. Kami berkomitmen melindungi privasi dan data Anda.</p>
-        <h3 class="heading-sm mt-32 mb-16">1. Informasi & Izin yang Digunakan</h3>
+        <p class="body-md">Selamat datang di <strong>LeafMusic</strong>, aplikasi pemutar musik, video, lirik sinkron, dan podcast bebas iklan yang dikembangkan oleh <strong>Standalone Studio</strong>. Kami menghormati dan melindungi privasi data Anda.</p>
+
+        <h3 class="heading-sm mt-32 mb-16">1. Izin Perangkat &amp; Data Lokal</h3>
         <ul class="body-md" style="list-style: disc; padding-left: 20px;">
-          <li class="mb-8"><strong>Akses Audio Lokal (READ_MEDIA_AUDIO):</strong> Digunakan semata-mata untuk memindai dan memutar berkas musik yang tersimpan secara lokal di perangkat Anda. Berkas audio Anda tidak pernah diunggah ke server kami.</li>
-          <li class="mb-8"><strong>Preferensi Pemutaran Lokal:</strong> Daftar putar (playlist), lagu favorit, dan pengaturan pemutar disimpan sepenuhnya secara lokal di perangkat Anda.</li>
-          <li class="mb-8"><strong>Layanan Pemutaran Latar Belakang:</strong> Izin pemutaran media latar belakang & notifikasi hanya digunakan untuk menampilkan kontrol pemutar musik aktif. LeafMusic tidak menampilkan iklan.</li>
+          <li class="mb-8"><strong>Akses Audio &amp; Video Lokal (READ_MEDIA_AUDIO &amp; READ_MEDIA_VIDEO):</strong> Digunakan semata-mata untuk memindai, mengelompokkan, dan memutar berkas musik serta video yang tersimpan secara lokal di perangkat Anda. Berkas media Anda tidak pernah diunggah ke server kami.</li>
+          <li class="mb-8"><strong>Pemutaran Latar Belakang &amp; Notifikasi (FOREGROUND_SERVICE_MEDIA_PLAYBACK &amp; POST_NOTIFICATIONS):</strong> Digunakan untuk menjaga audio tetap berjalan di latar belakang serta menampilkan kontrol pemutar pada notifikasi dan widget layar utama.</li>
+          <li class="mb-8"><strong>Biometrik (USE_BIOMETRIC):</strong> Digunakan secara lokal melalui API sistem Android untuk membuka Brankas Media Pribadi (Private Vault). Data sidik jari atau wajah tidak pernah disimpan atau dikirim oleh LeafMusic.</li>
+          <li class="mb-8"><strong>Preferensi &amp; Koleksi Lokal:</strong> Daftar putar, lagu favorit, preset equalizer, statistik dengar, PIN brankas (ter-hash), dan pengaturan aplikasi disimpan seluruhnya secara lokal di perangkat Anda.</li>
         </ul>
-        <h3 class="heading-sm mt-32 mb-16">2. Penggunaan & Keamanan Data</h3>
-        <p class="body-md">Data hanya digunakan untuk menjalankan fungsi inti LeafMusic dan meningkatkan keandalan aplikasi. Kami tidak pernah menjual, menyewakan, atau membagikan data pribadi Anda kepada pihak ketiga untuk kepentingan iklan.</p>
-        <h3 class="heading-sm mt-32 mb-16">3. Hak Pengguna & Penghapusan Data</h3>
-        <p class="body-md">Anda memegang kendali penuh atas data Anda. Panduan penghapusan data tersedia di halaman <a href="delete-account.html" style="color: #FFFFFF; text-decoration: underline;">Hapus Akun & Data LeafMusic</a>.</p>
+
+        <h3 class="heading-sm mt-32 mb-16">2. Koneksi Internet, Stabilitas &amp; Pembelian</h3>
+        <ul class="body-md" style="list-style: disc; padding-left: 20px;">
+          <li class="mb-8"><strong>Layanan Online Opsional:</strong> Akses internet digunakan hanya saat Anda menggunakan pencarian lirik otomatis, katalog musik online, RSS podcast, atau mini browser bawaan.</li>
+          <li class="mb-8"><strong>Laporan Crash (Firebase Crashlytics):</strong> Digunakan semata-mata untuk mendeteksi dan memperbaiki error atau crash aplikasi demi meningkatkan stabilitas. LeafMusic <strong>tidak menampilkan iklan</strong> dan <strong>tidak menggunakan ID Iklan (Advertising ID)</strong>.</li>
+          <li class="mb-8"><strong>Pembelian Sekali Bayar (Google Play Billing):</strong> Transaksi LeafMusic Pro diproses sepenuhnya oleh Google Play. Kami tidak menyimpan informasi kartu kredit atau detail pembayaran Anda.</li>
+        </ul>
+
+        <h3 class="heading-sm mt-32 mb-16">3. Hak Pengguna &amp; Penghapusan Data</h3>
+        <p class="body-md">Anda memegang kendali penuh atas data Anda. Panduan penghapusan data LeafMusic tersedia di halaman <a href="delete-account.html" style="color: #FFFFFF; text-decoration: underline;">Hapus Akun &amp; Data LeafMusic</a>.</p>
+
         <div class="mt-48 p-24" style="background: rgba(255,255,255,0.05); border-radius: 16px; border-left: 4px solid #FFFFFF;">
-          <strong style="color: #FFFFFF;">Kontak Dukungan & Pertanyaan Privasi:</strong><br>
+          <strong style="color: #FFFFFF;">Kontak Dukungan &amp; Pertanyaan Privasi LeafMusic:</strong><br>
           <span class="body-md">Email: stalone.studio@gmail.com</span>
         </div>
       </div>
@@ -62,8 +72,8 @@
       <div class="footer-inner">
         <div class="footer-links">
           <a href="privacy.html" class="footer-link">Kebijakan Privasi</a>
-          <a href="delete-account.html" class="footer-link">Hapus Akun & Data</a>
-          <a href="term_of_service.html" class="footer-link">Syarat & Ketentuan</a>
+          <a href="delete-account.html" class="footer-link">Hapus Akun &amp; Data</a>
+          <a href="term_of_service.html" class="footer-link">Syarat &amp; Ketentuan</a>
           <a href="../support.html" class="footer-link">Pusat Bantuan</a>
           <a href="../about.html" class="footer-link">Tentang Kami</a>
         </div>

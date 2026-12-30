@@ -152,21 +152,23 @@
         var downloadBtnHtml = '';
         if (app.id === 'paperleaf') {
           var dlUrl = (SS.config && SS.config.paperleafDownloadUrl) || 'https://play.google.com/store/apps/details?id=com.paperleaf.scrapbook';
+          var gpIcon = SS.url ? SS.url('assets/images/ic_googleplay.webp') : 'assets/images/ic_googleplay.webp';
           downloadBtnHtml = '<a href="' + dlUrl + '" target="_blank" rel="noopener noreferrer" class="btn btn-primary">' +
-            '<span class="material-symbols-rounded">download</span> ' +
+            '<img src="' + gpIcon + '" alt="Google Play" width="18" height="18" style="width:18px;height:18px;object-fit:contain;vertical-align:middle;"> ' +
             (SS.i18n ? SS.i18n.get('btn_download') : 'Unduh di Play Store') +
             '</a>' +
             '<a href="' + (SS.url ? SS.url(app.page) : 'paperleaf/') + '" class="btn btn-secondary">' +
             (SS.i18n ? SS.i18n.get('btn_detail') : 'Pelajari Fitur') +
             '</a>';
         } else if (app.id === 'leafstudio' || app.actionUrl) {
-          var rawTargetUrl = app.actionUrl || 'https://tally.so/r/VpL6rj';
+          var rawTargetUrl = app.actionUrl || 'https://groups.google.com/g/paperleaf-world';
           var isExternalAction = /^https?:\/\//i.test(rawTargetUrl);
           var targetUrl = isExternalAction ? rawTargetUrl : (SS.url ? SS.url(rawTargetUrl) : rawTargetUrl);
           var targetAttr = isExternalAction ? ' target="_blank" rel="noopener noreferrer"' : '';
-          var btnLabel = app.actionLabel || (SS.i18n ? SS.i18n.get('btn_preregister') : 'Pre-register');
+          var btnLabel = app.actionLabel || 'Download';
+          var btnIcon = app.actionIcon || 'download';
           downloadBtnHtml = '<a href="' + targetUrl + '"' + targetAttr + ' class="btn btn-primary">' +
-            '<span class="material-symbols-rounded">how_to_reg</span> ' +
+            '<span class="material-symbols-rounded">' + btnIcon + '</span> ' +
             btnLabel +
             '</a>' +
             (app.page ? '<a href="' + (SS.url ? SS.url(app.page) : app.page) + '" class="btn btn-secondary">' +
